@@ -130,50 +130,93 @@ async function localNews() {
   return { items: out, errors };
 }
 
-/* ───────────── TRENDING ───────────── */
+/* ───────────── WATERCOOLER (kickers, feel-good, celebrity buzz, talk topics) ───────────── */
 
-function trafficNum(t = '') {
-  const m = t.replace(/,/g, '').match(/(\d+(?:\.\d+)?)\s*([KM]?)/i);
-  if (!m) return 0;
-  return +m[1] * (m[2].toUpperCase() === 'M' ? 1e6 : m[2].toUpperCase() === 'K' ? 1e3 : 1);
+// Keeps light segments light: no crime, deaths, politics or adult content.
+const NOT_FOR_KICKERS = /\b(kill(s|ed|ing)?|dead|death|deaths|die[sd]?|dying|shot|shoot(s|ing)?|murder\w*|suicide|homicide|stab\w*|porn\w*|sex\w*|rape\w*|abus\w*|assault\w*|overdose\w*|fentanyl|arrest\w*|charged|indict\w*|lawsuit|sued|trump|biden|vance|harris|congress|senate|senator|gop|democrats?|republicans?|election|ballot|voters?|approval rating|labour|tory|tories|parliament|minister|governor|mayor|poll tax|tariffs?|gaza|israel|ukraine|russia|war|shooting|crash|fatal\w*|cancer|funeral|grief|grieving|obituary|terror\w*|gun\w*|weapon\w*|police|cops?|deputies)\b/i;
+
+const NOT_A_STORY = /^(-|breaking|latest|home\b)|news, entertainment news|^[^ ]+ - /i;
+const LATE_STAR = /\blate (actor|actress|singer|star|musician|rocker|comedian)\b/i;
+
+const gnUrl = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=en-US&gl=US&ceid=US:en`;
+
+/** One Google News search, limited to recent, radio-friendly stories. */
+async function gnSearch(query, { maxDays = 3, label } = {}) {
+  const cutoff = Date.now() - maxDays * 864e5;
+  let xml;
+  try { xml = await get(gnUrl(query)); } catch { await new Promise(r => setTimeout(r, 2500)); xml = await get(gnUrl(query)); }
+  return googleNewsItems(xml, 40)
+    .filter(i => i.published && Date.parse(i.published) >= cutoff && Date.parse(i.published) <= Date.now() + 36e5)
+    .filter(i => i.title.length >= 25 && !NOT_A_STORY.test(i.title) && !LATE_STAR.test(i.title) && !/^(Facebook|YouTube|Instagram|TikTok|X)$/.test(i.source))
+    .map(i => ({ ...i, source: label || i.source }));
 }
 
-async function googleTrends() {
-  const xml = await get('https://trends.google.com/trending/rss?geo=US');
-  const items = parseRSS(xml).map(i => {
-    const news = i.block.split(/<ht:news_item>/i).slice(1).map(n => ({
-      title: text(tag(n, 'ht:news_item_title')),
-      url: decode(tag(n, 'ht:news_item_url')),
-      source: text(tag(n, 'ht:news_item_source')),
-    })).filter(n => n.title && !/promo code|betting odds|bonus code/i.test(n.title));
-    const traffic = text(tag(i.block, 'ht:approx_traffic'));
-    return {
-      term: i.title,
-      traffic,
-      volume: trafficNum(traffic),
-      picture: decode(tag(i.block, 'ht:picture')),
-      started: iso(i.pubDate),
-      news: news.slice(0, 3),
-    };
-  }).filter(t => t.term);
-  // Biggest first; ties broken by most recent
-  items.sort((a, b) => b.volume - a.volume || (b.started || '').localeCompare(a.started || ''));
-  return items.slice(0, 20);
-}
-
-async function oddNews() {
-  const out = [];
+async function upiOdd() {
   const xml = await get('https://rss.upi.com/news/odd_news.rss');
-  for (const i of parseRSS(xml).slice(0, 12)) {
-    out.push({
-      title: i.title,
-      link: i.link,
-      published: iso(i.pubDate),
-      summary: clip(text(i.description), 240),
-      image: firstImg(i.description),
-      source: 'UPI Odd News',
-    });
+  return parseRSS(xml).slice(0, 15).map(i => ({
+    title: i.title,
+    link: i.link,
+    published: iso(i.pubDate),
+    summary: clip(text(i.description), 220),
+    image: firstImg(i.description),
+    source: 'UPI Odd News',
+  }));
+}
+
+/** Round-robin across sources so one site can't take over a column, newest first within each. */
+function blend(lists, limit) {
+  const pools = lists.map(l => [...l].sort((a, b) => (b.published || '').localeCompare(a.published || '')));
+  const out = [];
+  const taken = [];
+  // Same story from several outlets ("Pink files for divorce…" ×4) counts once:
+  // two headlines sharing 3+ meaningful words are treated as the same story.
+  const words = t => new Set(t.toLowerCase().replace(/[’']s\b/g, '').match(/[a-z0-9]{4,}/g) || []);
+  const isDup = w => taken.some(t => [...w].filter(x => t.has(x)).length >= 3);
+  while (out.length < limit && pools.some(p => p.length)) {
+    for (const p of pools) {
+      const item = p.shift();
+      if (!item) continue;
+      const w = words(item.title);
+      if (isDup(w) || NOT_FOR_KICKERS.test(item.title + ' ' + (item.summary || ''))) continue;
+      taken.push(w);
+      out.push(item);
+    }
   }
+  return out.slice(0, limit);
+}
+
+async function watercooler() {
+  const columns = {
+    kickers: () => [
+      upiOdd(),
+      gnSearch('site:odditycentral.com when:7d', { maxDays: 7, label: 'Oddity Central' }),
+      gnSearch('(bizarre OR "odd news" OR "world record" OR "Guinness World Record") -trump when:2d', { maxDays: 2 }),
+    ],
+    feelgood: () => [
+      gnSearch('site:goodnewsnetwork.org when:4d', { maxDays: 4, label: 'Good News Network' }),
+      gnSearch('site:sunnyskyz.com when:7d', { maxDays: 7, label: 'Sunny Skyz' }),
+      gnSearch('site:upworthy.com when:4d', { maxDays: 4, label: 'Upworthy' }),
+      gnSearch('(heartwarming OR "random act of kindness" OR "pay it forward") when:2d', { maxDays: 2 }),
+    ],
+    buzz: () => [
+      gnSearch('site:people.com when:1d', { maxDays: 1.5, label: 'People' }),
+      gnSearch('site:eonline.com when:1d', { maxDays: 1.5, label: 'E! News' }),
+      gnSearch('site:ew.com when:2d', { maxDays: 2, label: 'Entertainment Weekly' }),
+      gnSearch('site:tmz.com when:1d', { maxDays: 1.5, label: 'TMZ' }),
+    ],
+    talk: () => [
+      gnSearch('("survey finds" OR "poll finds" OR "study finds" OR "new study" OR "new survey") (Americans OR people OR adults) when:3d', { maxDays: 3 }),
+      gnSearch('("Americans say" OR "Americans admit" OR "according to a new survey" OR "new poll") -trump -congress -election when:4d', { maxDays: 4 }),
+      gnSearch('site:mentalfloss.com when:5d', { maxDays: 5, label: 'Mental Floss' }),
+    ],
+  };
+  const out = { errors: [] };
+  for (const [key, makeJobs] of Object.entries(columns)) {
+    const res = await Promise.allSettled(makeJobs());
+    res.forEach(r => { if (r.status === 'rejected') out.errors.push(`${key}: ${r.reason.message}`); });
+    out[key] = blend(res.filter(r => r.status === 'fulfilled').map(r => r.value), 18);
+  }
+  if (!['kickers', 'feelgood', 'buzz', 'talk'].some(k => out[k].length)) throw new Error(out.errors.join('; ') || 'nothing found');
   return out;
 }
 
@@ -426,8 +469,7 @@ async function getWiki(url, headers) {
 
 const jobs = {
   news: localNews,
-  trends: googleTrends,
-  odd: oddNews,
+  watercooler,
   music: musicNews,
   events,
   lottery,
@@ -442,6 +484,7 @@ await Promise.all(Object.entries(jobs).map(async ([key, fn]) => {
   try {
     let v = await fn();
     if (key === 'news') { if (v.errors.length) data.errors.news = v.errors.join('; '); v = v.items; }
+    if (key === 'watercooler' && v.errors.length) data.errors.watercooler = v.errors.join('; ');
     data[key] = v;
     console.log(`✓ ${key.padEnd(13)} ${Array.isArray(v) ? v.length + ' items' : 'ok'}  (${Date.now() - t0} ms)`);
   } catch (e) {

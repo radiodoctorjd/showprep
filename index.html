@@ -28,7 +28,7 @@
     <div id="date-display"></div>
   </div>
   <div class="top-actions">
-    <a id="feed-status" class="feed-status" href="https://github.com/radiodoctorjd/showprep/actions/workflows/update-data.yml" target="_blank" rel="noopener" title="Server feeds (news, trends, lottery, calendar…) refresh every 15 minutes">
+    <a id="feed-status" class="feed-status" href="https://github.com/radiodoctorjd/showprep/actions/workflows/update-data.yml" target="_blank" rel="noopener" title="Server feeds (news, kickers, lottery, calendar…) refresh every 15 minutes">
       <span class="dot"></span><span class="label">Checking feeds…</span>
     </a>
     <button id="theme-btn" class="icon-btn" title="Toggle dark mode" aria-label="Toggle dark mode">☾</button>
@@ -43,7 +43,7 @@
   <div class="hit" id="hit-jackpot"><div class="hit-label">Biggest jackpot</div><div class="hit-value">—</div><div class="hit-sub">&nbsp;</div></div>
   <div class="hit" id="hit-day"><div class="hit-label">Today is</div><div class="hit-value">—</div><div class="hit-sub">&nbsp;</div></div>
   <div class="hit" id="hit-bday"><div class="hit-label">Top birthday</div><div class="hit-value">—</div><div class="hit-sub">&nbsp;</div></div>
-  <div class="hit" id="hit-trend"><div class="hit-label">#1 search right now</div><div class="hit-value">—</div><div class="hit-sub">&nbsp;</div></div>
+  <div class="hit" id="hit-kicker"><div class="hit-label">Top kicker</div><div class="hit-value">—</div><div class="hit-sub">&nbsp;</div></div>
 </section>
 
 <main class="grid">
@@ -53,12 +53,12 @@
     <div class="card-body" id="body-weather"></div>
   </section>
 
-  <section class="card c-trend span-8" id="card-trending">
-    <header class="card-head"><h2><span class="ico">▲</span> What's Trending</h2><div class="head-right"><span class="stamp"></span><button class="icon-btn sm" data-reload="trending" title="Refresh">↻</button></div></header>
-    <div class="card-body" id="body-trending"></div>
+  <section class="card c-trend span-12" id="card-watercooler">
+    <header class="card-head"><h2><span class="ico">☕</span> Watercooler &amp; Kickers</h2><div class="head-right"><span class="stamp"></span><button class="icon-btn sm" data-reload="feeds" title="Refresh">↻</button></div></header>
+    <div class="card-body" id="body-watercooler"></div>
   </section>
 
-  <section class="card c-bday span-4 tall" id="card-birthdays">
+  <section class="card c-bday span-4" id="card-birthdays">
     <header class="card-head"><h2><span class="ico">✦</span> Birthdays</h2><div class="head-right"><span class="stamp"></span><button class="icon-btn sm" data-reload="birthdays" title="Refresh">↻</button></div></header>
     <div class="card-body" id="body-birthdays"></div>
   </section>
@@ -103,7 +103,7 @@
     <div class="card-body" id="body-word"></div>
   </section>
 
-  <section class="card c-facts span-4" id="card-facts">
+  <section class="card c-facts span-12" id="card-facts">
     <header class="card-head"><h2><span class="ico">?</span> Random Facts</h2><div class="head-right"><span class="stamp"></span><button class="icon-btn sm" data-reload="facts" title="New facts">↻</button></div></header>
     <div class="card-body" id="body-facts"></div>
   </section>
@@ -112,7 +112,7 @@
 
 <footer class="foot">
   92.1 WVTK · <span>Addison County's Radio Station</span> · Show Prep Dashboard
-  <div class="foot-sources">Sources: Open-Meteo · National Weather Service · Google Trends · Wikipedia · UPI · WCAX · VTDigger · Addison Independent · VermontBiz · 921wvtk.com · Vermont Lottery · ESPN · Ultimate Classic Rock · Google News · National Today · Merriam-Webster · uselessfacts</div>
+  <div class="foot-sources">Sources: Open-Meteo · National Weather Service · Wikipedia · UPI · Oddity Central · Good News Network · People · E! News · Entertainment Weekly · TMZ · Mental Floss · WCAX · VTDigger · Addison Independent · VermontBiz · 921wvtk.com · Vermont Lottery · ESPN · Ultimate Classic Rock · Google News · National Today · Merriam-Webster · uselessfacts</div>
 </footer>
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>

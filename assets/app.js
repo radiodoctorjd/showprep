@@ -3,7 +3,7 @@
    Live in the browser: weather, sports, birthdays, history,
    Wikipedia most-read, random facts (APIs that allow it).
    From feeds.json (built every 15 min by GitHub Actions):
-   news, trends, odd news, music, calendar, lottery,
+   news, watercooler/kickers, music, calendar, lottery,
    national days, word of the day.
    ═══════════════════════════════════════════════════════════ */
 'use strict';
@@ -325,76 +325,41 @@ async function loadWeather() {
   } catch (e) { fail('body-weather', e.message); }
 }
 
-/* ═════════════ TRENDING ═════════════ */
-const WIKI_SKIP = /^(Main Page|Special:|Wikipedia:|Portal:|File:|Help:|Deaths in |List of |Cleopatra$|XXX|Pornhub|Xvideos|Bible$)/i;
+/* ═════════════ WATERCOOLER & KICKERS ═════════════ */
+const WC_COLS = [
+  { key: 'kickers', title: 'Kickers & oddities', ico: '🤪', color: '#E11D48' },
+  { key: 'feelgood', title: 'Feel-good', ico: '💛', color: '#16A34A' },
+  { key: 'buzz', title: 'Celebrity & TV buzz', ico: '⭐', color: '#9333EA' },
+  { key: 'talk', title: 'Studies, surveys & talk topics', ico: '💬', color: '#2563EB' },
+];
+let wcShown = 10;
 
-async function loadTrending() {
-  loading('body-trending');
-  const { y, m, d } = etNow();
-  const [feedRes, wikiRes] = await Promise.allSettled([
-    feeds(),
-    getJSON(`https://en.wikipedia.org/api/rest_v1/feed/featured/${y}/${pad(m)}/${pad(d)}`, { headers: CFG.wikiHeaders }),
-  ]);
-  const data = feedRes.status === 'fulfilled' ? feedRes.value : null;
-
-  // Column 1 — Google search trends
-  let g;
-  if (data?.trends?.length) {
-    g = data.trends.slice(0, 10).map((t, i) => {
-      const n = t.news[0];
-      return `<div class="row">
-        <div class="rank">${i + 1}</div>
-        <div class="main">
-          <div class="t"><span class="term">${esc(t.term)}</span></div>
-          ${n ? `<div class="why clamp2">${link(n.url, esc(n.title))}</div>` : ''}
-          <div class="m"><span class="vol">${t.volume ? compact(t.volume) : esc(t.traffic.replace('+', ''))}+ searches</span>${n ? `<span>${esc(n.source)}</span>` : ''}<span>· ${ago(t.started)}</span></div>
-        </div>
-      </div>`;
-    }).join('');
-    const top = data.trends[0];
-    setHit('hit-trend', top.term.replace(/\b\w/g, ch => ch.toUpperCase()), top.news[0]?.title || `${top.traffic} searches`);
-  } else {
-    g = `<div class="empty">Google Trends unavailable${data?.errors?.trends ? ` (${esc(data.errors.trends)})` : ''}. <a href="https://trends.google.com/trending?geo=US" target="_blank" rel="noopener">Open Google Trends →</a></div>`;
-  }
-
-  // Column 2 — Wikipedia most read (yesterday)
-  let w;
-  if (wikiRes.status === 'fulfilled' && wikiRes.value.mostread) {
-    const arts = wikiRes.value.mostread.articles.filter(a => !WIKI_SKIP.test(a.titles.normalized)).slice(0, 10);
-    w = arts.map((a, i) => `<div class="row">
-      <div class="rank">${i + 1}</div>
-      <div class="main">
-        <div class="t">${link(a.content_urls?.desktop?.page, esc(a.titles.normalized))}</div>
-        ${a.description ? `<div class="d clamp2">${esc(a.description)}</div>` : ''}
-        <div class="m"><span class="vol">${compact(a.views)} views</span></div>
-      </div>
-    </div>`).join('');
-  } else {
-    w = '<div class="empty">Wikipedia most-read unavailable right now.</div>';
-  }
-
-  // Column 3 — odd news / kickers
-  let o;
-  if (data?.odd?.length) {
-    o = data.odd.slice(0, 8).map(s => `<div class="row">
+function renderWatercooler(wc) {
+  const col = c => {
+    const items = wc[c.key] || [];
+    const rows = items.slice(0, wcShown).map(s => `<div class="row">
       ${s.image ? `<img class="thumb" src="${esc(s.image)}" alt="" loading="lazy" onerror="this.remove()">` : ''}
       <div class="main">
         <div class="t">${link(s.link, esc(s.title))}</div>
-        <div class="d clamp2">${esc(s.summary)}</div>
-        <div class="m">${ago(s.published)}</div>
+        ${s.summary ? `<div class="d clamp2">${esc(s.summary)}</div>` : ''}
+        <div class="m"><span>${esc(s.source)}</span><span>· ${ago(s.published)}</span></div>
       </div>
+      ${copyBtn(s.title + (s.summary ? ' — ' + s.summary : ''), 'Copy story')}
     </div>`).join('');
-  } else {
-    o = '<div class="empty">Odd news unavailable right now.</div>';
-  }
-
-  $('body-trending').innerHTML = `<div class="trend-cols">
-    <div><div class="sub-h">Google searches · U.S.</div><div class="scroll">${g}</div></div>
-    <div><div class="sub-h">Most read on Wikipedia · yesterday</div><div class="scroll">${w}</div></div>
-    <div><div class="sub-h">Kickers · odd news</div><div class="scroll">${o}</div></div>
-  </div>`;
-  stamp('card-trending');
+    return `<div class="wc-col" style="--wc:${c.color}">
+      <div class="wc-h"><span class="wc-ico">${c.ico}</span>${esc(c.title)}<span class="n">${items.length}</span></div>
+      <div class="scroll" style="max-height:640px">${rows || '<div class="empty">Nothing fresh right now.</div>'}</div>
+    </div>`;
+  };
+  const longest = Math.max(...WC_COLS.map(c => (wc[c.key] || []).length));
+  $('body-watercooler').innerHTML = `<div class="wc-cols">${WC_COLS.map(col).join('')}</div>`
+    + (longest > wcShown ? `<button class="more-btn" id="wc-more">Show more stories</button>` : '')
+    + '<div class="src" style="margin-top:8px">Screened to leave out crime, deaths and politics · Sources: UPI Odd News, Oddity Central, Good News Network, Sunny Skyz, Upworthy, People, E! News, Entertainment Weekly, TMZ, Mental Floss and others via Google News</div>';
+  $('wc-more')?.addEventListener('click', () => { wcShown += 8; renderWatercooler(wc); });
+  const top = wc.kickers?.[0] || wc.feelgood?.[0];
+  if (top) setHit('hit-kicker', top.title, `${top.source} · ${ago(top.published)}`);
 }
+const loadWatercooler = () => fromFeed('body-watercooler', 'card-watercooler', 'watercooler', renderWatercooler);
 
 /* ═════════════ BIRTHDAYS ═════════════ */
 const BDAY_CATS = [
@@ -511,7 +476,7 @@ function renderBirthdays() {
   const dateLabel = new Date(2000, m - 1, d).toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
   $('body-birthdays').innerHTML = chipBar('bday', chips, bdayFilter)
     + `<div class="src" style="margin:-4px 0 6px">Born on ${dateLabel} · ranked by how often people are looking them up</div>`
-    + `<div class="scroll" style="max-height:1180px">${rows || '<div class="empty">Nobody in this category today.</div>'}</div>`
+    + `<div class="scroll" style="max-height:640px">${rows || '<div class="empty">Nobody in this category today.</div>'}</div>`
     + (list.length > bdayShown ? `<button class="more-btn" id="bday-more">Show ${Math.min(15, list.length - bdayShown)} more (${list.length - bdayShown} left)</button>` : '');
   $('bday-more')?.addEventListener('click', () => { bdayShown += 15; renderBirthdays(); });
 }
@@ -854,7 +819,7 @@ async function loadFacts() {
     const res = await Promise.allSettled(Array.from({ length: 6 }, () => getJSON('https://uselessfacts.jsph.pl/api/v2/facts/random?language=en')));
     const facts = [...new Set(res.filter(r => r.status === 'fulfilled').map(r => r.value.text.replace(/`/g, "'").trim()))];
     if (!facts.length) throw new Error('Facts service unavailable');
-    $('body-facts').innerHTML = facts.map((f, i) => `<div class="fact"><div class="fn">${i + 1}</div><div>${esc(f)}</div></div>`).join('')
+    $('body-facts').innerHTML = `<div class="facts-grid">${facts.map((f, i) => `<div class="fact"><div class="fn">${i + 1}</div><div>${esc(f)}</div>${copyBtn(f, 'Copy fact')}</div>`).join('')}</div>`
       + '<button class="more-btn" data-reload="facts">↻ Give me different facts</button>'
       + '<div class="src" style="margin-top:8px">Source: uselessfacts.jsph.pl — worth a quick double-check before air</div>';
     stamp('card-facts');
@@ -863,14 +828,13 @@ async function loadFacts() {
 
 /* ═════════════ orchestration ═════════════ */
 function feedCards() {
-  return Promise.allSettled([loadNews(), loadLottery(), loadEvents(), loadMusic(), loadDays(), loadWord(), loadTrending()]);
+  return Promise.allSettled([loadNews(), loadLottery(), loadEvents(), loadMusic(), loadDays(), loadWord(), loadWatercooler()]);
 }
 function reload(what, btn) {
   btn?.classList.add('spin');
   let p;
   switch (what) {
     case 'weather': p = loadWeather(); break;
-    case 'trending': feeds(true); p = loadTrending(); break;
     case 'birthdays': p = loadBirthdays(); break;
     case 'sports': p = loadSports(); break;
     case 'history': p = loadHistory(); break;

@@ -9,9 +9,9 @@ Live at **https://radiodoctorjd.github.io/showprep/**
 | Weather, on-air forecast, sunrise/sunset | Open-Meteo + National Weather Service alerts | Live in the browser |
 | Sports (your teams) | ESPN | Live in the browser (every 5 min, every minute during live games) |
 | Birthdays | Wikipedia "born on this day", ranked by 30-day Wikipedia pageviews | Live in the browser |
-| Today in History, Wikipedia most-read | Wikipedia | Live in the browser |
+| Today in History | Wikipedia | Live in the browser |
 | Random facts | uselessfacts.jsph.pl | Live in the browser |
-| Google search trends, odd news | Google Trends, UPI Odd News | `feeds.json` |
+| Watercooler & Kickers (oddities, feel-good, celebrity buzz, studies & surveys) | UPI Odd News, plus Google News searches of Oddity Central, Good News Network, Sunny Skyz, Upworthy, People, E! News, EW, TMZ, Mental Floss | `feeds.json` |
 | Local news | WCAX, VTDigger, Addison Independent, VermontBiz | `feeds.json` |
 | Community calendar | 921wvtk.com events | `feeds.json` |
 | Lottery jackpots & winning numbers | vtlottery.com | `feeds.json` |
@@ -35,6 +35,7 @@ hand turns it back on.)
 - **Favorite teams:** `CFG.favs` near the top of `assets/app.js`
 - **Location:** `CFG.lat`, `CFG.lon`, `CFG.place` in `assets/app.js`
 - **News feeds / lottery games / sources:** `scripts/fetch-data.mjs`
+- **Watercooler sources and the "keep it light" word filter:** `watercooler()` and `NOT_FOR_KICKERS` in `scripts/fetch-data.mjs`
 
 ## Testing locally
 
