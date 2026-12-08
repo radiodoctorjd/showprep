@@ -143,8 +143,14 @@ const gnUrl = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q)
 /** One Google News search, limited to recent, radio-friendly stories. */
 async function gnSearch(query, { maxDays = 3, label } = {}) {
   const cutoff = Date.now() - maxDays * 864e5;
+  // Google News sometimes answers a burst of searches with "503 busy": wait and retry, up to 3 tries
   let xml;
-  try { xml = await get(gnUrl(query)); } catch { await new Promise(r => setTimeout(r, 2500)); xml = await get(gnUrl(query)); }
+  for (let attempt = 1; ; attempt++) {
+    try { xml = await get(gnUrl(query)); break; } catch (e) {
+      if (attempt >= 3) throw e;
+      await new Promise(r => setTimeout(r, attempt * 3000 + Math.random() * 1500));
+    }
+  }
   return googleNewsItems(xml, 40)
     .filter(i => i.published && Date.parse(i.published) >= cutoff && Date.parse(i.published) <= Date.now() + 36e5)
     .filter(i => i.title.length >= 25 && !NOT_A_STORY.test(i.title) && !LATE_STAR.test(i.title) && !/^(Facebook|YouTube|Instagram|TikTok|X)$/.test(i.source))
@@ -233,12 +239,12 @@ function googleNewsItems(xml, limit) {
 }
 
 async function musicNews() {
-  const gn = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=en-US&gl=US&ceid=US:en`;
   const [ucr, rock, tours] = await Promise.allSettled([
     get('https://ultimateclassicrock.com/feed/'),
-    get(gn('"classic rock" when:3d')),
-    get(gn('(tour OR "new album" OR reunion OR "hall of fame") (band OR singer OR rock) when:2d')),
+    gnSearch('"classic rock" when:3d', { maxDays: 3 }),
+    gnSearch('(tour OR "new album" OR reunion OR "hall of fame") (band OR singer OR rock) when:2d', { maxDays: 2 }),
   ]);
+  const errors = [ucr, rock, tours].filter(r => r.status === 'rejected').map(r => r.reason.message);
   const items = [];
   if (ucr.status === 'fulfilled') {
     for (const i of parseRSS(ucr.value).slice(0, 10)) {
@@ -246,8 +252,8 @@ async function musicNews() {
         summary: clip(text(i.description), 200), image: firstImg(tag(i.block, 'content:encoded') || i.description) });
     }
   }
-  if (rock.status === 'fulfilled') items.push(...googleNewsItems(rock.value, 8));
-  if (tours.status === 'fulfilled') items.push(...googleNewsItems(tours.value, 8));
+  if (rock.status === 'fulfilled') items.push(...rock.value.slice(0, 8));
+  if (tours.status === 'fulfilled') items.push(...tours.value.slice(0, 8));
   const seen = new Set();
   const out = items.filter(i => {
     const k = i.title.toLowerCase().replace(/[^a-z0-9 ]/g, '').slice(0, 45);
@@ -255,8 +261,8 @@ async function musicNews() {
     seen.add(k); return true;
   });
   out.sort((a, b) => (b.published || '').localeCompare(a.published || ''));
-  if (!out.length) throw new Error('no music news');
-  return out.slice(0, 24);
+  if (!out.length) throw new Error(errors.join('; ') || 'no music news');
+  return { items: out.slice(0, 24), errors };
 }
 
 /* ───────────── COMMUNITY CALENDAR (921wvtk.com) ───────────── */
@@ -483,7 +489,7 @@ await Promise.all(Object.entries(jobs).map(async ([key, fn]) => {
   const t0 = Date.now();
   try {
     let v = await fn();
-    if (key === 'news') { if (v.errors.length) data.errors.news = v.errors.join('; '); v = v.items; }
+    if (key === 'news' || key === 'music') { if (v.errors.length) data.errors[key] = v.errors.join('; '); v = v.items; }
     if (key === 'watercooler' && v.errors.length) data.errors.watercooler = v.errors.join('; ');
     data[key] = v;
     console.log(`✓ ${key.padEnd(13)} ${Array.isArray(v) ? v.length + ' items' : 'ok'}  (${Date.now() - t0} ms)`);
