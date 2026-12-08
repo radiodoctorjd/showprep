@@ -827,42 +827,57 @@ async function loadFacts() {
 }
 
 /* ═════════════ DAD JOKES & ONE-LINERS ═════════════ */
-// icanhazdadjoke.com's full list (~750 clean jokes) is walked in a fixed scrambled order,
-// 7 a day, so every computer shows the same set all day and nothing repeats for ~3½ months.
-const JOKES = { perDay: 7, maxLen: 240 };
+// The whole icanhazdadjoke.com list (~750 clean jokes) is loaded once a day and split into
+// dad jokes (setup + punchline) and one-liners. Each list is walked in a fixed scrambled order,
+// so every computer shows the same 4 + 4 all day, with no repeats for about 2½ months.
+const JOKES = { dad: 4, one: 4, maxLen: 240, store: 'showprep-jokes' };
 const gcd = (a, b) => (b ? gcd(b, a % b) : a);
 
 function splitJoke(text) {
   const t = text.replace(/\r/g, '').replace(/[ \t]+/g, ' ').trim();
   if (t.includes('\n')) return { kind: 'Dad joke', body: t };
-  const qa = t.match(/^(.+?\?)\s+(.+)$/);
+  const qa = t.match(/^(.+?\?["”]?)\s+(.+)$/);
   return qa ? { kind: 'Dad joke', setup: qa[1], punch: qa[2], body: t } : { kind: 'One-liner', body: t };
+}
+
+async function jokePool() {
+  const date = todayKey();
+  try {
+    const c = JSON.parse(localStorage.getItem(JOKES.store));
+    if (c?.date === date && c.dad?.length && c.one?.length) return c;
+  } catch { /* no saved list */ }
+  const page = p => getJSON(`https://icanhazdadjoke.com/search?limit=30&page=${p}`, { headers: { Accept: 'application/json' } });
+  const first = await page(1);
+  const rest = await Promise.all(Array.from({ length: Math.max(0, (first.total_pages || 1) - 1) }, (_, i) => page(i + 2)));
+  const byId = new Map();
+  [first, ...rest].flatMap(p => p.results || []).forEach(j => { if (j.joke && j.joke.length <= JOKES.maxLen) byId.set(j.id, j.joke); });
+  if (!byId.size) throw new Error('No jokes returned');
+  const all = [...byId].sort((a, b) => (a[0] < b[0] ? -1 : 1)).map(([, joke]) => splitJoke(joke));
+  const pool = { date, dad: all.filter(j => j.kind === 'Dad joke'), one: all.filter(j => j.kind === 'One-liner') };
+  try { localStorage.setItem(JOKES.store, JSON.stringify(pool)); } catch { /* storage full or blocked */ }
+  return pool;
+}
+
+/** n items from list for the day (or at random), stepping through it in a scrambled order. */
+function pickJokes(list, n, dayNum, shuffle) {
+  const L = list.length;
+  if (!L) return [];
+  let step = Math.round(L * 0.618) | 1;
+  while (gcd(step, L) !== 1) step++;
+  const start = shuffle ? Math.floor(Math.random() * L) : dayNum * n;
+  return Array.from({ length: Math.min(n, L) }, (_, k) => list[((start + k) % L) * step % L]);
 }
 
 async function loadJokes(shuffle = false) {
   loading('body-jokes');
   try {
-    const cache = {};
-    const page = p => (cache[p] ||= getJSON(`https://icanhazdadjoke.com/search?limit=30&page=${p}`, { headers: { Accept: 'application/json' } }));
-    const first = await page(1);
-    const total = first.total_jokes, size = first.limit || 30;
-    if (!total) throw new Error('No jokes returned');
+    const pool = await jokePool();
     const { y, m, d } = etNow();
     const dayNum = Math.floor(Date.UTC(y, m - 1, d) / 864e5);
-    let step = Math.round(total * 0.618) | 1;
-    while (gcd(step, total) !== 1) step += 2;
-    const start = shuffle ? Math.floor(Math.random() * total) : dayNum * JOKES.perDay;
-    // a few spares in case a joke is too long to read on air
-    const idx = Array.from({ length: JOKES.perDay + 5 }, (_, k) => ((start + k) % total) * step % total);
-    const pages = await Promise.all([...new Set(idx.map(i => Math.floor(i / size) + 1))].map(async p => [p, await page(p)]));
-    const byPage = Object.fromEntries(pages);
-    const seen = new Set();
-    const jokes = idx.map(i => byPage[Math.floor(i / size) + 1]?.results?.[i % size]).filter(j => {
-      if (!j || seen.has(j.id) || j.joke.length > JOKES.maxLen) return false;
-      seen.add(j.id);
-      return true;
-    }).slice(0, JOKES.perDay).map(j => splitJoke(j.joke));
-    if (!jokes.length) throw new Error('No jokes returned');
+    const dad = pickJokes(pool.dad, JOKES.dad, dayNum, shuffle);
+    const one = pickJokes(pool.one, JOKES.one, dayNum, shuffle);
+    const jokes = [];
+    for (let i = 0; i < Math.max(dad.length, one.length); i++) { if (dad[i]) jokes.push(dad[i]); if (one[i]) jokes.push(one[i]); }
 
     const dateLabel = new Date(Date.UTC(y, m - 1, d, 12)).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'UTC' });
     $('body-jokes').innerHTML = `<div class="src" style="margin:-4px 0 6px">${shuffle ? 'Bonus jokes, picked at random' : `Today's jokes · ${dateLabel} · the same set on every computer today`}</div>`
@@ -870,7 +885,7 @@ async function loadJokes(shuffle = false) {
         + `<span class="kind">${j.kind}</span>${j.setup ? `<div>${esc(j.setup)}</div><div class="punch">${esc(j.punch)}</div>` : `<div class="jb">${esc(j.body)}</div>`}`
         + `</div>${copyBtn(j.body.replace(/\n/g, ' '), 'Copy joke')}</div>`).join('')}</div>`
       + `<div class="jokes-actions"><button class="more-btn" data-reload="jokes-new">↻ Give me different jokes</button>${shuffle ? '<button class="more-btn" data-reload="jokes">Back to today’s jokes</button>' : ''}</div>`
-      + '<div class="src" style="margin-top:8px">Source: <a href="https://icanhazdadjoke.com/" target="_blank" rel="noopener">icanhazdadjoke.com</a></div>';
+      + '<div class="src" style="margin-top:8px">Source: <a href="https://icanhazdadjoke.com/" target="_blank" rel="noopener">icanhazdadjoke.com</a> · worth a quick read before air</div>';
     stamp('card-jokes');
   } catch (e) { fail('body-jokes', e.message, 'https://icanhazdadjoke.com/'); }
 }
