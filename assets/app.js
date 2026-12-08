@@ -1,7 +1,7 @@
 /* ═══════════════════════════════════════════════════════════
    92.1 WVTK — Show Prep Dashboard
    Live in the browser: weather, sports, birthdays, history,
-   Wikipedia most-read, random facts (APIs that allow it).
+   Wikipedia most-read, random facts, dad jokes (APIs that allow it).
    From feeds.json (built every 15 min by GitHub Actions):
    news, watercooler/kickers, music, calendar, lottery,
    national days, word of the day.
@@ -826,6 +826,55 @@ async function loadFacts() {
   } catch (e) { fail('body-facts', e.message); }
 }
 
+/* ═════════════ DAD JOKES & ONE-LINERS ═════════════ */
+// icanhazdadjoke.com's full list (~750 clean jokes) is walked in a fixed scrambled order,
+// 7 a day, so every computer shows the same set all day and nothing repeats for ~3½ months.
+const JOKES = { perDay: 7, maxLen: 240 };
+const gcd = (a, b) => (b ? gcd(b, a % b) : a);
+
+function splitJoke(text) {
+  const t = text.replace(/\r/g, '').replace(/[ \t]+/g, ' ').trim();
+  if (t.includes('\n')) return { kind: 'Dad joke', body: t };
+  const qa = t.match(/^(.+?\?)\s+(.+)$/);
+  return qa ? { kind: 'Dad joke', setup: qa[1], punch: qa[2], body: t } : { kind: 'One-liner', body: t };
+}
+
+async function loadJokes(shuffle = false) {
+  loading('body-jokes');
+  try {
+    const cache = {};
+    const page = p => (cache[p] ||= getJSON(`https://icanhazdadjoke.com/search?limit=30&page=${p}`, { headers: { Accept: 'application/json' } }));
+    const first = await page(1);
+    const total = first.total_jokes, size = first.limit || 30;
+    if (!total) throw new Error('No jokes returned');
+    const { y, m, d } = etNow();
+    const dayNum = Math.floor(Date.UTC(y, m - 1, d) / 864e5);
+    let step = Math.round(total * 0.618) | 1;
+    while (gcd(step, total) !== 1) step += 2;
+    const start = shuffle ? Math.floor(Math.random() * total) : dayNum * JOKES.perDay;
+    // a few spares in case a joke is too long to read on air
+    const idx = Array.from({ length: JOKES.perDay + 5 }, (_, k) => ((start + k) % total) * step % total);
+    const pages = await Promise.all([...new Set(idx.map(i => Math.floor(i / size) + 1))].map(async p => [p, await page(p)]));
+    const byPage = Object.fromEntries(pages);
+    const seen = new Set();
+    const jokes = idx.map(i => byPage[Math.floor(i / size) + 1]?.results?.[i % size]).filter(j => {
+      if (!j || seen.has(j.id) || j.joke.length > JOKES.maxLen) return false;
+      seen.add(j.id);
+      return true;
+    }).slice(0, JOKES.perDay).map(j => splitJoke(j.joke));
+    if (!jokes.length) throw new Error('No jokes returned');
+
+    const dateLabel = new Date(Date.UTC(y, m - 1, d, 12)).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'UTC' });
+    $('body-jokes').innerHTML = `<div class="src" style="margin:-4px 0 6px">${shuffle ? 'Bonus jokes, picked at random' : `Today's jokes · ${dateLabel} · the same set on every computer today`}</div>`
+      + `<div class="jokes-grid">${jokes.map((j, i) => `<div class="joke"><div class="jn">${i + 1}</div><div class="jt">`
+        + `<span class="kind">${j.kind}</span>${j.setup ? `<div>${esc(j.setup)}</div><div class="punch">${esc(j.punch)}</div>` : `<div class="jb">${esc(j.body)}</div>`}`
+        + `</div>${copyBtn(j.body.replace(/\n/g, ' '), 'Copy joke')}</div>`).join('')}</div>`
+      + `<div class="jokes-actions"><button class="more-btn" data-reload="jokes-new">↻ Give me different jokes</button>${shuffle ? '<button class="more-btn" data-reload="jokes">Back to today’s jokes</button>' : ''}</div>`
+      + '<div class="src" style="margin-top:8px">Source: <a href="https://icanhazdadjoke.com/" target="_blank" rel="noopener">icanhazdadjoke.com</a></div>';
+    stamp('card-jokes');
+  } catch (e) { fail('body-jokes', e.message, 'https://icanhazdadjoke.com/'); }
+}
+
 /* ═════════════ orchestration ═════════════ */
 function feedCards() {
   return Promise.allSettled([loadNews(), loadLottery(), loadEvents(), loadMusic(), loadDays(), loadWord(), loadWatercooler()]);
@@ -839,6 +888,8 @@ function reload(what, btn) {
     case 'sports': p = loadSports(); break;
     case 'history': p = loadHistory(); break;
     case 'facts': p = loadFacts(); break;
+    case 'jokes': p = loadJokes(); break;
+    case 'jokes-new': p = loadJokes(true); break;
     case 'feeds': feeds(true); p = feedCards(); break;
     default: p = Promise.resolve();
   }
@@ -848,7 +899,7 @@ async function refreshAll() {
   const btn = $('refresh-all');
   btn.disabled = true; btn.textContent = '↻ Refreshing…';
   feeds(true);
-  await Promise.allSettled([loadWeather(), loadBirthdays(), loadSports(), loadHistory(), loadFacts(), feedCards()]);
+  await Promise.allSettled([loadWeather(), loadBirthdays(), loadSports(), loadHistory(), loadFacts(), loadJokes(), feedCards()]);
   btn.disabled = false; btn.textContent = '↻ Refresh all';
 }
 $('refresh-all').addEventListener('click', refreshAll);

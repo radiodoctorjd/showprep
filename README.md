@@ -11,6 +11,7 @@ Live at **https://radiodoctorjd.github.io/showprep/**
 | Birthdays | Wikipedia "born on this day", ranked by 30-day Wikipedia pageviews | Live in the browser |
 | Today in History | Wikipedia | Live in the browser |
 | Random facts | uselessfacts.jsph.pl | Live in the browser |
+| Dad jokes & one-liners (7 a day, same set on every computer) | icanhazdadjoke.com | Live in the browser |
 | Watercooler & Kickers (oddities, feel-good, celebrity buzz, studies & surveys) | UPI Odd News, plus Google News searches of Oddity Central, Good News Network, Sunny Skyz, Upworthy, People, E! News, EW, TMZ, Mental Floss | `feeds.json` |
 | Local news | WCAX, VTDigger, Addison Independent, VermontBiz | `feeds.json` |
 | Community calendar | 921wvtk.com events | `feeds.json` |

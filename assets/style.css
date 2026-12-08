@@ -7,7 +7,7 @@
   --radius:14px;
   --c-weather:#0284C7; --c-trend:#E11D48; --c-bday:#DB2777; --c-news:#EA580C; --c-lotto:#CA8A04;
   --c-sports:#16A34A; --c-events:#0D9488; --c-music:#7C3AED; --c-history:#B45309; --c-days:#4F46E5;
-  --c-word:#BE185D; --c-facts:#2563EB;
+  --c-word:#BE185D; --c-facts:#2563EB; --c-jokes:#65A30D;
   --ball:#FFFFFF; --ball-ink:#141820; --ball-line:#CBD0D8;
 }
 [data-theme="dark"]{
@@ -69,7 +69,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .card{--accent:var(--brand);background:var(--panel);border-radius:var(--radius);box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0;overflow:hidden}
 .c-weather{--accent:var(--c-weather)} .c-trend{--accent:var(--c-trend)} .c-bday{--accent:var(--c-bday)} .c-news{--accent:var(--c-news)}
 .c-lotto{--accent:var(--c-lotto)} .c-sports{--accent:var(--c-sports)} .c-events{--accent:var(--c-events)} .c-music{--accent:var(--c-music)}
-.c-history{--accent:var(--c-history)} .c-days{--accent:var(--c-days)} .c-word{--accent:var(--c-word)} .c-facts{--accent:var(--c-facts)}
+.c-history{--accent:var(--c-history)} .c-days{--accent:var(--c-days)} .c-word{--accent:var(--c-word)} .c-facts{--accent:var(--c-facts)} .c-jokes{--accent:var(--c-jokes)}
 .card-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 14px 10px 16px;border-bottom:1px solid var(--line-2);
   background:linear-gradient(90deg,var(--accent) 0 4px,transparent 4px)}
 .card-head h2{font:600 14px/1 Oswald,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:8px}
@@ -249,6 +249,17 @@ details.dyk p{margin-top:5px;line-height:1.5}
 .fact:last-child{border-bottom:0}
 .fact .fn{font:600 15px/1.4 Oswald,sans-serif;color:var(--c-facts);min-width:16px}
 
+/* ── Dad jokes ── */
+.jokes-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.joke{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line-2);font-size:14.5px;line-height:1.5}
+.joke .jn{font:600 15px/1.4 Oswald,sans-serif;color:var(--c-jokes);min-width:16px}
+.joke .jt{flex:1;min-width:0}
+.joke .jb{white-space:pre-line}
+.joke .kind{display:block;font:600 10px/1.2 Inter,sans-serif;text-transform:uppercase;letter-spacing:1px;color:var(--c-jokes);margin-bottom:3px}
+.joke .punch{font-weight:600;margin-top:3px}
+.jokes-actions{display:flex;gap:8px;flex-wrap:wrap}
+.jokes-actions .more-btn{flex:1}
+
 /* footer & toast */
 .foot{text-align:center;padding:18px 20px 26px;color:var(--dim);font-size:12px}
 .foot span{color:var(--brand)}
@@ -275,6 +286,7 @@ details.dyk p{margin-top:5px;line-height:1.5}
   .rundown{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 12px}
   .wc-cols{grid-template-columns:1fr}
   .facts-grid{grid-template-columns:1fr}
+  .jokes-grid{grid-template-columns:1fr}
   .wx{grid-template-columns:1fr}
   .wx-days{grid-template-columns:repeat(4,minmax(0,1fr))}
   .feed-status .label{display:none}
