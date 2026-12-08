@@ -1,0 +1,44 @@
+# 92.1 WVTK — Show Prep Dashboard
+
+Live at **https://radiodoctorjd.github.io/showprep/**
+
+## How it works
+
+| Section | Where the data comes from | How it's fetched |
+|---|---|---|
+| Weather, on-air forecast, sunrise/sunset | Open-Meteo + National Weather Service alerts | Live in the browser |
+| Sports (your teams) | ESPN | Live in the browser (every 5 min, every minute during live games) |
+| Birthdays | Wikipedia "born on this day", ranked by 30-day Wikipedia pageviews | Live in the browser |
+| Today in History, Wikipedia most-read | Wikipedia | Live in the browser |
+| Random facts | uselessfacts.jsph.pl | Live in the browser |
+| Google search trends, odd news | Google Trends, UPI Odd News | `feeds.json` |
+| Local news | WCAX, VTDigger, Addison Independent, VermontBiz | `feeds.json` |
+| Community calendar | 921wvtk.com events | `feeds.json` |
+| Lottery jackpots & winning numbers | vtlottery.com | `feeds.json` |
+| Music news | Ultimate Classic Rock, Google News | `feeds.json` |
+| National days | nationaltoday.com | `feeds.json` |
+| Word of the day | Merriam-Webster | `feeds.json` |
+
+Sites that don't allow browsers to read them directly are fetched by
+`scripts/fetch-data.mjs`, which the **Update show prep data** GitHub Action runs every
+15 minutes. It publishes `feeds.json` to the `data` branch (kept as a single commit, so
+history doesn't pile up), and the page reads it from `raw.githubusercontent.com`.
+No CORS proxies or API keys are involved.
+
+The green/amber/red pill in the top bar shows how fresh `feeds.json` is; click it to open
+the Action. If it goes amber/red, open **Actions → Update show prep data → Run workflow**.
+(GitHub pauses scheduled workflows in repos with no activity for 60 days; running it by
+hand turns it back on.)
+
+## Changing things
+
+- **Favorite teams:** `CFG.favs` near the top of `assets/app.js`
+- **Location:** `CFG.lat`, `CFG.lon`, `CFG.place` in `assets/app.js`
+- **News feeds / lottery games / sources:** `scripts/fetch-data.mjs`
+
+## Testing locally
+
+```bash
+node scripts/fetch-data.mjs data/feeds.json   # Node 20+
+python3 -m http.server 8000                    # then open http://localhost:8000
+```

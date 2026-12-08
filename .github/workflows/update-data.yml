@@ -1,0 +1,50 @@
+name: Update show prep data
+
+# Fetches the RSS feeds, Google Trends, VT Lottery, National Today and
+# Merriam-Webster data server-side and publishes it as feeds.json on the
+# `data` branch. The page reads it from raw.githubusercontent.com, so no
+# CORS proxies are needed. The `data` branch is rewritten as a single commit
+# each run, so it never grows and main's history stays clean.
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'   # every 15 minutes
+  workflow_dispatch:                # "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/fetch-data.mjs'
+      - '.github/workflows/update-data.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch feeds
+        run: node scripts/fetch-data.mjs out/feeds.json
+
+      - name: Publish to the data branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd out
+          git init -q -b data
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add feeds.json
+          git commit -q -m "Show prep data $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
