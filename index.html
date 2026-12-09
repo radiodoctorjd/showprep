@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/style.css?v=2026-12-08-jokes2" />
+  <link rel="stylesheet" href="assets/style.css?v=2026-12-09-refresh" />
   <script>
     // Apply the saved theme before first paint so there's no flash
     document.documentElement.dataset.theme = localStorage.getItem('showprep-theme') || 'light';
@@ -28,7 +28,7 @@
     <div id="date-display"></div>
   </div>
   <div class="top-actions">
-    <a id="feed-status" class="feed-status" href="https://github.com/radiodoctorjd/showprep/actions/workflows/update-data.yml" target="_blank" rel="noopener" title="Server feeds (news, kickers, lottery, calendar…) refresh every 15 minutes">
+    <a id="feed-status" class="feed-status" href="https://github.com/radiodoctorjd/showprep/actions/workflows/update-data.yml" target="_blank" rel="noopener" title="Feed update settings">
       <span class="dot"></span><span class="label">Checking feeds…</span>
     </a>
     <button id="theme-btn" class="icon-btn" title="Toggle dark mode" aria-label="Toggle dark mode">☾</button>
@@ -120,8 +120,37 @@
   <div class="foot-sources">Sources: Open-Meteo · National Weather Service · Wikipedia · UPI · Oddity Central · Good News Network · People · E! News · Entertainment Weekly · TMZ · Mental Floss · WCAX · VTDigger · Addison Independent · VermontBiz · 921wvtk.com · Vermont Lottery · ESPN · Ultimate Classic Rock · Google News · National Today · Merriam-Webster · uselessfacts · icanhazdadjoke</div>
 </footer>
 
+<dialog id="update-dialog" class="dlg" aria-labelledby="dlg-title">
+  <form method="dialog">
+    <button class="dlg-close" value="close" aria-label="Close">✕</button>
+    <h3 id="dlg-title">Feed updates</h3>
+    <p id="dlg-age"></p>
+    <div class="dlg-actions">
+      <button type="button" id="dlg-update" class="primary-btn">↻ Update feeds now</button>
+      <a href="https://github.com/radiodoctorjd/showprep/actions/workflows/update-data.yml" target="_blank" rel="noopener">Open the updater on GitHub →</a>
+    </div>
+    <p class="dlg-note">Without a saved key, “Update feeds now” opens GitHub — press <b>Run workflow</b> there, and the new feeds appear here in about a minute.</p>
+
+    <h4>One-click updates on this computer</h4>
+    <p class="dlg-note">Save a GitHub key once and <b>Refresh all</b> will update the feeds by itself — and while this page is open it keeps them fresh automatically. The key stays in this browser only; it is never part of the website.</p>
+    <ol class="dlg-steps">
+      <li>Signed in to GitHub, open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">New fine-grained token</a>.</li>
+      <li>Name it <i>Show prep refresh</i> and pick the longest expiration offered.</li>
+      <li>Repository access: <b>Only select repositories</b> → <b>showprep</b>.</li>
+      <li>Repository permissions: <b>Actions</b> → <i>Read and write</i>, and <b>Contents</b> → <i>Read-only</i>.</li>
+      <li>Click <b>Generate token</b>, copy it, and paste it below.</li>
+    </ol>
+    <div class="dlg-key-row">
+      <input id="dlg-key" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" aria-label="GitHub key" />
+      <button type="button" id="dlg-save" class="primary-btn">Save &amp; test</button>
+    </div>
+    <p id="dlg-msg" class="dlg-msg" role="status"></p>
+    <button type="button" id="dlg-forget" class="link-btn" hidden>Remove the saved key from this computer</button>
+  </form>
+</dialog>
+
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-<script src="assets/app.js?v=2026-12-08-jokes2"></script>
+<script src="assets/app.js?v=2026-12-09-refresh"></script>
 </body>
 </html>

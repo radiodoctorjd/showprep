@@ -26,10 +26,12 @@ Sites that don't allow browsers to read them directly are fetched by
 history doesn't pile up), and the page reads it from `raw.githubusercontent.com`.
 No CORS proxies or API keys are involved.
 
-The green/amber/red pill in the top bar shows how fresh `feeds.json` is; click it to open
-the Action. If it goes amber/red, open **Actions → Update show prep data → Run workflow**.
-(GitHub pauses scheduled workflows in repos with no activity for 60 days; running it by
-hand turns it back on.)
+GitHub's timer is unreliable (it can skip hours at a time), so the page can also start the
+updater itself. Click the **Feeds updated…** pill in the top bar and save a GitHub key once
+(a fine-grained token limited to this repo: Actions read & write, Contents read-only). After
+that, **Refresh all** updates stale feeds by itself, and while the page is open it keeps them
+fresh automatically. The key is stored only in that computer's browser, never in the site.
+Without a key, the pill's **Update feeds now** button opens GitHub's **Run workflow** page.
 
 ## Changing things
 

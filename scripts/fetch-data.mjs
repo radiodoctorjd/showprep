@@ -133,7 +133,7 @@ async function localNews() {
 /* ───────────── WATERCOOLER (kickers, feel-good, celebrity buzz, talk topics) ───────────── */
 
 // Keeps light segments light: no crime, deaths, politics or adult content.
-const NOT_FOR_KICKERS = /\b(kill(s|ed|ing)?|dead|death|deaths|die[sd]?|dying|shot|shoot(s|ing)?|murder\w*|suicide|homicide|stab\w*|porn\w*|sex\w*|rape\w*|abus\w*|assault\w*|overdose\w*|fentanyl|arrest\w*|charged|indict\w*|lawsuit|sued|trump|biden|vance|harris|congress|senate|senator|gop|democrats?|republicans?|election|ballot|voters?|approval rating|labour|tory|tories|parliament|minister|governor|mayor|poll tax|tariffs?|gaza|israel|ukraine|russia|war|shooting|crash|fatal\w*|cancer|funeral|grief|grieving|obituary|terror\w*|gun\w*|weapon\w*|police|cops?|deputies)\b/i;
+const NOT_FOR_KICKERS = /\b(kill(s|ed|ing)?|dead|death|deaths|die[sd]?|dying|shot|shoot(s|ing)?|murder\w*|suicide|homicide|stab\w*|porn\w*|sex\w*|rape\w*|abus\w*|assault\w*|overdose\w*|fentanyl|arrest\w*|charged|indict\w*|lawsuit|sued|trump|biden|vance|harris|congress|senate|senator|gop|democrats?|republicans?|election|ballot|voters?|approval rating|president\w*|politic\w*|campaign\w*|candidate\w*|aoc|ocasio|white house|governor\w*|labour|tory|tories|parliament|minister|governor|mayor|poll tax|tariffs?|gaza|israel|ukraine|russia|war|shooting|crash|fatal\w*|cancer|funeral|grief|grieving|obituary|terror\w*|gun\w*|weapon\w*|police|cops?|deputies)\b/i;
 
 const NOT_A_STORY = /^(-|breaking|latest|home\b)|news, entertainment news|^[^ ]+ - /i;
 const LATE_STAR = /\blate (actor|actress|singer|star|musician|rocker|comedian)\b/i;

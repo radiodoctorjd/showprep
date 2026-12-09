@@ -170,8 +170,144 @@ function updateFeedStatus(d) {
   el.classList.add(mins < 45 ? 'ok' : mins < 180 ? 'stale' : 'down');
   el.querySelector('.label').textContent = `Feeds updated ${ago(d.generated)}`;
   const errs = Object.entries(d.errors || {});
-  el.title = errs.length ? 'Some sources had trouble:\n' + errs.map(([k, v]) => `• ${k}: ${v}`).join('\n') : 'All server feeds OK — refreshed every 15 minutes';
+  el.title = (errs.length ? 'Some sources had trouble:\n' + errs.map(([k, v]) => `• ${k}: ${v}`).join('\n') : 'All server feeds OK')
+    + '\nClick for feed update settings';
 }
+/* ═════════════ ON-DEMAND FEED UPDATES ═════════════
+   GitHub's own timer is unreliable, so the page can ask GitHub to run the
+   updater itself. That needs a GitHub key saved once in this browser (never in
+   the site's code): a fine-grained token limited to this repo's Actions. */
+const GH = { repo: 'radiodoctorjd/showprep', workflow: 'update-data.yml' };
+const GH_RUN_PAGE = `https://github.com/${GH.repo}/actions/workflows/${GH.workflow}`;
+const STALE_MIN = 20;
+const ghKey = {
+  get: () => localStorage.getItem('showprep-gh-key') || '',
+  set: v => localStorage.setItem('showprep-gh-key', v.trim()),
+  clear: () => localStorage.removeItem('showprep-gh-key'),
+};
+const feedAgeMin = () => (FEEDS ? (Date.now() - Date.parse(FEEDS.generated)) / 60000 : Infinity);
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+let updating = null;
+
+function ghApi(path, opts = {}) {
+  const key = ghKey.get();
+  return fetch(`https://api.github.com/repos/${GH.repo}${path}`, {
+    cache: 'no-store',
+    ...opts,
+    headers: { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(key ? { Authorization: `Bearer ${key}` } : {}), ...opts.headers },
+  });
+}
+/** Read feeds.json straight from GitHub's API — the public file server caches it for up to 5 minutes. */
+async function fetchFeedsFresh() {
+  const r = await ghApi('/contents/feeds.json?ref=data', { headers: { Accept: 'application/vnd.github.raw+json' } });
+  if (!r.ok) throw new Error(`GitHub returned ${r.status}`);
+  return r.json();
+}
+function setFeedBusy(label) {
+  const el = $('feed-status');
+  el.classList.remove('ok', 'stale', 'down');
+  el.classList.add('busy');
+  el.querySelector('.label').textContent = label;
+}
+/**
+ * Ask GitHub to run the feed updater, wait for the new feeds.json, then redraw the feed cards.
+ * quiet: no dialog or error toasts (used for automatic background updates).
+ */
+function requestUpdate({ quiet = false } = {}) {
+  if (updating) return updating;
+  if (!ghKey.get()) { if (!quiet) openUpdateDialog(); return Promise.resolve(false); }
+  updating = (async () => {
+    const lastDispatch = +localStorage.getItem('showprep-last-dispatch') || 0;
+    let since = lastDispatch;
+    try {
+      setFeedBusy('Updating feeds…');
+      // Don't start a second run if one was started in the last 4 minutes (another tab, or a double click)
+      if (Date.now() - lastDispatch > 4 * 60e3) {
+        const r = await ghApi(`/actions/workflows/${GH.workflow}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main' }) });
+        if ([401, 403, 404].includes(r.status)) throw Object.assign(new Error('GitHub refused the saved key'), { badKey: true });
+        if (!r.ok) throw new Error(`GitHub returned ${r.status}`);
+        since = Date.now();
+        localStorage.setItem('showprep-last-dispatch', String(since));
+      }
+      // A run takes about a minute. Watch for a feeds.json newer than the request.
+      const deadline = Date.now() + 4 * 60e3;
+      await sleep(25e3);
+      while (Date.now() < deadline) {
+        try {
+          const d = await fetchFeedsFresh();
+          if (Date.parse(d.generated) >= since - 30e3) {
+            FEEDS = d;
+            feedsPromise = Promise.resolve(d);
+            updateFeedStatus(d);
+            await feedCards();
+            if (!quiet) toast('Feeds updated');
+            return true;
+          }
+        } catch { /* keep waiting */ }
+        await sleep(8e3);
+      }
+      if (!quiet) toast('GitHub is slow right now — the new feeds will appear on the next refresh');
+      return false;
+    } catch (e) {
+      if (!quiet) {
+        toast(e.badKey ? 'GitHub refused the saved key — check it in Feed settings' : `Couldn't start the update: ${e.message}`);
+        if (e.badKey) openUpdateDialog();
+      }
+      return false;
+    } finally {
+      updating = null;
+      $('feed-status').classList.remove('busy');
+      updateFeedStatus(FEEDS);
+    }
+  })();
+  return updating;
+}
+/** Update automatically when this page is open and the feeds are stale (needs a saved key). */
+function autoUpdateIfStale() {
+  if (ghKey.get() && feedAgeMin() > STALE_MIN) requestUpdate({ quiet: true });
+}
+
+function openUpdateDialog() {
+  const dlg = $('update-dialog');
+  const age = FEEDS ? `The news, kickers, lottery and calendar feeds were last updated <b>${ago(FEEDS.generated)}</b>.` : 'The feeds could not be loaded.';
+  $('dlg-age').innerHTML = age;
+  $('dlg-key').value = '';
+  $('dlg-key').placeholder = ghKey.get() ? 'A key is saved on this computer ✓' : 'github_pat_…';
+  $('dlg-forget').hidden = !ghKey.get();
+  $('dlg-msg').textContent = '';
+  if (!dlg.open) dlg.showModal();
+}
+$('feed-status').addEventListener('click', e => { e.preventDefault(); openUpdateDialog(); });
+$('dlg-update').addEventListener('click', () => {
+  if (ghKey.get()) { $('update-dialog').close(); requestUpdate(); }
+  else window.open(GH_RUN_PAGE, '_blank', 'noopener');
+});
+$('dlg-save').addEventListener('click', async () => {
+  const v = $('dlg-key').value.trim();
+  const msg = $('dlg-msg');
+  if (!v) { msg.textContent = 'Paste the key first.'; return; }
+  msg.textContent = 'Checking the key with GitHub…';
+  const prev = ghKey.get();
+  ghKey.set(v);
+  try {
+    const r = await ghApi(`/actions/workflows/${GH.workflow}`);
+    if (!r.ok) throw new Error(r.status);
+    msg.textContent = '✓ Saved. Updating the feeds now…';
+    localStorage.removeItem('showprep-last-dispatch');
+    setTimeout(() => $('update-dialog').close(), 900);
+    requestUpdate();
+  } catch (e) {
+    if (prev) ghKey.set(prev); else ghKey.clear();
+    msg.textContent = `GitHub didn't accept that key (${e.message}). Check that it's for the showprep repository with Actions: Read and write.`;
+  }
+});
+$('dlg-forget').addEventListener('click', () => {
+  ghKey.clear();
+  $('dlg-forget').hidden = true;
+  $('dlg-key').placeholder = 'github_pat_…';
+  $('dlg-msg').textContent = 'Key removed from this computer.';
+});
+
 /** Render a feed-backed card, handling the "feed missing" and "this source failed" cases. */
 async function fromFeed(bodyId, cardId, key, render, sourceLink) {
   try {
@@ -180,7 +316,7 @@ async function fromFeed(bodyId, cardId, key, render, sourceLink) {
     render(d[key], d);
     stamp(cardId, d.generated, 'As of');
   } catch (e) {
-    fail(bodyId, `${e.message}. The feed updater runs every 15 minutes.`, sourceLink);
+    fail(bodyId, `${e.message}. Click “Feeds” in the top bar to update them.`, sourceLink);
   }
 }
 
@@ -910,18 +1046,22 @@ function reload(what, btn) {
   }
   Promise.resolve(p).finally(() => btn?.classList.remove('spin'));
 }
-async function refreshAll() {
+async function refreshAll(manual = false) {
   const btn = $('refresh-all');
   btn.disabled = true; btn.textContent = '↻ Refreshing…';
   feeds(true);
   await Promise.allSettled([loadWeather(), loadBirthdays(), loadSports(), loadHistory(), loadFacts(), loadJokes(), feedCards()]);
   btn.disabled = false; btn.textContent = '↻ Refresh all';
+  // Stale feeds? Ask GitHub for fresh ones. A manual click with no key saved opens the settings dialog.
+  if (feedAgeMin() > STALE_MIN) {
+    if (manual) requestUpdate(); else autoUpdateIfStale();
+  }
 }
-$('refresh-all').addEventListener('click', refreshAll);
+$('refresh-all').addEventListener('click', () => refreshAll(true));
 
 // Background refresh: feeds every 10 min, weather every 15. Reload everything when the date rolls over.
 let currentDay = todayKey();
-setInterval(() => { feeds(true); feedCards(); }, 10 * 60e3);
+setInterval(() => { feeds(true).then(autoUpdateIfStale, autoUpdateIfStale); feedCards(); }, 10 * 60e3);
 setInterval(loadWeather, 15 * 60e3);
 setInterval(() => { if (todayKey() !== currentDay) { currentDay = todayKey(); refreshAll(); } }, 60e3);
 setInterval(() => FEEDS && updateFeedStatus(FEEDS), 60e3);
