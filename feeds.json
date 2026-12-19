@@ -1,0 +1,1687 @@
+{
+ "generated": "2026-12-19T15:30:55.223Z",
+ "errors": {},
+ "word": {
+  "word": "contiguous",
+  "pronunciation": "kun-TIG-yuh-wus",
+  "partOfSpeech": "adjective",
+  "definition": "Contiguous is a formal word used to describe things that touch each other or are immediately next to each other in time or sequence.",
+  "usage": [
+   "Studying abroad in France made it much cheaper for us to travel to contiguous countries."
+  ],
+  "example": "“... the pair selected the Philly starting point because it was one of the few multistate stretches that offered mostly contiguous sidewalk, bike lanes, and trails. The route is somewhat of a Google Maps marvel. The duo spent two weeks in a real car charting their journey and dropping pins to generate a custom path.”…",
+  "didYouKnow": "Time to get a little closer with contiguous , a word likely most familiar in the phrase “contiguous United States.” This region comprises the collective states within the U.S. that connect geographically by shared borders, as well as the nation’s capital, Washington D.C. Looking for a word to describe freestanding states like Hawaii and Alaska, or seabound territories along the lines of Guam and American Samoa? Contiguous has a direct antonym: noncontiguous . Both come from the Latin verb contingere , meaning “to be in contact with.”",
+  "link": "https://www.merriam-webster.com/word-of-the-day/contiguous-2026-12-19",
+  "audio": "https://rss.art19.com/episodes/a0ca986d-6a60-49ae-8e44-dda58ec98b65.mp3",
+  "date": "2026-12-19T05:00:01.000Z"
+ },
+ "nationalDays": {
+  "today": [
+   {
+    "name": "National Hard Candy Day",
+    "link": "https://nationaltoday.com/national-hard-candy-day/",
+    "category": "Food & Beverage",
+    "image": "https://nationaltoday.com/wp-content/uploads/2020/12/National-Hard-Candy-Day-1.jpg"
+   },
+   {
+    "name": "Goa Liberation Day",
+    "link": "https://nationaltoday.com/goa-liberation-day/",
+    "category": "Cultural",
+    "image": "https://nationaltoday.com/wp-content/uploads/2020/12/GOA-LIBERATION-.jpg"
+   },
+   {
+    "name": "Look for an Evergreen Day",
+    "link": "https://nationaltoday.com/look-evergreen-day/",
+    "category": "Fun",
+    "image": "https://nationaltoday.com/wp-content/uploads/2020/12/Evergreen-Day-1.jpg"
+   },
+   {
+    "name": "National Emo Day",
+    "link": "https://nationaltoday.com/national-emo-day/",
+    "category": "Cultural",
+    "image": "https://nationaltoday.com/wp-content/uploads/2020/12/National-Emo-Day-1.jpg"
+   },
+   {
+    "name": "National Heroes and Heroines Day",
+    "link": "https://nationaltoday.com/national-heroes-and-heroines-day/",
+    "category": "Federal",
+    "image": "https://nationaltoday.com/wp-content/uploads/2022/07/lkjhgfhjkl-9-min-13.jpg"
+   },
+   {
+    "name": "National Oatmeal Muffin Day",
+    "link": "https://nationaltoday.com/national-oatmeal-muffin-day/",
+    "category": "Food & Beverage",
+    "image": "https://nationaltoday.com/wp-content/uploads/2020/12/muffins.jpg"
+   },
+   {
+    "name": "National Underdog Day",
+    "link": "https://nationaltoday.com/national-underdog-day/",
+    "category": "Special Interest",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/11/underdog-day.jpg"
+   },
+   {
+    "name": "Underdog Day",
+    "link": "https://nationaltoday.com/underdog-day/",
+    "category": "Special Interest",
+    "image": "https://nationaltoday.com/wp-content/uploads/2022/08/26-Underdog-Day.jpg"
+   }
+  ],
+  "tomorrow": [
+   {
+    "name": "National Sangria Day",
+    "link": "https://nationaltoday.com/national-sangria-day/",
+    "category": "Food & Beverage",
+    "image": "https://nationaltoday.com/wp-content/uploads/2019/12/national-sangria-day.jpg"
+   },
+   {
+    "name": "Cathode-Ray Tube Day",
+    "link": "https://nationaltoday.com/cathode-ray-tube-day/",
+    "category": "Fun",
+    "image": "https://nationaltoday.com/wp-content/uploads/2022/06/Cathode-Ray-Tube-Day.jpg"
+   },
+   {
+    "name": "Dot Your I’s Day",
+    "link": "https://nationaltoday.com/dot-your-is-day/",
+    "category": "Special Interest",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/12/Dot-Your-is-Day.jpg"
+   },
+   {
+    "name": "Festival of Winter Walks",
+    "link": "https://nationaltoday.com/festival-of-winter-walks/",
+    "category": "Special Interest",
+    "image": "https://nationaltoday.com/wp-content/uploads/2022/09/4568298-min.jpg"
+   },
+   {
+    "name": "Games Day",
+    "link": "https://nationaltoday.com/games-day/",
+    "category": "Arts & Entertainment",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/10/Games-Day.jpg"
+   },
+   {
+    "name": "Go Caroling Day",
+    "link": "https://nationaltoday.com/go-caroling-day/",
+    "category": "Arts & Entertainment",
+    "image": "https://nationaltoday.com/wp-content/uploads/2020/12/Go-Caroling-Day-1.jpg"
+   },
+   {
+    "name": "Macao SARE Day",
+    "link": "https://nationaltoday.com/macao-sare-day/",
+    "category": "Cultural",
+    "image": "https://nationaltoday.com/wp-content/uploads/2022/07/Frame-168-min.jpg"
+   },
+   {
+    "name": "Mudd Day",
+    "link": "https://nationaltoday.com/mudd-day/",
+    "category": "Special Interest",
+    "image": "https://nationaltoday.com/wp-content/uploads/2022/06/Mudd-Day.jpg"
+   },
+   {
+    "name": "National Wreaths Across America Day",
+    "link": "https://nationaltoday.com/national-wreaths-across-america-day/",
+    "category": "Cause",
+    "image": "https://nationaltoday.com/wp-content/uploads/2020/12/National-Wreaths-Across-America-Day-1.jpg"
+   },
+   {
+    "name": "Sacagawea Day",
+    "link": "https://nationaltoday.com/sacagawea-day/",
+    "category": "Cultural",
+    "image": "https://nationaltoday.com/wp-content/uploads/2022/08/27-Sacagawea-Day.jpg"
+   }
+  ],
+  "date": "2026-12-19"
+ },
+ "music": [
+  {
+   "title": "Complete List Of The Stooges Band Members",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZmdsSDcxNEVlNnlnTHBITkQ1UkN0UGotT0dkRW1tTlZXTzBfZWVPcGplSGQ1VTlOeU5lQUFSTFpGcVp6N2EzdGNZMjhNZmxaY3FjYWFRQTlDS1FLNkZ2X05iVGxoYV9RS2hzMW9tMURudVZTcUl2U2JzUmFnYWFfOXNHVQ?oc=5",
+   "published": "2026-12-19T14:00:56.000Z",
+   "source": "Classic Rock History"
+  },
+  {
+   "title": "Sidecar’s “Over Now” Blends Americana And Classic Rock Inflences",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLUtKN3hLYUpaREp5OTR5Mnk5bGFrRVNSS0RkaXlabV9rU2JucU5MOHp6dnNiTzBNZk8xb1FnZWljUTJ0eFBtcmFYaS1ZNThPVUJTaDVRa3JYZHdGYTFLdWU1MGxnSmg0VUUwOHJ2RDhEdk1fR1dnZFAtWTNhanBER0gzUURtMW9RVUpyS0xzWFhLVGc0Qm1sLUJreU1HRmow?oc=5",
+   "published": "2026-12-19T14:00:00.000Z",
+   "source": "Wildfire Music + News"
+  },
+  {
+   "title": "Stage Tour Review – Failed Band Reunion",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5eDVJTHFSU0VOLXN3YTVPcmlBMjBDRFdkLW1id1ZORzljdmxoUDJkbGZ1MGd3QzFGMXIxSDhoVkU5Q1Q0Sk1uUGpzcEJTZkw2UldGeFRXcUNhSm44aW44?oc=5",
+   "published": "2026-12-19T12:05:48.000Z",
+   "source": "COGconnected"
+  },
+  {
+   "title": "Ciguë 'Age Of Panic' New Album Out Now: French Industrial Electro-Rock Four-Piece Release Fifth Album",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU25ac1FvUmhPcF9xbFdncDVOeGFwM2t6R1hHWjJBT1Bob2ZWN25WS0dGWTRhYVpUMmVuMjNHMkZvUzVNLXNJTm1kYVc4WFJjWTdFdFNUcTY5N1hyR0NSVE8wS2Y0UmQ2UC1sQ2huWVB2eV9leWlxZDdGNzQ1LXdmU0ZaTVZua21scTBuNjdRTDRJZnNHU1dlN2xDTE1tWkUwMGlpU1ZrZnVuejJsSlFmU05CRHhJTDR0OExKQjVrbjEweVMtZDVvN0V4STVFbUJNdTRXQlFHZmFtdw?oc=5",
+   "published": "2026-12-19T11:51:38.000Z",
+   "source": "All Music Magazine UK"
+  },
+  {
+   "title": "Faith No More Reunites for First Show in Over a Decade: Set List",
+   "link": "https://ultimateclassicrock.com/faith-no-more-reunion-first-show-set-list/",
+   "published": "2026-12-19T08:10:57.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "The hometown show was a precursor to the band's upcoming 2027 tour. Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "The 12 days of classic rock",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTTZ2b2ZoaWJRRkpZNXBWamZhWDhuQ1E1X0hKQ0FRaXFQRnZ5SVlXOXRLSTRTUFUwMTVfU1ZHUHN5YXU2ZnpzeUc1RXZhN1ZkYS1WeVpMTy1TdzBBR0xWU3NfQ29HQUFVaW9lOU41QnE4WGxoMnhtaV9JZVpqcXF2MkdNa0xkcDFOQ29ZUzBpSQ?oc=5",
+   "published": "2026-12-19T03:22:33.000Z",
+   "source": "Halston Media Group"
+  },
+  {
+   "title": "Concert Review: Mihali Brings Mihalidaze Tour to Paradise Rock Club in Boston",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNS15bkpQYXdtMjA2RVZhT0xDdUZuMnNCbUc2TkxPcXFrbUEySFFjRHEycmZGQnk1R1NaZE9kMWloLXNGVWVjdjhxNk54Y0JfY2cxZ09sY1EzYTJ4enpqQ3p0YXhiRXM0cUdPWWJjUnYzLXdSTU44bFF3TEJnekRLMVRfVFdLdw?oc=5",
+   "published": "2026-12-19T01:51:26.000Z",
+   "source": "Rock DNA Magazine"
+  },
+  {
+   "title": "3 Classic Rock Songs From 1964 That We Hear All the Time When We Walk Into Record Stores",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV0FSbjFHaHdiVHczWlJNR1NFZVdhNC0wbEhwQ3o3Um5wSlVEZ09LMGdROGI2LXlrX25MWWREYmhLZnJRZ0loTUxRVHBTUTlSUWtBdlNMV250THdYdEtkR2tDUE1RUnlMYnFuOHg3eER0S0xja1p5SzB2TTlnRmthMVdCZVhsZ0pOT1d3VjBZRXo1SExMU1JmZFMyOFltbnVWOUVUUVRXQlY2aXRiM2ppVjRkSi1UVjB3SEZiWDRBRzFfNmtwQkpTcU9DSWswU0F2RTZaSUYwa0N5R2xCQ2JkcklrQnNOREx3SHBuRg?oc=5",
+   "published": "2026-12-19T01:40:01.000Z",
+   "source": "NewsBreak: Local News & Alerts"
+  },
+  {
+   "title": "Lou Reed to Be Inducted Posthumously Into Songwriters Hall of Fame",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOXlkWEFWMGpEWld5MkZzQjhMUUlyODJZcWZIakVsMGJmVTBJb3AwNllsY215eTRCSWt4UlJyYlN4NTBNbW9wMUdwUUljMWJUcHNSRS1SZ1NTWmVhaDlXRTRVZVhmbC1ESU54THA1WklIZjg5emh1UThzSkYwRDd2ZUJRWVYwWkdLSEg1c2hveDRXNGhydVJwYllkQ3F1Y2ZWNkZ5aWFhaUE?oc=5",
+   "published": "2026-12-18T22:23:52.000Z",
+   "source": "Billboard"
+  },
+  {
+   "title": "Meet the all-woman road band powering Olivia Rodrigo’s world tour",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcEF0aTBFWnpycGFRaloyR2syNUplUWVRVXRobV9ERlhBb2JhTTBfaTg1Mzl6MXhvdnhUUW5XSzBOOW5rNURZU1NGLWs3RWlqQ0NzNVlWTEhkdE5fLU93aVBKT2VMNU5NSFBqMnVZRWtWMndnYTE0WURJaXcyRDc2bGMwaGFFY0NPeGdQSDQ2VU1lMHB3ZHJfUlFrbHktMzFaandRc19MbTBrdWJsNzFN?oc=5",
+   "published": "2026-12-18T19:52:14.000Z",
+   "source": "Los Angeles Times"
+  },
+  {
+   "title": "Lou Reed Posthumously Named Songwriters Hall of Fame Inductee",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOblBiLXVocXBOYVd6QnV6emlxVENPencwTWdCc0h5bVV0VkJLcEM1NTRMT2Rlbm5wUXpQY2Y3MUFaUF9nZW5TUW5YZkU4aW51YTllSHl0dUswcmhlVUJNQVVOVXJEdHZIbUtUZ2xveFZ6Z0NnUmphNGszX1VvbGo1ZVhwNU1HZTU1MDJaT0M1aDhXWDk5WUlUVkgxRmlFM0hfTUpfN1Btckd1a0ZOcVJ0bQ?oc=5",
+   "published": "2026-12-18T18:23:06.000Z",
+   "source": "Rolling Stone"
+  },
+  {
+   "title": "Soulfly Announce Spring 2027 US Tour with Nailbomb and Incite",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aQ1dZZ0NWZXdRWndmbmdHcjJ1Rm9SamlwT0tTR0ZndGpCSEMyQmxMTTFIRkFPVUJkUEF4OUE2aFlFMVd2ZmhBX1duTzN4UzVKQTF0NGUybGtuTTRBTUQxMnJval81N0c4RW43Mg?oc=5",
+   "published": "2026-12-18T18:05:09.000Z",
+   "source": "Consequence of Sound"
+  },
+  {
+   "title": "Rush Gag Gets Messy at Final 2026 Concert: Videos, Set List",
+   "link": "https://ultimateclassicrock.com/rush-2026-tour-gag-vancouver-set-list/",
+   "published": "2026-12-18T17:32:18.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "The band closed their 2026 touring in emphatic fashion, even if things didn't go exactly to plan. Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "This Classic Rock Hit Is the Theme Song to Your Life, Based on Your Birth Month",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FR3RNVjNFWTZISHBpcTZYU09oa1BBaWFLRTZucDV6MVFnNFdUVXREUDVyWUtNLUlxZ2k4Y3FkN1htblEzNVB3eUkwY1I3ak5oR0FRbV9qSmpWQkVQQUdqeU9oWk9oQVhWMXBWMC1Ma2lkVWNud3BDZVB3?oc=5",
+   "published": "2026-12-18T17:30:00.000Z",
+   "source": "Parade Magazine"
+  },
+  {
+   "title": "4 Classic Rock Songs From 1967 That Prove the Era Was Unmatched",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR0dYZFVXZDIyemt3NTRWMDVOaldhZkRnZ0pLeVJnREhNRVJQTjZoSTdCbXo3dE56WUVqcHB4NmY2UVRSbnktVTdCdEtSN2ZPekxNeldmbDhhdER0bDhNMXJYREtqcGtZVkR1OHZkZzZfb1ZpRTVLR0hJT0VRNEJyempkOC10UTY2SGlSWmljaUdTbXNHREJCeFM0Zw?oc=5",
+   "published": "2026-12-18T16:00:00.000Z",
+   "source": "American Songwriter"
+  },
+  {
+   "title": "Scorpions' 'Wind of Change' Movie Gets US Release Date + Trailer",
+   "link": "https://ultimateclassicrock.com/scorpions-wind-of-change-movie-gets-us-release-date-and-new-trailer/",
+   "published": "2026-12-18T13:50:29.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "\"It’s been an unbelievable journey developing this film, and bringing it to life feels surreal.\" Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "Sex Pistols Cancel Remaining 2026 Concerts",
+   "link": "https://ultimateclassicrock.com/sex-pistols-cancel-remaining-2026-shows/",
+   "published": "2026-12-18T13:36:28.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "The band says they're \"heartbroken that they will not be able to play,\" but the decision is based on doctor's orders. Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "Pat Vegas, Bassist and Co-Founder of Redbone, Dead at 85",
+   "link": "https://ultimateclassicrock.com/pat-vegas-redbone-dead/",
+   "published": "2026-12-18T06:31:16.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "The group is best-known for their classic song \"Come and Get Your Love.\" Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "Grahame Lesh Sets 2027 Tour Dates",
+   "link": "https://ultimateclassicrock.com/grahame-lesh-juno-interview-tour-dates-2027/",
+   "published": "2026-12-17T19:27:37.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "He tells UCR about his new 'Juno' album and how he's revisiting the music of the Grateful Dead and others in an interesting way. Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "When Peter Criss 'Nearly Asphyxiated' Onstage During a Kiss Show",
+   "link": "https://ultimateclassicrock.com/peter-criss-nearly-asphyxiated-onstage-kiss/",
+   "published": "2026-12-17T18:00:18.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "The drummer had to be rushed to hospital after the band's finale went wrong. Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "Tacky Christmas Is Back: Retro Decorations We All Had",
+   "link": "https://ultimateclassicrock.com/cozy-retro-christmas-decor/",
+   "published": "2026-12-17T14:37:54.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "Hot painted bulbs, foil pom-poms and way too much tinsel. Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "‘Lifelong Conflict’ Behind Latest Prince Estate Lawsuit",
+   "link": "https://ultimateclassicrock.com/prince-estate-conflict-2026/",
+   "published": "2026-12-17T14:01:37.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "A decade after his death, two family members are seeking changes to the way the estate is run, and repayment of $1 million. Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "Best Reissues Fall 2026, Tom Petty, Bob Dylan and More",
+   "link": "https://ultimateclassicrock.com/fall-2026-reissue-roundup/",
+   "published": "2026-12-17T13:28:58.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "Dust off the shelves, fall's reissue haul is stacked with Petty, Dylan and a few surprises worth your ears. Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "The 25 best Classic Rock Albums of 1971",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFFwNG8tR0F6anZTcW85azRnUkpPelRTTEtINjk1akNuQ3YwYWZYYmlGZ2R1NldMMDVWUmlxWUVOVkgtem94WmZZTUl6bDFkdDhobHhZY0FQbHY3aUtDak9iRHNEUzYySE5kcHpMUmRJU0wydTNDUUx4NFRacmxIZQ?oc=5",
+   "published": "2026-12-17T11:49:00.000Z",
+   "source": "Radio X"
+  }
+ ],
+ "birthdayViews": {
+  "date": "2026-12-19",
+  "views": {
+   "Marla Sokoloff": 24257,
+   "Jake Gyllenhaal": 226620,
+   "Matt Stajan": 561,
+   "Ronan Farrow": 76352,
+   "Neil Kilkenny": 432,
+   "Lady Sovereign": 3782,
+   "Gary Cahill": 11016,
+   "Mo Williams": 5889,
+   "Ryan Babel": 6726,
+   "Karim Benzema": 81604,
+   "Declan Galbraith": 661,
+   "Alexis Sánchez": 69730,
+   "Ian Kennedy": 620,
+   "Andrea Baldini": 129,
+   "Calvin Andrew": 320,
+   "Peter Winn (footballer)": 72,
+   "Sally Kipyego": 332,
+   "Nektarios Alexandrou": 97,
+   "Grégory Dufer": 50,
+   "Cédric Baseya": 89,
+   "Lazaros Christodoulopoulos": 1119,
+   "Casey Crescenzo": 864,
+   "Hamza Riazuddin": 43,
+   "Zuzana Hejnová": 134,
+   "Dan Logan": 56,
+   "Miguel Lopes": 355,
+   "Iker Muniain": 3320,
+   "Greg Bretz": 58,
+   "Bridget Phillipson": 19420,
+   "Isiah Koech": 43,
+   "Yong Jun-hyung": 8747,
+   "M'Baye Niang": 1975,
+   "Steven Berghuis": 6230,
+   "Raphael Spiegel": 226,
+   "Sumire Uesaka": 5623,
+   "Michał Masłowski": 28,
+   "Torrey Craig": 6086,
+   "Laura Pomeroy": 11,
+   "Josh Huestis": 430,
+   "Keiynan Lonsdale": 9471,
+   "Franck Kessié": 17583,
+   "Maudy Ayunda": 1036,
+   "Kosei Miura": 120,
+   "Young K": 4509,
+   "Fikayo Tomori": 14888,
+   "Annie Murphy": 43676,
+   "Ingrid Burley": 692,
+   "Gabriel Magalhães": 35399,
+   "King Princess": 18772,
+   "Lauren Boebert": 70974,
+   "Jennifer Beals": 131476,
+   "Richard Hammond": 52899,
+   "Robert Lang (ice hockey)": 877,
+   "Ricky Ponting": 26464,
+   "Lorie Kane": 176,
+   "Warren Sapp": 55310,
+   "Aziza Mustafa Zadeh": 524,
+   "Arvydas Sabonis": 18058,
+   "Kristy Swanson": 28015,
+   "Béatrice Dalle": 9461,
+   "Alyssa Milano": 97841,
+   "Chito Martínez": 111,
+   "Felipe López (basketball)": 2112,
+   "Jake Plummer": 8652,
+   "Alberto Tomba": 2783,
+   "Olivier Tébily": 376,
+   "Mige (musician)": 1543,
+   "Ken Marino": 33587,
+   "Tyson Beckford": 9554,
+   "Joe Jurevicius": 4463,
+   "Brandon Sanderson": 61520,
+   "Jeremy Soule": 11529,
+   "Tom Gugliotta": 2449,
+   "Irina Voronina": 1439,
+   "Elisa (Italian singer)": 2826,
+   "Criss Angel": 14172,
+   "LaTasha Jenkins": 36,
+   "Takashi Sorimachi": 2591,
+   "Robert MacNaughton": 6114,
+   "Eric Weinrich": 460,
+   "Erick Wainaina": 115,
+   "Amy Locane": 8707,
+   "Nayan Mongia": 2809,
+   "Zulfiya Zabirova": 57,
+   "Kevin Devine": 1447,
+   "Chuckii Booker": 1429,
+   "Michael Bates (American football)": 535,
+   "Charles Austin (high jumper)": 442,
+   "Rajesh Chauhan": 1146,
+   "Randall McDaniel": 4033,
+   "Rosa Blasi": 4938,
+   "Kristina Keneally": 3581,
+   "Karen Pickering": 246,
+   "Rafael Soriano": 420,
+   "Jorge Garbajosa": 1247,
+   "Josh Miller and Patrick Casey": 4870,
+   "Dean Treister": 37,
+   "Eduard Ivakdalam": 217,
+   "Makis Belevonis": 19,
+   "Michalis Grigoriou": 545,
+   "James L. Jones": 2970,
+   "Phil Ochs": 10961,
+   "Robert Urich": 44322,
+   "Richard Leakey": 2707,
+   "Zal Yanovsky": 5257,
+   "Limahl": 16169,
+   "Michelangelo Signorile": 525,
+   "Derrick Jensen (activist)": 1049,
+   "William Christie (musician)": 790,
+   "Eric Allin Cornell": 1038,
+   "Tom Lawless": 285,
+   "Reggie White": 27382,
+   "Alvin Lee": 10821,
+   "Cornell Dupree": 1467,
+   "Steven Isserlis": 1332,
+   "Rob Portman": 7258,
+   "Tim Reid": 17277,
+   "Mohammad Reza Aref": 4049,
+   "Mitchell Feigenbaum": 639,
+   "Kevin McHale (basketball)": 13932,
+   "Lenny White": 2945,
+   "Maurice White": 17074,
+   "Matthew Waterhouse": 1679,
+   "Walter Murphy": 2964,
+   "Jimmy Bain": 3652,
+   "Gene Okerlund": 7713,
+   "Rosemary Conley": 895,
+   "Cyril Collard": 528,
+   "Tim Parks": 718,
+   "Shane McEntee (politician)": 1601,
+   "Scott Cohen (actor)": 10827,
+   "Til Schweiger": 22539,
+   "Alan Rouse": 747,
+   "Elaine Joyce": 16344,
+   "Lee Myung-bak": 7971,
+   "Sebastian (singer)": 199,
+   "Lincoln Hall (climber)": 5915,
+   "Ross M. Lence": 47,
+   "Claudia Kolb": 94,
+   "Steve Tyrell": 1679,
+   "Lisa Wilkinson": 1447,
+   "Gary Fleder": 1282,
+   "Ken Brown (ice hockey)": 43,
+   "John McEuen": 1305,
+   "Iván Vallejo": 119,
+   "Merzbow": 5451,
+   "Jeff Allam": 111,
+   "Phil Harris (fisherman)": 4423,
+   "Orna Berry": 125,
+   "Martin Hume Johnson": 36,
+   "Leonid Brezhnev": 102796,
+   "Édith Piaf": 53196,
+   "William Schutz": 273,
+   "Eamonn Andrews": 10361,
+   "Professor Longhair": 3159,
+   "Jean Genet": 10544,
+   "Cicely Tyson": 27601,
+   "Bob Brookmeyer": 1014,
+   "Michel Tournier": 850,
+   "Al Kaline": 3341,
+   "Doug Harvey (ice hockey)": 1776,
+   "Gary Morton": 16717,
+   "Eve Bunting": 559,
+   "Tankred Dorst": 139,
+   "Robert B. Sherman": 3974,
+   "Jimmy McLarnin": 2013,
+   "Gordon Jackson (actor)": 17069,
+   "Bobby Timmons": 2134,
+   "Little Jimmy Dickens": 4548,
+   "Bobby Layne": 6123,
+   "David Douglas, 12th Marquess of Queensberry": 838,
+   "Roy Ward Baker": 1452,
+   "Edmund Purdom": 5218,
+   "James Booth": 19116,
+   "Tony Taylor (baseball)": 322,
+   "Elisabeth Noelle-Neumann": 1472,
+   "David Susskind": 1764,
+   "Christopher Smout": 152,
+   "Pratibha Patil": 19375,
+   "Nathan Oliveira": 239,
+   "Howard Sackler": 703,
+   "Kevan Gosper": 207,
+   "Carlo Chiti": 463,
+   "W. A. Criswell": 1054,
+   "Salvador Elizondo": 134,
+   "Wally Olins": 215,
+   "Casper R. Taylor Jr.": 66,
+   "Jay Arnette": 174,
+   "Knut Helle": 69,
+   "Gregory Carroll (R&B singer)": 155,
+   "Wayne Tippit": 2592,
+   "Lola Hendricks": 54,
+   "Joanne Weaver": 100,
+   "Robert V. Bruce": 79,
+   "Claudia Testoni": 34,
+   "Lee Rich": 1509,
+   "Mel Shaw": 332,
+   "Fikret Otyam": 72,
+   "Ginger Stanley": 397,
+   "Anca Giurchescu": 33,
+   "Rudolf Hell": 210,
+   "Philip V of Spain": 31021,
+   "Albert A. Michelson": 2657,
+   "Italo Svevo": 2059,
+   "Ralph Richardson": 17535,
+   "William Bowyer (printer)": 56,
+   "Mileva Marić": 25828,
+   "Ford Frick": 1272,
+   "Charles Fitzpatrick": 134,
+   "Fritz Reiner": 1110,
+   "Mary Livermore": 363,
+   "Henry Clay Frick": 13431,
+   "Bernice Pauahi Bishop": 1644,
+   "Antonín Zápotocký": 667,
+   "John Winthrop (educator)": 280,
+   "Andreas Osiander": 535,
+   "Marie Thérèse of France": 28812,
+   "Carter G. Woodson": 2777,
+   "George Davis Snell": 208,
+   "Edward Bernard Raczyński": 900,
+   "Martin Luther King Sr.": 10525,
+   "Philip William, Prince of Orange": 1961,
+   "Minnie Maddern Fiske": 376,
+   "Oliver La Farge": 450,
+   "Manuel Bretón de los Herreros": 90,
+   "George Frederick Bristow": 149,
+   "James J. Archer": 671,
+   "Alphonse Kirchhoffer": 33,
+   "Ingeborg Refling Hagen": 84,
+   "Irving Kahn": 2137,
+   "Wallace Bryant (archer)": 20,
+   "Giovanni Lurani": 56,
+   "Antoine Louis Dugès": 23,
+   "Dorothea Sophia, Abbess of Quedlinburg": 145,
+   "Fritz Mauruschat": 29,
+   "William I of Meissen": 76,
+   "Bernard Friedberg": 13,
+   "Grace Marie Bareis": 47
+  }
+ },
+ "news": [
+  {
+   "source": "VTDigger",
+   "title": "Brattleboro charter discourse continues in Select Board meeting",
+   "link": "https://vtdigger.org/2026/12/19/brattleboro-charter-discourse-continues-in-select-board-meeting/",
+   "published": "2026-12-19T13:58:00.000Z",
+   "summary": "Peter Elwell and Kate O’Connor of the Brattleboro Charter Revision Commission answer questions during a special Select Board meeting on Dec. 16. Photo by Charlotte King/Brattleboro Reformer \"…"
+  },
+  {
+   "source": "VTDigger",
+   "title": "Keep Vermont informed in the year ahead",
+   "link": "https://vtdigger.org/2026/12/19/keep-vermont-informed-in-the-year-ahead/",
+   "published": "2026-12-19T11:00:00.000Z",
+   "summary": "Reader support makes VTDigger’s reporting possible. Time is running out to reach our year-end goal. Read the story on VTDigger here: Keep Vermont informed in the year ahead ."
+  },
+  {
+   "source": "WCAX",
+   "title": "NY suspect arrested after rooftop standoff",
+   "link": "https://www.wcax.com/2026/12/19/ny-suspect-arrested-after-rooftop-standoff/",
+   "published": "2026-12-19T01:52:16.000Z",
+   "summary": "A Saranac Lake man who police say fled a traffic stop and struck a state police cruiser has been arrested following a rooftop standoff."
+  },
+  {
+   "source": "WCAX",
+   "title": "2 former Vermont officers stripped of law enforcement licenses",
+   "link": "https://www.wcax.com/2026/12/18/2-former-vermont-officers-stripped-law-enforcement-licenses/",
+   "published": "2026-12-18T23:19:25.000Z",
+   "summary": "A former Burlington police officer and a former Vermont trooper have lost their law enforcement certification."
+  },
+  {
+   "source": "WCAX",
+   "title": "Irasburg building a total loss after early-morning fire",
+   "link": "https://www.wcax.com/2026/12/18/irasburg-building-total-loss-after-early-morning-fire/",
+   "published": "2026-12-18T23:17:14.000Z",
+   "summary": "Someone passing by the maintenance shop on Route 58 spotted the fire and called it in."
+  },
+  {
+   "source": "VTDigger",
+   "title": "White River Valley gives warmth for a Ukrainian winter",
+   "link": "https://vtdigger.org/2026/12/18/white-river-valley-gives-warmth-for-a-ukrainian-winter/",
+   "published": "2026-12-18T23:07:28.000Z",
+   "summary": "Volunteers at Bethany Church spend Saturday loading a record amount of donations to be shipped to Randolph’s sister city, Myrhorod, Ukraine. Photo by Tim Calabro/The Herald \"…"
+  },
+  {
+   "source": "WCAX",
+   "title": "Missing New Hampshire plane pilot may be in Russia, report says",
+   "link": "https://www.wcax.com/2026/12/18/missing-new-hampshire-plane-pilot-may-be-russia-report-says/",
+   "published": "2026-12-18T22:53:43.000Z",
+   "summary": "New questions about a plane that vanished from New Hampshire and then was found in Quebec. Now, a report says the pilot may be in Russia."
+  },
+  {
+   "source": "WCAX",
+   "title": "Vermont company using apprentices to build training center for apprentices",
+   "link": "https://www.wcax.com/2026/12/18/vermont-company-using-apprentices-build-training-center-apprentices/",
+   "published": "2026-12-18T22:46:30.000Z",
+   "summary": "Apprenticeships are helping the next generation of HVAC and plumbing workers get experience in the trades."
+  },
+  {
+   "source": "WCAX",
+   "title": "Rutland shops count on holiday shoppers to carry them through winter",
+   "link": "https://www.wcax.com/2026/12/18/rutland-shops-count-holiday-shoppers-carry-them-through-winter/",
+   "published": "2026-12-18T22:39:25.000Z",
+   "summary": "As holiday shopping reaches a crescendo across our region, Rutland stores say the seasonal rush can provide a critical boost."
+  },
+  {
+   "source": "WCAX",
+   "title": "Study examines savings, job losses under New York single-payer health plan",
+   "link": "https://www.wcax.com/2026/12/18/study-examines-savings-job-losses-under-new-york-single-payer-health-plan/",
+   "published": "2026-12-18T22:25:53.000Z",
+   "summary": "A new independent study suggests a single-payer health care system could benefit New Yorkers."
+  },
+  {
+   "source": "WCAX",
+   "title": "Snow helps Vermont ski resorts open after warm, wet start",
+   "link": "https://www.wcax.com/2026/12/18/snow-helps-vermont-ski-resorts-open-after-warm-wet-start/",
+   "published": "2026-12-18T22:13:39.000Z",
+   "summary": "This week’s snowstorm is helping Vermont ski resorts get a jump on their season after a slow start."
+  },
+  {
+   "source": "WCAX",
+   "title": "Sen. Peter Welch plans to seek reelection in 2028",
+   "link": "https://www.wcax.com/2026/12/18/sen-peter-welch-plans-seek-reelection-2028/",
+   "published": "2026-12-18T22:01:44.000Z",
+   "summary": "The first-term senator told the Washington Sun this week that he plans to run for reelection in 2028"
+  },
+  {
+   "source": "WCAX",
+   "title": "Williston car wash settles over alleged unauthorized subscription charges",
+   "link": "https://www.wcax.com/2026/12/18/williston-car-wash-settles-over-alleged-unauthorized-subscription-charges/",
+   "published": "2026-12-18T21:47:25.000Z",
+   "summary": "Authorities say about 300 Vermonters reported that they were charged for a subscription membership at Splash Car Wash without their consent."
+  },
+  {
+   "source": "VTDigger",
+   "title": "Day after pulling the plug, Vermont officials acknowledge $80M IT project’s shortcomings",
+   "link": "https://vtdigger.org/2026/12/18/day-after-pulling-the-plug-vermont-officials-acknowledge-80m-it-projects-shortcomings/",
+   "published": "2026-12-18T21:46:19.000Z",
+   "summary": "Sen. Rob Plunkett, D-Bennington, listens to testimony before the Joint Legislative Justice Oversight Committee at the statehouse in Montpelier on Tuesday, September 9, 2025. Photo by Glenn Russell/VTDigger \"…"
+  },
+  {
+   "source": "VTDigger",
+   "title": "Virginia mystery buyer outbids local nonprofit for the sale of the former federal building and post office in Montpelier",
+   "link": "https://vtdigger.org/2026/12/18/virginia-mystery-buyer-outbids-local-nonprofit-for-the-sale-of-the-former-federal-building-and-post-office-in-montpelier/",
+   "published": "2026-12-18T21:25:00.000Z",
+   "summary": "The building that houses the former Montpelier post office is up for auction. Seen on Thursday, June 11, 2026. Photo by Glenn Russell/VTDigger \"…"
+  },
+  {
+   "source": "VTDigger",
+   "title": "Peter Welch will seek reelection in 2028",
+   "link": "https://vtdigger.org/2026/12/18/peter-welch-will-seek-reelection-in-2028/",
+   "published": "2026-12-18T20:53:11.000Z",
+   "summary": "U. S. Sen. Peter Welch, D-Vermont, speaks in Burlington on Election Night, Tuesday, November 3, 2026. Photo by Glenn Russell, VTDigger \"…"
+  },
+  {
+   "source": "VTDigger",
+   "title": "Immigration policy shouldn’t stop at the border",
+   "link": "https://vtdigger.org/2026/12/18/opinion-immigration-policy-shouldnt-stop-at-the-border/",
+   "published": "2026-12-18T14:05:40.000Z",
+   "summary": "If the U.S. is going to deport refugees to Mexico, it owes Mexico help in taking them in. Read the story on VTDigger here: Immigration policy shouldn’t stop at the border ."
+  },
+  {
+   "source": "VTDigger",
+   "title": "Police oversight board bans former Vermont trooper who stole from evidence room",
+   "link": "https://vtdigger.org/2026/12/18/police-oversight-board-bans-former-vermont-trooper-who-stole-from-evidence-room/",
+   "published": "2026-12-18T12:15:00.000Z",
+   "summary": "Giancarlo DiGenova, a former trooper with the Vermont State Police, waits for the start of his arraignment in Chittenden County Superior criminal court in Burlington on Thursday, March 23, 2023. Photo by Glenn…"
+  },
+  {
+   "source": "VTDigger",
+   "title": "Hardwick town vote may decide hazardous Jackson Dam future",
+   "link": "https://vtdigger.org/2026/12/17/hardwick-town-vote-may-decide-hazardous-jackson-dam-future/",
+   "published": "2026-12-17T23:29:13.000Z",
+   "summary": "The face of Hardwick’s Jackson Dam reveals areas of concern with the condition of the concrete that caused it to be rated in poor condition. Behind the dam Hardwick Lake is now lowered to reduce ice jams. Photo by…"
+  },
+  {
+   "source": "VTDigger",
+   "title": "As Vermont loses young people, Gov. Phil Scott touts the state’s ‘most promising jobs’",
+   "link": "https://vtdigger.org/2026/12/17/as-vermont-loses-young-people-gov-phil-scott-touts-the-states-most-promising-jobs/",
+   "published": "2026-12-17T22:44:35.000Z",
+   "summary": "Gov. Phil Scott promotes technical education and Vermont jobs at the Hartford Area Career and Technology Center in White River Junction on Dec. 17, 2026. Photo by Olivia Gieger/VTDigger \" data-image-caption=\" Gov. Phil…"
+  },
+  {
+   "source": "Addison Independent",
+   "title": "Middlebury staff approve joining union",
+   "link": "https://www.addisonindependent.com/2026/12/17/middlebury-staff-approve-joining-union/",
+   "published": "2026-12-17T17:33:30.000Z",
+   "summary": "That means a unit of over 500 eligible staff at the college will now be represented by Middlebury United, a local affiliate of the larger American Federation of Teachers Vermont labor union."
+  },
+  {
+   "source": "Addison Independent",
+   "title": "Today’s rogue SCOTUS makes reform essential",
+   "link": "https://www.addisonindependent.com/2026/12/17/todays-rogue-scotus-makes-reform-essential/",
+   "published": "2026-12-17T14:40:05.000Z",
+   "summary": "On Tuesday, the U.S. Supreme Court opted to hear Trump’s appeal of E. Jean Carroll $83 million payment after a federal jury determined Trump continued to defame Carroll after a grand jury found Trump liable for sexual…"
+  },
+  {
+   "source": "Addison Independent",
+   "title": "Tiger-Commodore girls’ hoop clash goes to MUHS",
+   "link": "https://www.addisonindependent.com/2026/12/17/early-tiger-vs-commodore-girls-hoop-class-goes-to-muhs/",
+   "published": "2026-12-17T14:20:00.000Z",
+   "summary": "The Commodores came back to win their second game of the season."
+  },
+  {
+   "source": "Addison Independent",
+   "title": "Bidding adieu to a great reporter",
+   "link": "https://www.addisonindependent.com/2026/12/17/bidding-adieu-to-a-great-reporter/",
+   "published": "2026-12-17T14:15:00.000Z",
+   "summary": "What do you say when your senior reporter, who has helped formed the basis of an award-winning news team for the past 36 years, informs you they want to retire at 65?"
+  },
+  {
+   "source": "Addison Independent",
+   "title": "Your faithful scribe starts a new chapter",
+   "link": "https://www.addisonindependent.com/2026/12/17/your-faithful-scribe-starts-a-new-chapter/",
+   "published": "2026-12-17T14:10:00.000Z",
+   "summary": "John Flowers reflects on his time at the Addy Indy ahead of his retirement."
+  },
+  {
+   "source": "Addison Independent",
+   "title": "Ways of Seeing: Weighing the costs of using AI",
+   "link": "https://www.addisonindependent.com/2026/12/17/ways-of-seeing-weighing-the-costs-of-using-ai/",
+   "published": "2026-12-17T14:07:00.000Z",
+   "summary": "\"I did the unthinkable. I asked AI for help and dove into a complex discussion with a nonhuman entity.\""
+  },
+  {
+   "source": "Addison Independent",
+   "title": "College developers do AI a different way",
+   "link": "https://www.addisonindependent.com/2026/12/17/college-developers-do-ai-a-different-way/",
+   "published": "2026-12-17T14:06:00.000Z",
+   "summary": "“Panther” aims to enable people to get the advantages of AI without compromising their privacy and transparency about the environment impact."
+  },
+  {
+   "source": "Addison Independent",
+   "title": "49-lot subdivision resurrected in East Middlebury",
+   "link": "https://www.addisonindependent.com/2026/12/17/49-lot-subdivision-resurrected-in-east-middlebury/",
+   "published": "2026-12-17T14:05:00.000Z",
+   "summary": "Middlebury’s DRB took its first look at the resubmitted Forest Ridge application on Monday evening."
+  },
+  {
+   "source": "Addison Independent",
+   "title": "Bristol library celebrates end of collaborative building update",
+   "link": "https://www.addisonindependent.com/2026/12/17/bristol-library-celebrates-end-of-collaborative-building-update/",
+   "published": "2026-12-17T14:01:00.000Z",
+   "summary": "BRISTOL — When the Lawrence Memorial Library closed its doors for planned renovations in early March, library staff expected to welcome patrons back into the building six weeks later. That was until crews found legacy…"
+  },
+  {
+   "source": "Addison Independent",
+   "title": "County wrestlers fare well at out-of-state tourneys",
+   "link": "https://www.addisonindependent.com/2026/12/17/county-wrestlers-fare-well-at-out-of-state-tourneys/",
+   "published": "2026-12-17T14:01:00.000Z",
+   "summary": "A number of individuals from Middlebury, Mount Abraham and Vergennes were at the top of their weight class."
+  },
+  {
+   "source": "VermontBiz",
+   "title": "Business Growth Starts Here.",
+   "link": "https://vermontbiz.com/profiles-in-business/business-growth-starts-here",
+   "published": "2025-06-16T13:00:00.000Z",
+   "summary": "Business Growth Starts Here. katie Mon, 06/16/2025 - 09:00 Accelerate Your Business Growth with a Fixed 6.50% Rate. We’re offering fixed-rate business loans to help you take your next big step. Whether you're purchasing…"
+  },
+  {
+   "source": "VermontBiz",
+   "title": "Do you support the development of more renewable energy generation in Vermont?",
+   "link": "https://vermontbiz.com/node/212556",
+   "published": "2014-07-02T22:47:52.000Z",
+   "summary": "Do you support the development of more renewable energy generation in Vermont? john@vermontbiz.com Wed, 07/02/2014 - 18:47"
+  }
+ ],
+ "lottery": [
+  {
+   "slug": "powerball",
+   "name": "Powerball",
+   "bonusName": "Powerball",
+   "bonusColor": "#D7263D",
+   "schedule": "Mon · Wed · Sat, 10:59 PM",
+   "big": true,
+   "pick": null,
+   "url": "https://vtlottery.com/games/powerball",
+   "drawDate": "2026-12-16",
+   "numbers": [
+    "1",
+    "12",
+    "15",
+    "28",
+    "67"
+   ],
+   "bonus": "16",
+   "multiplier": 2,
+   "nextDraw": "2026-12-19",
+   "jackpot": "$60,000,000",
+   "jackpotValue": 60000000,
+   "topPrize": null,
+   "secondPrize": null
+  },
+  {
+   "slug": "mega-millions",
+   "name": "Mega Millions",
+   "bonusName": "Mega Ball",
+   "bonusColor": "#E0A100",
+   "schedule": "Tue · Fri, 11:00 PM",
+   "big": true,
+   "pick": null,
+   "url": "https://vtlottery.com/games/mega-millions",
+   "drawDate": "2026-12-18",
+   "numbers": [
+    "17",
+    "48",
+    "50",
+    "55",
+    "70"
+   ],
+   "bonus": "13",
+   "multiplier": null,
+   "nextDraw": "2026-12-22",
+   "jackpot": "$80,000,000",
+   "jackpotValue": 80000000,
+   "topPrize": null,
+   "secondPrize": null
+  },
+  {
+   "slug": "megabucks",
+   "name": "Tri-State Megabucks",
+   "bonusName": "Megaball",
+   "bonusColor": "#2E7D32",
+   "schedule": "Mon · Wed · Sat, 7:59 PM",
+   "big": true,
+   "pick": null,
+   "url": "https://vtlottery.com/games/megabucks",
+   "drawDate": "2026-12-16",
+   "numbers": [
+    "1",
+    "21",
+    "23",
+    "27",
+    "29"
+   ],
+   "bonus": "4",
+   "multiplier": null,
+   "nextDraw": "2026-12-19",
+   "jackpot": "$4,650,000",
+   "jackpotValue": 4650000,
+   "topPrize": null,
+   "secondPrize": null
+  },
+  {
+   "slug": "millionaire-life",
+   "name": "Millionaire for Life",
+   "bonusName": "Millionaire Ball",
+   "bonusColor": "#6A1B9A",
+   "schedule": "Nightly, 11:15 PM",
+   "big": false,
+   "pick": null,
+   "url": "https://vtlottery.com/games/millionaire-life",
+   "drawDate": "2026-12-18",
+   "numbers": [
+    "10",
+    "11",
+    "27",
+    "28",
+    "51"
+   ],
+   "bonus": "1",
+   "multiplier": null,
+   "nextDraw": "2026-12-19",
+   "jackpot": null,
+   "jackpotValue": null,
+   "topPrize": "$1,000,000/Year for Life",
+   "secondPrize": "$100,000/Year for Life"
+  },
+  {
+   "slug": "gimme-5",
+   "name": "Gimme 5",
+   "bonusName": null,
+   "schedule": "Mon – Fri, 7:30 PM",
+   "big": false,
+   "pick": null,
+   "url": "https://vtlottery.com/games/gimme-5",
+   "drawDate": "2026-12-18",
+   "numbers": [
+    "1",
+    "5",
+    "8",
+    "12",
+    "23"
+   ],
+   "bonus": null,
+   "multiplier": null,
+   "nextDraw": "2026-12-21",
+   "jackpot": null,
+   "jackpotValue": null,
+   "topPrize": "$100,000",
+   "secondPrize": null
+  },
+  {
+   "slug": "pick-3",
+   "name": "Pick 3",
+   "schedule": "Daily · Day & Evening",
+   "big": false,
+   "pick": 3,
+   "url": "https://vtlottery.com/games/pick-3",
+   "draws": [
+    {
+     "date": "2026-12-18",
+     "label": "Evening",
+     "numbers": [
+      "3",
+      "7",
+      "8"
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Day",
+     "numbers": [
+      "5",
+      "8",
+      "2"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Evening",
+     "numbers": [
+      "1",
+      "6",
+      "2"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Day",
+     "numbers": [
+      "0",
+      "7",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "pick-4",
+   "name": "Pick 4",
+   "schedule": "Daily · Day & Evening",
+   "big": false,
+   "pick": 4,
+   "url": "https://vtlottery.com/games/pick-4",
+   "draws": [
+    {
+     "date": "2026-12-18",
+     "label": "Evening",
+     "numbers": [
+      "1",
+      "3",
+      "9",
+      "7"
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Day",
+     "numbers": [
+      "5",
+      "1",
+      "9",
+      "5"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Evening",
+     "numbers": [
+      "8",
+      "7",
+      "2",
+      "2"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Day",
+     "numbers": [
+      "2",
+      "5",
+      "9",
+      "0"
+     ]
+    }
+   ]
+  }
+ ],
+ "watercooler": {
+  "errors": [],
+  "kickers": [
+   {
+    "title": "Pilots spot mysterious, 'large object' in the sky over Chicago",
+    "link": "https://www.upi.com/Odd_News/2026/12/18/chicago-midway-airport-mysterious-object/1901797613937/",
+    "published": "2026-12-18T17:16:01.000Z",
+    "summary": "The flight crew of a plane preparing to land in Chicago reported spotting a mysterious and \"rather large object\" they could not identify.",
+    "image": "https://cdnph.upi.com/ph/st/th/1901797613937/2026/upi/85771c104d7c6e9039a87f0cc183b302/v1.5/Pilots-spot-mysterious-large-object-in-the-sky-over-Chicago.jpg",
+    "source": "UPI Odd News"
+   },
+   {
+    "title": "Mahatma Gandhi on money: “Your wealth is not yours.” So what did he think you could keep?",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMlZBNVJGeVA2YlcyRDRKdzJBNUhodmtwbFcyWThuZ1VBT3Y0djN2cWtYeEUwTk5URV84clRsVm80SkljbE9iT055LV9mdFJpY3NPRjlPLVBKUXd2SGJKa2pCQ3dEWUpwSHY0NGk0RlN4S0JNY0pvRkdqdDlUbElRQ0xnMDAxaDNuRGM1QzZYZjFiVjF1Ml9uR0FHUWhzSVpBR1E1ZzZoR2pmcjJ5elozOEQ0SHIwWTdPN0E?oc=5",
+    "published": "2026-12-19T12:00:00.000Z",
+    "source": "Oddity Central"
+   },
+   {
+    "title": "Cameras Catch BYU Fans’ Bizarre Postgame Gesture After Program’s First CFP Victory",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVncxRkRudVQweW9BdloxUmZUUGdpSDR2ckxUTXR6QjRJR0hpU2t0Rmh6LVROa3ZmdG5LVWVnUEZSNmNXX2RqNEtEV3ZRVkZFdFd2bnVKMUhGb2owUHNkSllscmtwcmkwNkFnV0xLOGJGM2RQeUxVYVRvX3dCRU5LMk9WUmY0SGhqeXJBcjhCTi1NRTl6OHBNNHl1NlZxOVU1LWJTSVhiYVRXb3h0Sm45NG5VQnBoMGg2Z2JMeEZXdjBaUUNqNVVqOXBtVDlGRDJ0ZTBVajRNSTZyUQ?oc=5",
+    "published": "2026-12-19T15:03:00.000Z",
+    "source": "EssentiallySports"
+   },
+   {
+    "title": "Woman wins $100,000 lottery prize while Christmas shopping",
+    "link": "https://www.upi.com/Odd_News/2026/12/18/lotto-ohio-lottery-christmas-shopping/7911797613398/",
+    "published": "2026-12-18T17:04:45.000Z",
+    "summary": "An Ohio woman was out doing her Christmas shopping when a feeling in her hand led her to buy a scratch-off lottery ticket worth $100,000.",
+    "image": "https://cdnph.upi.com/ph/st/th/7911797613398/2026/upi/6c1790ea3fd8de7d2e59ee98604c164e/v1.5/Woman-wins-100000-lottery-prize-while-Christmas-shopping.jpg",
+    "source": "UPI Odd News"
+   },
+   {
+    "title": "The longest total eclipse left this century is coming in 2027. Here’s where it will happen",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONThhZXA5dmNqVjBuYVk5emRFX2JTa081TTl4WUJWTVFpUEQ0RFZOdjdwSWc4aFQ1bU5SUm94YUh5dnU4ZWd2N0hBLXdyRXpBYU5rdlF1bWRyR2xOT280T0YwaHl0TEdUYzc3SjZxbEs0RnJ2Ry0tZ2RYMjljWXlSRk1BVDEzN2YwRlAyeTU1ZUxrcXNzelhpOUY0X0w3QkpSal9wY3Q4eWpJX0Y2cXcxM2xJbm5nS0FQUlQwaEtjTHN1aTZaNDZ5RklLOWExTE0?oc=5",
+    "published": "2026-12-19T11:00:00.000Z",
+    "source": "Oddity Central"
+   },
+   {
+    "title": "Ex-UFC star Themba Gorimbo suffers bizarre KO loss in first fight since announcing his retirement",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2ZERXpXRzZwZWFULVFvbFBRR1VIZlg5V1ZQOFp1WUdoWGJnWUE2cDNNVzhaY0VUNUNaQXVRTjFrT3NGSDYxVWpwdTROR3ZabTIyYnJTYS1KbTJOQ1R4ckpPVExTT212N2JsbG5NUHdPZ2NVUnh2VmQwZXI3SGFscm9iQ1FiaVF6LUVvQl8wenltS3FQRXMwb0F0UDFPd2U3aDZPSlZUUXhPRVBPVjMyTFZyOEVqX2FqWFFnRXRVX1oxRWUzaFBDRC11SXZyUQ?oc=5",
+    "published": "2026-12-19T14:00:00.000Z",
+    "source": "Bloody Elbow"
+   },
+   {
+    "title": "Gallstone 'Christmas tree' draws attention at Taiwan hospital",
+    "link": "https://www.upi.com/Odd_News/2026/12/18/taiwan-paochien-hospital-gallstone-pyramid-christmas-tree/2961797609032/",
+    "published": "2026-12-18T15:56:46.000Z",
+    "summary": "An unusual \"Christmas tree\" at a Taiwan hospital is going viral due to the materials used to make it: more than 3,000 surgically removed gallstones.",
+    "image": "https://cdnph.upi.com/ph/st/th/2961797609032/2026/i/17976093647986/v1.5/Gallstone-Christmas-tree-draws-attention-at-Taiwan-hospital.jpg",
+    "source": "UPI Odd News"
+   },
+   {
+    "title": "Putting toothpaste on car scratches: the bathroom trick that may make tiny marks less visible",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWDdrNkJMMTdLckJ5VXRXMTZTbnNKMFJpOTNGLVVRTU1zcE1IenJrOGR0ZlhIc0w3cUFwUVVmWGlvV0VkdWVGb2xJVDRINmJzc3lTOUJ1eXY0X1VtR1ZQNlN0dktVRWdmd3NZNXQ3SE1LZFhkY0I5dEF1bTliZ001ZURkWllQTmd3MURGZTN2N2lZWlJwNjhUS1FXZ3VXSkxta0FTemxKSVhwX2dfSG9KNGR1WmFhcFRUYy1wOU8xWFIzTHFqXzhxdUxubnA4UU9jbU5r?oc=5",
+    "published": "2026-12-19T10:00:00.000Z",
+    "source": "Oddity Central"
+   },
+   {
+    "title": "Justin Gonzales Wins Two Fights in a Night At Bizarre GFL Debut",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdWdSUVdJVjlVRUhJNTVUX0tIUm1sSWZRVlFaa3hMQWljTlNoS2dJRnFoN2tQU19OaFozRG5NWDF0VnJhUVowSkhUT0RHUmlkNlpZTXJ1NnZvU1B2VWFpYkxPTWhoSGxmS1g1Ny1qb01IS3p0VHBBRzRhOVdGZTZqQXdjZ01TWVl2bDJ4ZlBqUks?oc=5",
+    "published": "2026-12-19T13:09:10.000Z",
+    "source": "Cageside Press"
+   },
+   {
+    "title": "Not a phone company: the unlikely business behind a 43-mile telephone line built in 1882",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMXdVMWxHa29hanNlQ0tPM3BaRnAzWHlWeVV6X05hWWRWVUFMS2laWjZsVTdTSEpBRHUxWUh4dVhLTHdpNXN2SFgtREVjSVZQbXRlNWZBVXIwenJaS2VlbmtpV1l2cjF1UnNIRU91Y3p3VUg4MDNGcXlQcXhxZTdhdXFFRWtsWDIxU1VBeE4tbnV6X0RHbDZNdUNvRkFneVN6U01xV2hneWs2QXFnT1Z4LUFaNWRSSXZQaWlv?oc=5",
+    "published": "2026-12-19T09:00:00.000Z",
+    "source": "Oddity Central"
+   },
+   {
+    "title": "LEGO Star Wars fan’s epic build sets a very specialised world speed record",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSmdIWWxKZ0ZET2ppd2xsN3hRRk5CUkp6cF9IRTRkdnBDTTc3OXhaYk41NnN1Um9YaXJLSjdWWFkwYUl3ZGk0MDNxcnNXdDlya2NDVjZfbmxvQXpEU3l5T1NTR3Z2WW8tb2hXZDVWaklFQ0hmdXlmdFRYeHJWZFRCME9SaTc5S3pETG9wUw?oc=5",
+    "published": "2026-12-19T12:06:17.000Z",
+    "source": "Brick Fanatics"
+   },
+   {
+    "title": "One escaped capybara found, one still missing in Thailand",
+    "link": "https://www.upi.com/Odd_News/2026/12/18/thailand-two-escaped-capybaras-one-still-missing/9241797602675/",
+    "published": "2026-12-18T14:08:23.000Z",
+    "summary": "A rescue organization in Thailand said one capybara on the loose since Wednesday has been found, while another remains on the loose.",
+    "image": "https://cdnph.upi.com/ph/st/th/9241797602675/2026/i/17976028666022/v1.5/One-escaped-capybara-found-one-still-missing-in-Thailand.jpg",
+    "source": "UPI Odd News"
+   },
+   {
+    "title": "Hunt girls get 1st Big East win in bizarre fashion vs. South...",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUDBKSFpEdk9Wb3kzRThUaExjdkdJblJBZUo4VWdEbjdfblZ3MzVVS2w4dVJjSnp1bndwMk1CaWRvLVpRaV9MZGVFcFNVXzZWWGtIMXhRaGJHWGR3UlA3eDBBQzVDUEtkNFFOR2ItOFpXRmdRWWRJVGZvdnlZUWJFMl9pTVZaWHFjUU1VRXYxLTJFRHVCQVhFeXozT0dFZmJ6Vnl3RDBCZnZTX2c0QzluYThn?oc=5",
+    "published": "2026-12-19T10:49:43.000Z",
+    "source": "The Wilson Times"
+   },
+   {
+    "title": "Watch: Sea lion hits California highway, lounges on outdoor couch",
+    "link": "https://www.upi.com/Odd_News/2026/12/18/sea-lion-california-brentwood/3011797601914/",
+    "published": "2026-12-18T13:57:43.000Z",
+    "summary": "A California sea lion visited a busy highway and lounged on an outdoor couch in a Brentwood yard before being taken to a rescue facility.",
+    "image": "https://cdnph.upi.com/ph/st/th/3011797601914/2026/i/17976022033271/v1.5/Sea-lion-hits-California-highway-lounges-on-outdoor-couch.jpg",
+    "source": "UPI Odd News"
+   },
+   {
+    "title": "Instead of giving each crop its own bed, he grew an edible forest in seven layers",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYjZiNXF6ZkV0ME1oYlA0R2I0b3pyVUYtei1OdW5yVW1fbFNWVDJTaGtCSUwteFpDR192MGJrU1FOd2NWR3dpaVVWZFExUUVJODB3U0stNFhmUGM3d1VZQnJTbUhPUHdVVnZscVhsRUNnbFZ5WjVYcVQ1ck1TVE80NGlGendGYjBMa3NvWVdjSWFiTWp0UlBiMUtSVHd1S0tZY0FxLU4yaDB3SDdhTEJyYWI3RmVSSHJuZnh0RFppWFJtV200?oc=5",
+    "published": "2026-12-18T11:00:00.000Z",
+    "source": "Oddity Central"
+   },
+   {
+    "title": "Former Hearts winger lifts lid on Celtic Park title heartbreak and bizarre ball boy encounter",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWUN1eUJNYm9sNXRuQzFSOWRYOWxfSkljbVNsSjVVdVBObXJqclRIcWE0TFNLajQzRXJQajBXWDhzX1hUeGpKMkN4Uk9zdVBGR0xRNUQ1akxLSEN2dFJob2doNXFLZVFFWEZFT0hrb2RqWkxEZ1c0aGRsRTdEb1pxUGJHM1VGUktCT0FYekg0Yw?oc=5",
+    "published": "2026-12-19T10:00:00.000Z",
+    "source": "Yahoo Sports"
+   },
+   {
+    "title": "Overdue book returned to Maine library after nearly 20 years",
+    "link": "https://www.upi.com/Odd_News/2026/12/17/turner-public-library-overdue/9971797529687/",
+    "published": "2026-12-17T17:59:17.000Z",
+    "summary": "A public library in Maine said there will be no late fees levied against the patron who recently returned a book that was nearly 20 years overdue.",
+    "image": "https://cdnph.upi.com/ph/st/th/9971797529687/2026/i/17975303282857/v1.5/Overdue-book-returned-to-Maine-library-after-nearly-20-years.jpg",
+    "source": "UPI Odd News"
+   },
+   {
+    "title": "Neither foam nor fiberglass: what architects tucked inside the walls of these six stone homes",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNamFpemVrcGg1YWxTSDN1QTloYjJ2ZV9xUmN1SzI0NHdoUVZSOVN4Z2d0TlZwc0ZGZ3diTE54QmlWNVVZcC1PdDFCRnNDTFJMd3U1RVVHNmFyMUp4bWQzWjhiMzZlNWx6Vy1ueU51RTlkYjBKMm1zUlJCaTdFTjZrX0lFaU5fa09oa2d5VF9xeWtBamdqMmZEZkNvdTMtVVFsZGVEeUdXU1lWODFqbjBVV2tIaWNKT1F1aVljeEwtRkVGQzdl?oc=5",
+    "published": "2026-12-18T10:00:00.000Z",
+    "source": "Oddity Central"
+   }
+  ],
+  "feelgood": [
+   {
+    "title": "Good News in History, December 19",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBONWdHNzdDVG5RdVBpNFlEcVpGaEt4ZlVOdHJYalM2R29ZeXI0dWQwZ3pIbmFrYmcwaXl5NmEwQzU5X054STVid0hFdXotY3RjSDVCcVl4eWM?oc=5",
+    "published": "2026-12-19T08:00:00.000Z",
+    "source": "Good News Network"
+   },
+   {
+    "title": "My pup helped me out with the tree decorating this week",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT1puRWxodVF4NzRBTlIxMm5ROHhZRVFVSWhKT0xkcEUxb0VueVNQYVdXZkdzUE5WV1pENGpMV0VaUmtVVzB1R3ljaFQ3WTdsTXFnUW5oQjlMeEx0LXlCVlNJSzJPdFo1alRoM1ZkeWdueG05Tks4ZFNKSG1hbHNwLVdTNkxkS2VvTzNSWFFxS2lRQXNLR090amhJRXF4UnZkMWdz?oc=5",
+    "published": "2026-12-18T15:55:55.000Z",
+    "source": "Sunny Skyz"
+   },
+   {
+    "title": "Musician shows how 1990s grunge songs used the same 3-note sequence, and now we can't unhear it",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFBoVERBSk5iMlRWTG8tVEktdXZ2bE5FZ0pGN1R4NDRjTG1mS2hTSWF0d25mSTBQdnJ3YXZOWm5reXBHUktjOHhRMU9wWjNyT0VpbWhsSlc2STRjSzdrZ0dkelNpYlpxVU5xTmdodndmRWpxT0ZBRFlVS3hnVkUyV2RSYk5adEJscEVabi1uY0RnVDViNlZQcmpuWU5lak5mU0pvclB6cHUwdmhiekZDSXJUTGZPLVNxSFBB?oc=5",
+    "published": "2026-12-18T22:12:10.000Z",
+    "source": "Upworthy"
+   },
+   {
+    "title": "Saif Ali Khan shares heartwarming family moment with sons Ibrahim, Taimur and Jeh",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWlFZ0N3SFR0VEZ2QjhoRkxwM185eG5Uc05RbENXUGppbE9zRDBGUzdZajBETHdKMUJXTUdhWWpER3dkZG42ZG85ZVg5c0R1V1QxTEJaYlpxYU92aFpoWUxLYzYyODNYYlFBNEhQalMtNVZvM3FORC00aXlYdGVRLVZlVHdIb2xsTlNuZmZNZXRseTdHLUFuYTZrZTlsbGpFeGdEenRpZHFDZjRa?oc=5",
+    "published": "2026-12-19T12:15:34.000Z",
+    "source": "EasternEye"
+   },
+   {
+    "title": "‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2c0LUIyQXVnMlF1akU3UEJ0b1BKT2FGNnVWMnFyTzBRMVNQekdCZVphX2xTdFM3elRXUG1QRTdHVGt4U3dJclN4U1d6aTI0eTBsZ28zbC1hakVHTzBXcjQ0cUoySC1BV0ZmemtCREpMTVl2TTNMRVg3aXZpQW96VnlROTFNTDkwUzV1YXFBdkxZQmtNR0syRl8xMDhNWWtyNElyRGxQQnVnSzJSdEN4VkJxaUw?oc=5",
+    "published": "2026-12-18T16:30:28.000Z",
+    "source": "Good News Network"
+   },
+   {
+    "title": "High School Choir Breaks Into Christmas Carol, Turns Plane Into Concert Hall",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWWZYWmtLTUJuem5CWHRNMDdaNXJOY1BPejQzTy1RdFRXTkRfdzJEVGl1Zk5vSmU2SzNPUE5rTWE0UHJ6Y1ZCaEtQeElTMUpPRWh3WVhlNVBaVHhfaUVsWlpaMTMxNmF2eFRaM1ZZN2ptUFBMQUsybzdXWUlQdlpQQU01NkQ5c0liS0kzNEJOdzhBSW14azM1SzFxSTdpYTlBZTd0N2Y4OUQ5T1p1X3dnQkoydG1FRXVxWVJ6Vg?oc=5",
+    "published": "2026-12-18T15:50:20.000Z",
+    "source": "Sunny Skyz"
+   },
+   {
+    "title": "In 1964, futurist Arthur C. Clarke predicted our life today. He got several things spookily spot-on.",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUxwQmNqdjRMSzdaVjQxWWVZVUJ3aG1WNnpKTWh6TGhTZXdaVGI1Q0hSXzhnLUtpcUdvMnNpX2YyTU4zQ0lvQmFNcV9ybHpVdnFJaWlTTzJDZjJneThGMGxoNVV6bU1yWndTUEhNLUZXb2trNFZXMm9SQ3ZwcTFsNE44N2psSjlnc0RfY2sxY3lHNFRoT0VmdmlpWXB2UThPVmhNWUJUNy1xOTQ3YzZZVExqMHp3MFh4V1hLd3J5QQ?oc=5",
+    "published": "2026-12-18T22:11:44.000Z",
+    "source": "Upworthy"
+   },
+   {
+    "title": "Woman Spots Tiny Duckling Without Its Mother And Makes A Heartwarming Discovery At Nearby Pond",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNejNJNVhqdFNNeno4QXdKRjR2NERBRWR3R2VSN2txQ1BqMl9NZmNpdDl3RFFIcHdOUmJsMkRMNFRmNXlscU9MZ2xQMWk5ejU2UUdSQWdkTzlUZ01oa25ETzdvWTF3dEpkVEY2Z2FURDdENUFOZm8zRGF6ZlFuV2sxMEVRQ1lJOUFQWTkxM01Jc3g?oc=5",
+    "published": "2026-12-19T12:00:41.000Z",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbzhLeDIyOGpQWXI4TXJKZ3ljYzZVbS1BT3NMNmJpVlNBV3BCQ3o1dGx3Y09OaWN6VkwyUFZuNjQ0cVJFTUZJQ2ktdDQweWhDR1hhZE11ZHVycEpidHJUTDQxbDYxby01SVhid0ZCMU82RWMtRk9pUnVpVjk1a2w5djRYbm93X0NmVU4wQjUwRTFCdU1UM2RxWjh3a2h3bHNFdjdDOGg3UDRCeHJBcHVMaE9BMkpqNXM?oc=5",
+    "published": "2026-12-18T14:00:32.000Z",
+    "source": "Good News Network"
+   },
+   {
+    "title": "My Boss Made Me Cry (wholesome Reason)",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM2xhYWczWXpWd1JQWndWZnE0Q1JJaXR5bFJ3aUQtQVFDUXNNd0Q0SUhjRUE4bzRxc2U0UV9vTW1kOHZlTnJrWWx0VlFhX1lKdjVjZjN2VmtHcC1SZlZJbkY0RXIxVmhIQ0lBbnEtcHRaYi05VWE1VGhXZmJ6R0NTc1RMNDI3WlBTUm9IZw?oc=5",
+    "published": "2026-12-18T15:20:41.000Z",
+    "source": "Sunny Skyz"
+   },
+   {
+    "title": "Robin Williams 'Hook' child co-star Charlie Korsmo reveals the inspirational, private letters Williams wrote to him",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORmtIVTdpSThFSHdSSHdkOXRWLS1qMk91eUJvVWNUQmhxMWpLeXFIcURsX1k3V2hXUzhQNFNGRnp5ZEZOSDVlVS1mOVNHclQ2TzFyWXltMmF3a3FoclVEY2dqRkpKZ0tJd1ZaOEwxaU1teDRhQlZJQTN3aUJ4Tnh6d1VxNHAwSGoyWGpadmxiWmNKa2N1S2trck5fMDdzNTctVEV0cjN2T05UY0hNWFEwTElQNFNpTG14WHJaNmtlZHNBbFk1MjYzc2kxTllKSTd6bGM3dQ?oc=5",
+    "published": "2026-12-18T22:11:16.000Z",
+    "source": "Upworthy"
+   },
+   {
+    "title": "Pay it Forward with Sullivan Bank",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5OE0yRnFod292S1pHWnlNbFhuQmxQdjcyZnlVOS1sdkZpVklQOVhVS085cmtLYlRWcGx0SDJGc1JkTU5tRWRsRlJYLXhVWFNkWkEwajZzdVZFTGFGaXNiOXpoMXotcW5WdmZrbE5iOGk4azlJOUFZLQ?oc=5",
+    "published": "2026-12-19T11:44:04.000Z",
+    "source": "FOX 2"
+   },
+   {
+    "title": "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGYzZW5SSkNteUhYSjJoLU1JR1VzWDA3LXliNURRWWtReXNQZEVGZUlqWm1VRHBiQ2VXZzBfOF9fbWZKR2hLUG1KTjl2akZFUlZoWll0UzVxMVgxZ1VFU0Q1SG9tNGcyNW9lcXVmNGYzSUliTlpoMWQ5T2hlb2cteXVoNC1PSVhReElCckJmelFHZUREX0o4QmZLTnVWUjNEYzZRUm1vcUJJdTZZQnNLak9Kd04tN1Q4amE1Yg?oc=5",
+    "published": "2026-12-18T12:30:50.000Z",
+    "source": "Good News Network"
+   },
+   {
+    "title": "Tennessee Fan Raises $21,000 to Fill Rival Team's Children's Hospital With Christmas Gifts",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQTNwS3VLLUpQY2FiczZoNDRjdXlmNzJXblMzaF9PSTZrN1d6MGM0LUF2a3N0QUt4U0pOYmZNamRxczFQZUZBOTc2TnRaSlRFSWpkLXlaT0I3dnBxVjd5dDU2ZDRnWUxYQlBfQ1RGOWg1UUVhTkUxWDFKckszYndBUTFsUkNGNWk3OXVnazVkZUdxZzhkOU9ITm11OUhIUlFuS3RveG12UzVlYl85dnRwaGx2Y2lrVG5FSWdMTG03SE52NGs4dlN0VThZLXY5OXVlZmo2Mg?oc=5",
+    "published": "2026-12-18T14:48:56.000Z",
+    "source": "Sunny Skyz"
+   },
+   {
+    "title": "Gen Xers share 33 ‘crazy’ things that were seen as totally normal when they were kids",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSVlmT3lFRkF6OUJNU1Y4LXo4cFZrNDJkV2t1UFN0WDVlYUR3b0U3clpEZU1KdjV2azI5bXFZOFloLTJMUW03ekgzTjBOa2JONktoZWVBbHVBZnJDVG9oWXVrb0tFUVpJT3ZWZTliWmZKblZRS09lSnV1TkMycDhlSWJzVTF2ZzVGVE4tMWdtcDVBNG80bUNwZ1lvYUNLamZMamg2MjZ5d3BrVng1WnBSNg?oc=5",
+    "published": "2026-12-18T19:03:49.000Z",
+    "source": "Upworthy"
+   },
+   {
+    "title": "Agniveer's Mother Returns His Salute At Passing Out Parade Heartwarming Video Wins Hearts (WATCH)",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQm1oN211V0pOelBmdXZsSHAtVVJ1S0FZaUFOYU9VMk5BM2NvZi1TZFR6VHZId3I2OVE0cnVEYmlHMVYtd0lGaEdNYURuOXVQU0VDLVpDaHZSWWxRMFdoUHdHRmpGOGZQWXRSOXFOek9PV3Y2TnBORjBqSHVvM1AtZUhjb1NIRnpacmh0YTFGbGxrSDFraGl2NXhSa1VCUmJLWmRnWHpYYlNqanVMXzFYMlB3aE1uZjByUGc4Nm1TWHU0UQ?oc=5",
+    "published": "2026-12-19T08:00:14.000Z",
+    "source": "Mena FN"
+   },
+   {
+    "title": "Squirrel Caught Stealing Christmas Lights in Hilarious Holiday Heist!",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSHA2aktPbklISXpuRXZXREh5Ynk4WGJpWXllOW85U3RWcUN4SVE4MnZxaV9Nc0c1MWZXbWkyQmo3dmZydXRfSllsVVhrNy1aZUNEdVhPMk0zVHc1dFU2Nmxmc202QVBvY3I0YlMwa3lwazhvR1NiRTBvMTNieDBFWTdiRUFrejlqTDcwWmptVmFfR2ZlSFFVVVlPZVdCYVNsTTRhemM1ZWtKRC11YTFvbmhCMWQ?oc=5",
+    "published": "2026-12-17T15:06:07.000Z",
+    "source": "Sunny Skyz"
+   },
+   {
+    "title": "Woman gives stray cat the most Gen X name ever, and her friend can’t stand it",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHJTd2dJT0tBWEFjTU5PVnhZZjdtMG1Gd2M0N3lqMTBwT2l6SGdmUkIyZFpURVRtcmd6ZXd2b19xdDMyWHRKcU0zRmdrR1FaZ2ZLUVJZWlVpLW1OLXpZNW5Gc0NBWWs5ZFh1QXpSU0hGcncwTEgzQVpMaU0yLVh0aFFoOVpBc01Mbzk4VEcwdjRyTktvNDQ4VnhEU1dJYVdfNGh3Um0xUlhHWVU?oc=5",
+    "published": "2026-12-18T19:01:42.000Z",
+    "source": "Upworthy"
+   }
+  ],
+  "buzz": [
+   {
+    "title": "Matthew McConaughey and His Daughter Vida, 16, Reveal Their ‘Unwritten Family Rule’",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVVdRMzY2VW9KaWs0LV9DSWw4SVJIeEZ0dE9OSWMxOGFhWWhDVXZfTENFdnA1MmQ2Qm5TcnJKOXM5SVhWMF96VWxPTWRHU2dxbTllclVBQkZGblA4aXVFMjcxcTNlN2tEekZiYUE5a2FOZktCWS1pdF9NdFhUY1d1aUIxakcxVHJRVklRZGdVeThkSHhTLVJmUnFn?oc=5",
+    "published": "2026-12-19T14:00:00.000Z",
+    "source": "People"
+   },
+   {
+    "title": "Katherine Heigl Shares Rare Glimpse Into Life With Her, Josh Kelley’s 3 Kids",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMVBKWXlnXzU4c2d5aUljLTNMRFVSNjlxTjhfS2tRNEhrZXZQYWRYaTZvVVpJYzFSdm5jaTFaemVLY2w0eHg3WFFITFBvSUJVZG9iWG1TeHdVNVNfMFRYd2RsbUM4Z05ZeG9RWWx5UXc4UlVndWVwZlVKWVhGU3dTbjhqNDJGYm9mM3hVQUlJY3draWRLNGE3dVRjMVNJMDlObm9kQTBBWmUtdm8?oc=5",
+    "published": "2026-12-19T14:22:00.000Z",
+    "source": "E! News"
+   },
+   {
+    "title": "‘Avengers: Doomsday’ surprise superhero cameos: [SPOILER] as Spider-Man and more",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10d0dveDl1SU1SVFdSWms4LWMwaW1KMVZyZy1sVWhDUTZNTk5vVnJTNnVVdE5ZcDdLS2JaRWJjem1sYzRhaGhjejVzTk5RMXY2NDFZeTVxODdkR2Z1a2VvVWlYc3lKdkFobjhLaGRjTm5fTUln?oc=5",
+    "published": "2026-12-19T00:00:00.000Z",
+    "source": "Entertainment Weekly"
+   },
+   {
+    "title": "Rosie O’Donnell Praises Son Blake for Saving Her as She Choked on Pizza Crust",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPREp4dlRwaTJjMm55VVpHYlJ6VXlLVm8za19uOGJiMXBOT0QzcEpyT0VkNnRCUXY1b2cteUR0czRWWFc1TTdtdkxxblVZNXhuUTd1RmxIcUdCMVhtcXNXb2RMNmZUdnpHaWstVk9oYmVSTHFGbXBoNXZnbkFBUFFBOUtaYUhHUTFzNWxwOWhaYVVPcDdrYS11bzR0TQ?oc=5",
+    "published": "2026-12-19T13:38:18.000Z",
+    "source": "People"
+   },
+   {
+    "title": "Avengers: Doomsday’s Ending and Post-Credits Scenes Explained",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNHNnM2ExX0xUSF92V1NLbFhaeEpTTFFCMVNneFgyRnoyUnhWRjdkVlFsZl9TbWZQU0ZUTGZrSEY2TjhOVHNFMlVXS2RGZWpBeWpfSEpJb3dabksteV9NWlBkaGE3cUxVMTBGWkE4TkZJaWw3aU9tYlphbjFEWE02cUFsVWVrc24zVGI5VU1oekEyWkhYN09lUC1WUW43Q3RGRUcwNjRBMHU?oc=5",
+    "published": "2026-12-19T14:00:00.000Z",
+    "source": "E! News"
+   },
+   {
+    "title": "Randy Newman’s new song is about Taylor Swift — and includes a reference to Travis Kelce",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nel9aM3M5VmhkdEJKdHFaY0dfRDJ3ZTAwOGhFOGN1UW5TZDl0U1lOYzMwOEUxQVU1c29XcGNSY3ZFMFhTTFFvbldPemdmSTJFTTVRT0IxZU0zOTF6blVUZ3d3d1gtLUh6UDBwelBmYlJ1QQ?oc=5",
+    "published": "2026-12-18T22:30:07.000Z",
+    "source": "Entertainment Weekly"
+   },
+   {
+    "title": "Nick Cannon's Baby Mama Abby De La Rosa Reveals They Live in Separate Homes",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcDhKR21McDNrQUh2M1hpNU5uTDZYeU1qSlY2Q3V2dmRxSmI3UDc4aUp4M1E1Tk5NWkRRSTRUYlV4a2lqSmprWlczRXNYMG1MdDctMDBTVG1lNHlFTF83Z3NHNEFxTEUzamszLVpHZWd2ZDRPYV9jN0FBNFpkazFZNE5aWllxd08wVVVwMURMamNzSWNSNXk5N3VFM2FKUQ?oc=5",
+    "published": "2026-12-19T13:50:06.000Z",
+    "source": "TMZ"
+   },
+   {
+    "title": "Is ‘SNL’ New Tonight, Dec. 19? What to Know About the Ninth Episode of Season 52",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObzFMTWFSeGMwTzJmVExuSUY3c3c2aEIzTG5UeHFMMTh0TU54VFpVYm1UR2dVRlNpVnZyQ2FXaGpQYmFqVlozZU8yLU1xcnpMTDBmVTZNOXlxYkNsZ2NSUThjX0IzclRkZ1h4X3gtZkhyOXhGbGRoNkFIYTFVajEzQW82eHloelBoZFFrendTUXpQTUFZdGNWekU5cGU4LV94RGJGTmVOMV9GdjhoOGEzZUFYdzJfRTNpczlN?oc=5",
+    "published": "2026-12-19T13:30:00.000Z",
+    "source": "People"
+   },
+   {
+    "title": "E! News Now News, Pictures, and Videos",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tNTBNM3hVVVB5ZFdnYnZIU2FSNTJ2RndUbHh5aUpfMk9NVVotZHNYWEQ3bHFaSkwteUlqMTliQkJCbUZxYjJackxfbG56Qlhu?oc=5",
+    "published": "2026-12-19T03:15:51.000Z",
+    "source": "E! News"
+   },
+   {
+    "title": "Florence Pugh’s 8 best performances, ranked",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UZnN4M3JFY3JiZ002bloxTWp0RWRuTDVGZWNsWjhhbHZEc3NrVW11UzZjQ2w4Y1JRZzZPdk9DaVZoYVdrbnFBNUJaTmpuVy1OTDB0akNQWmM5azByWDV1LV9BTHZuUkxEUEd0MlN5MWVCZw?oc=5",
+    "published": "2026-12-18T21:30:00.000Z",
+    "source": "Entertainment Weekly"
+   },
+   {
+    "title": "12 ‘National Lampoon’s Christmas Vacation’ Behind-the-Scenes Facts You Didn’t Know",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZE03QjQxWTNqWFlCREFDMFlTMnV5WUhuUC1oYU96WFZZRnBuWGxNeDlERXEyekhUM3NRa3dmTFk0VFU1TXRqdEtzS2pKSXlPVUFhT05Cb0FLWmh1R3pBQmlNUkViMVVlLTN6S3lIQXlITndKZGthTUxjcm91Qkc1ODBWenRIUUNkYTlHUnFUN0c?oc=5",
+    "published": "2026-12-19T13:30:00.000Z",
+    "source": "People"
+   },
+   {
+    "title": "Enrique Iglesias Shares Promise He Made Anna Kournikova When They Started Dating",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU2s3ZEpsTXpkcWRKWnkySG9yWk5MeXMxTDRGZTRWR2ZvWWJpY1kxRUkxVE44WEl0UGtzN3hPb19FaVYxLUpvdkZnamw4QlpUMnY3T1I5V01vOF96WjJwMTVEUzl3V2RRaHhzQk5RUmlMX1Vadmc0eVZObVVqVWxreHNHU1dYc3F1OGxCQzcwMzRfbFVqZ0JCTFlTVGFfWDFTZEpmOTlINA?oc=5",
+    "published": "2026-12-19T02:35:00.000Z",
+    "source": "E! News"
+   },
+   {
+    "title": "Yo, Adrian: ‘Rocky’ stars Sylvester Stallone and Talia Shire reunite",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQkJIenExWENTZ1lnbjJkV3VXVzl3ajNzekk3WGY5dUx0dXBkQnQ0LVo0Vmpab0lZUTlRaWhrbHVxcHA3OFRna2lGMEo2dmtkcFFMTS01QmU3NnBMNGhCWURtQ1BuUS0zSmNVZUlLWHJCRm5neFZETmpHUERNajdWQWhYWmQ?oc=5",
+    "published": "2026-12-18T21:03:18.000Z",
+    "source": "Entertainment Weekly"
+   },
+   {
+    "title": "'FBoy Island' Star CJ Franco Helps Stop Homeless Man Violently Attacking Guy With Crowbar",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xSldtMlBORjdQSEhFSDY2bFQxLVBCNHBXV3hDcmM3OVlPS0xobExMWERqY250NkptNng1UzlpVHpYalNiSkhrQzgxczlzb0w5UGU5X1I4Y1VJUk50NnhSaHdGNVJWYnlVeGI2Yl9IZlJmUQ?oc=5",
+    "published": "2026-12-19T13:14:00.000Z",
+    "source": "TMZ"
+   },
+   {
+    "title": "Prince William’s Earthshot Prize Reveals Next Host City After He Accidentally Let It Slip",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTUJJZWgyNld2bVVyazNReWpaRHhOODdxVFBBeWhkWWE2aFoyNlQxQVU2M01FdjNjVWdBOUNDVlpINHp4SnJQR1hpamprU05ob3B6YnJZWXdiVnRTMXpRcGduWFozV2xlMTl3Y3lxSS0xYS0zOHJDclQ4c0NORnRlQkZKNEcxZUQ3RFZWZDFyRVlMbXlPa2ZCVFVOSmdiWmhud0FTM2xaUGxLY3FzSXVsODlQRDFDTXl0WnRkQ281Z0ZvZw?oc=5",
+    "published": "2026-12-19T13:01:00.000Z",
+    "source": "People"
+   },
+   {
+    "title": "Lo Bosworth Shares the One Holiday Gift She Says Every New Mom Needs",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWHVxeGJfN0p1enREMm5kSnNqaVozQVpPOTVybUs5aUF0TTlJS19mUzRoSXVuUE1MbkM3ZFNNWmJZZmRRWW5SSUFPRVV6N0E0NG5fX25CWDV0cEZTcmFsaVZNcGlnTmZtSFNXWTQzZmYyZVNmZThEdFdyRlhhd3h4YzNISkFmOTRGY3pvdWFBQXFkNERJNmREamNjdTJreDdnSWNfc2oweC0?oc=5",
+    "published": "2026-12-19T01:00:00.000Z",
+    "source": "E! News"
+   },
+   {
+    "title": "Samuel L. Jackson is confused by the lack of Nick Fury in Avengers films: ‘They know how I feel about it’",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmhNZmlTaEV2LXU0eDJPZ016REFpQnZfSXRIT05rYTNSeHlMdjNMZGIzXzJiSUU2UWpjMHNmN3pVZ0xHbDJUVkV5c0dYM0Z0VXItWnMxSUxpbjNMaVRBbnNTUjNNWEJqWWNFTlc1OU9ER2c4QnBSU04yTjQyY0JEb0tKaVVrRWJFUlE?oc=5",
+    "published": "2026-12-18T20:00:00.000Z",
+    "source": "Entertainment Weekly"
+   },
+   {
+    "title": "Inside the Russo Family’s Hollywood Empire Behind ‘Avengers’ (Exclusive)",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTzhsTFU0MUhmb2pIV3AzNFZDVTd0a3hzUXFIcXZ3bE5aVTY4ZTVNVVVOcjctVWY2SXFDTktiY2lqWVhhRjBZc2VDbnJ3ZWJxS3VmNURZMzlTQkI3NTFTUktid1RYbzVFUnNJUXRmRDB5SXFrdzg1a25qS1Q5QlBPUnJUVmtkTFdDMmVrMjBxNmNkQQ?oc=5",
+    "published": "2026-12-19T13:00:00.000Z",
+    "source": "People"
+   }
+  ],
+  "talk": [
+   {
+    "title": "Vivid “what if” thoughts may contribute to posttraumatic stress reactions, study finds",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbVRWWnhlaVZpWnRUSTMyX0VzZXhvdUNuMG0xTGRBeHB3UUJKS08zMXJZUFQ0TTR3cklpTlZkcDZsUFVZNG5YcWNHWlI4QlZLdW82N2J5QXJmZXc1Nm5GZEZaRFh5TTZTVTRPdlctZV9CVE1aN1lWS0xDOS1ON3NNQ3hwVkIxR1FCVy14NUFCMFFVTHIweHJ2dF9PZXI0RHgwSlZZYXZqZXpITXpq?oc=5",
+    "published": "2026-12-19T13:16:54.000Z",
+    "source": "PsyPost"
+   },
+   {
+    "title": "This Jersey Shore steakhouse is worth the roadtrip, new poll says",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdmJKMUxPUFhZb2VuOTRyUF9leVQ2VzFjVEFETk0weHRNUDA4UXRKd0tpbFhIZVl4a3dLUi11UlRHTG1GdGRlLTI1LWpCWXZBV01IdkQ3ZV9zQVozcjhyeG9Ub2JEMXByMmU4WnI3MEViZlU0OTdhYWRJQXdyLTBibzZiUzZrc3VPcFRtQmhTcEFSQW5DdzBMWEVMOWJFb2JFcm5pRnRDLWI?oc=5",
+    "published": "2026-12-19T10:01:41.000Z",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Quiz: Is This a Location From ‘The Lord of the Rings’ or a Real Place in Europe?",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWmhzU0ZSM3BISThGS3J0cUtFUExPRTVyY09pRlZ0NlU0cWtLZjh3RUJPRWVKQUZraFhZTGlLTjRRc3cteGhCNUswQ0NURWtTWjBlS1luaVdKbkxDaXZyYS0wc09ndzNITG1qbGFmdmVCR19SWFh5YVdhVWJfcWZ3cWpRQ2Z5WUlkZEg4cFBibW0wM1RZ?oc=5",
+    "published": "2026-12-19T13:00:02.000Z",
+    "source": "Mental Floss"
+   },
+   {
+    "title": "'We'll be able to expand that horizon': New study aims to analyze the ways people are using psychedelics 'in the wild'",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUHlXczRfV1FZdTNSZF8tUG1wUWRUQVZIZnltcTRhNmhIcHhpQWxqeUZsdXZnMmYzY25qTTBrMzFXM1VkNWFON3lsOC1HV1gwYlRNNmJkVVNQem9DNjRncTIwRjVEdzhFUVNUWm1UZnJXTDNka1FRaWttdnJWSGJIWDJyd190SWxGdE1ZUmFGYVg0TTY1WHJROXlsdjA3a0Z3S1ZGUTlKRWRQWGlucVdxdFdlaVFERmkwX0tNdWl2Y25sNVI5UWI4aFZIb0cxTVpETl9NdGZ4TzJ2c3JaQk5HOFdKd2liRm4tN1FTSmxhRGJxdw?oc=5",
+    "published": "2026-12-19T12:00:00.000Z",
+    "source": "Live Science"
+   },
+   {
+    "title": "New poll: High costs push many Americans to skip holiday travel",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX25ITEhlazAwcFNHaXFzbUxPV0E4cHpHOTJ2SWg0V1pJWUQ0czdaLWlEU2k0TldCNXBieHJHUUxsSWxsYzB6YVN6YXQxTDNFS0lFNzQzSTZUWmRtMmNmelhTQmxxMm0yeEgxOHZrVEZFWHdacnJyV1gyZnVBU0NpRU40U0FfVUpEa09vcWs4MDNGVWpjRUN6eHpoeU1YUjZtTjFmazFLNm5OYzJ2XzFtaU1R?oc=5",
+    "published": "2026-12-19T05:26:13.000Z",
+    "source": "The Vindicator"
+   },
+   {
+    "title": "Killer Gnomes and Sleigh-Riding Goddesses: Winter Solstice Myths From Around the World",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWjFCR3lFV3RxRHpuZTNtQjNXb3gydHBLZ051bUVieWppam1OaDNWV2cwUkE0ekZGbFhGa3BIMkdHZElMMm9GTGdqSDlkMGo2VXowRFh3d1FucVJBN2V2RkRxdV9wYm5xTTEtcnlaRGtTRDZCaDFSTGUzdHVNdzhiNW9Sb1NFRWlDcVJ2RGNUSWdZODQ?oc=5",
+    "published": "2026-12-19T00:00:00.000Z",
+    "source": "Mental Floss"
+   },
+   {
+    "title": "Scandalous Reason Americans Say ‘Merry Christmas’ While Brits Say ‘Happy Christmas’",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUlNsT0Y2OXdNdWFnUGhEMVVuQmdRMmJrdnZfTXlhZ1Z5UDlsbGZ1eFJYbDNib0JNd3hsQnQyQlR5TVJFbUlwZWJMaWVOM2xDakg3SW00eFJJLVk3R3ZfeGpFQXBsU1BpNXByRmJ2NU9hbWd6Y3RTOEtyX2F3VUV0cGJyck80TGt2YklfbzFIRVg4cEtBeFRfSzUtRnE5bVktQXBzbUZ4UUs0bVY0Z2ZZ?oc=5",
+    "published": "2026-12-18T16:01:54.000Z",
+    "source": "It's Gone Viral"
+   },
+   {
+    "title": "The Spiritual Meaning of December's Cold Moon",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYUJDTFhxWUI1ZzkwX3o0ektjVGtkRlNqRjktQmRSTHNMWlNTZ0RfMGlNeEc2U2pZYU9obEh6RzduUjgxb1VNc3hoQ3k3NDY4clZhcXkxb1N6cGc3Mkl2a2ZaM2hUSS1mUGcyN29XcmFxYjNGbkwyNHQzNTMxMFduZS10V3JTbnUtVFpiUG1KbmdQRVhlN1E?oc=5",
+    "published": "2026-12-18T22:00:00.000Z",
+    "source": "Mental Floss"
+   },
+   {
+    "title": "The Most Popular Christmas Candy in Every State, Mapped",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXNvZmhDVVdqR0Y1a3NFVnFnSFpVR2NtVDFCdjR6U05sUkk2S2Zrei1LUjdQWFFrWjZTWXZKTXp4WHIxSUNmaGkwUzBoaXFGY21jX2loMjl4TGJvcjdPNjdTOFBKRlBsNXUtNU9ncDQ3NmxoeHpqMTQyUFdJaVl1ek40ek52RXVFcjNncQ?oc=5",
+    "published": "2026-12-18T20:00:00.000Z",
+    "source": "Mental Floss"
+   },
+   {
+    "title": "Study Finds Higher Estimated Brain Age Gaps in Latin American Controls",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQllqbUg2a3E2QS1Na3p5bm45dzZLc29tTER3OW9OMXhKdl9HcWU2d1RkRGFQd3R5MEpZRWlicVVDb3ZMLTNTWHFILUd3TkZfdzNkUC1Jc1NKcXhYSzIzRzN3VkN2bDF1SGN5VXppWjdwUmkzenJqbk5TSFI4T0M4UEVjLV82Y3dPVi1jLWU4SHV1SV9GVkRIc3lodw?oc=5",
+    "published": "2026-12-19T02:13:21.000Z",
+    "source": "Bioengineer.org"
+   },
+   {
+    "title": "Holidaze? 1 in 5 Americans say seasonal stressors leave them overwhelmed",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSmU1NVBfdzkwajBzNnc4U0JxckpXY0tyU1hwZlFscmNIT05mWWM2WkNGMW8wQnF2MDcxNnRiUVkyM1dxRVBZbVdzQWxoMC1aaDI5ZFBCRW9YQ3o4Q0I3MXl0cWNlbFNEZDZPNmRUT1hKeUpQR051TEEyNk5DQW9EOFJlTzZhdWdQSWh1U0NwU0UzYm1SejNCUXFJeTRRNXJSSmhseEJ5aXNuS0ZYbEdPV1gzQ2traW1NbkE0bkNhaTRMU2Z6T01sRDlXem54R1g1ME9NdmRwYlFkNHlLUE8zNm5heFNqMmx5UEZYV1ZPaw?oc=5",
+    "published": "2026-12-18T09:30:19.000Z",
+    "source": "themercury.com"
+   },
+   {
+    "title": "The Greek Hero Who Is an Ancestor of House Atreides in 'Dune'",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGRoRlpkRWp5R29CN2pwTTNEUllLcEt1TzM2V291NExZb2Q1ZHlnRTBfRlFLQUxHNGtTVFZZUEdpX3ZUSWtrcmV3dVBDNkJQZXFLekpsNDU5UEhGdDB3RDd1dkphWGFzYjFBNXdzSjRRX1UwTmFkblh2SDdXc0NrQlZiMWZWN2YyQzVITVZWU2tOa1JUQjVCWG1B?oc=5",
+    "published": "2026-12-18T15:00:03.000Z",
+    "source": "Mental Floss"
+   },
+   {
+    "title": "Early Alzheimer’s signs differ between men and women, new study finds",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmNmMjFES095Y1paWW5PVThDeGsyOU9LNlJqSk5WV3BoSnV0NXNWck1qTS0wcHdheFNodGJScXdYQkhJVkVQRnhFLTMxZGR3eEZ6a0M2dGM2QUhVbEZlcy1WZjBWcVhRWVd2RDFwem9xTXZoZUdhT1pjd01HSWJITVRfX3Zwc2Zacmpjb0J2TXhsXzdZTGNPY2d1Z0XSAaIBQVVfeXFMUHRNNlAwblZ0aDBsNVMyRnFoelBiZHlyUHNoLVRlREctVzNGTlZCa0dhOHNfblA4TVNtVGRpeUtzbkx2c1BPek01cmFJTzJKZThmaFRjSFJkaHpkaHV3QndLMG5VV1BtYzVQYng1VmlTMzVmLXdnZHJkdzhGcEs3S0lpanRyTFdleW1jX0Z3TmEyV01YOVNKSVdhdllxeFRXbXZR?oc=5",
+    "published": "2026-12-19T01:32:30.000Z",
+    "source": "FOX 5 Atlanta"
+   },
+   {
+    "title": "Americans pick unexpected No. 1 beer in new poll, sparking industry debate",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZY0NiXzZ6ZmtZeVkyWmRqSi1idm41eXQ2cHRGZmlxZkx1ZDJfbkVOaHVES3lPWXRHY1NfMUNtOWZ4TEUwRTZVOGpDV1JiaTVXNXNkQmJB?oc=5",
+    "published": "2026-12-18T01:21:30.000Z",
+    "source": "Fox News"
+   },
+   {
+    "title": "Quiz: Can You Match These Steven Spielberg Characters to Their Movies?",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc1gwSUYtR1YzZGd5dll2TmQ1OUoyUnpWVXhqdk4tTFAxRno4c2ZhYzhMSXhid2xxV205OGVFdXZLUE8tY2c4RXpMTm1jVjFtU3A2OHowQ2F1cDdYeWNwQUdJRGM0cUVBUHQtSmNvY3ZtMXA3YUlxZ0Y3Z1E0bm84VlpYMnNIY1FDMFZ0Qw?oc=5",
+    "published": "2026-12-18T13:03:54.000Z",
+    "source": "Mental Floss"
+   },
+   {
+    "title": "Cross-sectional western Iran study finds opposite wealth patterns in self-reported stone diagnoses among adults",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdndpeFhETlptVC1oQzJoRDRuanFNanNTTnFSNGduS2tyN1J1c2FRR001RmpVRXN3NWZhdGpJOFBHUmNTb0hfOHAzOWlNV0F3dk5Kc1NNV1BXZTA0TlNZNk9SOVpFN3U1V3RyY2lpN0EwWE1hT3FLQ2RTOE1ZNjR3NXpGSGpURVppR2F6V243ay15VmxGc0x4c2tnRU5mWVhOWVBiN0g5QXNfX2xlb0d2VUhEdnFrQWxWVDhUdjJOZ3FsWDhmbm1ESjNtVUgxUk8xanc?oc=5",
+    "published": "2026-12-19T01:18:20.000Z",
+    "source": "Bioengineer.org"
+   },
+   {
+    "title": "8 'Dune' Filming Locations That Look Like Another Planet",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CVkdzRHk0TmlvdHBYUmdIdHJFY2E5R0FIazJIc3R5b2pzWHhOYzdWRFJ1enZ4Wnl6Y0JYZnFkY3NfeEx6VVBTTUtfaURRRHlSMjVwc1pFNF9VdjgteEpYUjdsVnBLZ2JwVFJRM2VQZXZPa1pPODB0dXU5MA?oc=5",
+    "published": "2026-12-17T23:00:00.000Z",
+    "source": "Mental Floss"
+   },
+   {
+    "title": "Hometown Health: Surgery Leads To More Weight Loss Than Meds, Study Finds",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaEVRTkY2bk04cUVYbXpTNjVHeHEzMVhZZWdUZFR4QmY4RklGV19UT1RQVDVTcUdZcG1oQzhneU1LOVA1RTB0QWc0aXJzTHhNSDJOUjJvNnNvdDIyRGJ4OU9kcURhNHN3ekE2aFZGdkwzdnZNc0Jta0VHVmpIeW44OExvcjc2WmEySDlaSEJJa3R2d08yZExTZmpacHl4YW1uZnhzSU4wd013Yzdn?oc=5",
+    "published": "2026-12-19T00:12:00.000Z",
+    "source": "WDBJ7"
+   }
+  ]
+ },
+ "events": [
+  {
+   "title": "Holiday Market",
+   "link": "https://www.921wvtk.com/event/holiday-market/2026-12-19/",
+   "start": "2026-12-19T14:00:00.000Z",
+   "venue": "Addison County VFW Post 7823",
+   "city": "",
+   "summary": "Shop Local Support Local Join the Middlebury Farmers Market as we invite local farmers, artisans, crafters, and bakers to celebrate the Holiday Season LIVE MUSIC"
+  },
+  {
+   "title": "Winter Ornament Making at the Bixby",
+   "link": "https://www.921wvtk.com/event/winter-ornament-making-at-the-bixby/",
+   "start": "2026-12-19T16:00:00.000Z",
+   "venue": "Bixby Memorial Library",
+   "city": "",
+   "summary": "Children and adults are invited to drop in the library anytime between 11-2 on Saturday Dec 19th to create and take home winter ornaments. Three ornaments to choose from: *Make an ornament using recycled book pages *Fill"
+  },
+  {
+   "title": "Holiday Skate Night at Memorial Sports Center",
+   "link": "https://www.921wvtk.com/event/holiday-skate-night-at-memorial-sports-center/",
+   "start": "2026-12-20T00:30:00.000Z",
+   "venue": "Memorial Sports Center",
+   "city": "",
+   "summary": "Friends of Middlebury Hockey and MUHS Girls Hockey invite families to a festive night on the ice with holiday music, twinkling lights, and hot drinks and treats to warm up with. Ugly sweaters and Santa hats encouraged!"
+  },
+  {
+   "title": "Middlebury Christmas Bird Count",
+   "link": "https://www.921wvtk.com/event/middlebury-christmas-bird-count/",
+   "start": "2026-12-20T05:00:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "The Middlebury Christmas Bird Count will be held this coming Sunday, December 20. If you live within our count circle, have bird feeders, and can identify the birds coming to them, we could use your help. We"
+  },
+  {
+   "title": "Middlebury Messiah Sing!",
+   "link": "https://www.921wvtk.com/event/middlebury-messiah-sing-3/",
+   "start": "2026-12-20T19:00:00.000Z",
+   "venue": "Congregational Church – Middlebury",
+   "city": "",
+   "summary": "Come enjoy Middlebury’s annual Messiah Sing, a holiday tradition since 1984 at the Congregational Church Middlebury! Join nearly 300 community members on Sunday, Dec. 20, starting at 2pm, as we together sing and play…"
+  },
+  {
+   "title": "Candlelight Service",
+   "link": "https://www.921wvtk.com/event/candlelight-service/",
+   "start": "2026-12-20T23:30:00.000Z",
+   "venue": "Starksboro Village Meeting House",
+   "city": "",
+   "summary": "The annual Christmas Candlelight service at the Starksboro Village Meeting House will be held on Sunday, December 20, 2026, at 6:30 PM. The program of lessons and carols will be led by Michael Blakeslee. Area residents…"
+  },
+  {
+   "title": "Winter Solstice Celebration",
+   "link": "https://www.921wvtk.com/event/winter-solstice-celebration-4/",
+   "start": "2026-12-21T18:30:00.000Z",
+   "venue": "Middlebury Marquis Theatre",
+   "city": "",
+   "summary": "Come celebrate the longest night of the year with us at the Marquis Theater on Monday, December 21st ✨ We’re hosting a full day of cozy fun in our cafe space. 🎲 1:30-3:30 PM: Mah-Jongg. Beginners Welcome."
+  },
+  {
+   "title": "Monday Night Bingo",
+   "link": "https://www.921wvtk.com/event/monday-night-bingo-10/2026-12-21/",
+   "start": "2026-12-21T22:30:00.000Z",
+   "venue": "Addison County VFW Post 7823",
+   "city": "",
+   "summary": "Addison County VFW 7823 530 Exchange St. Middlebury, Vt. Monday Night Bingo Doors Open at 4:30 pm Quickies Start at 6:00 pm Regular Bingo Starts at 7 pm $ 1,000.00 Jackpot Our Kitchen is Open from 5"
+  },
+  {
+   "title": "Celebrate the Returning Light at the Bixby!",
+   "link": "https://www.921wvtk.com/event/celebrate-the-returning-light-at-the-bixby/",
+   "start": "2026-12-22T20:30:00.000Z",
+   "venue": "Bixby Memorial Library",
+   "city": "",
+   "summary": "Following the Winter Solstice, the darkest day of the year, we will usher in the returning light by creating stained glass lanterns. Children can take their lanterns home, turn them on each night when it gets dark,"
+  },
+  {
+   "title": "Middlebury Chapter of the Burlington Writers’ Workshop",
+   "link": "https://www.921wvtk.com/event/middlebury-chapter-of-the-burlington-writers-workshop/",
+   "start": "2026-12-22T23:30:00.000Z",
+   "venue": "Ilsley Library",
+   "city": "",
+   "summary": "A group for writers. For more information and to sign up, please email Andrea Chesman: andreachesman@gmail.com"
+  },
+  {
+   "title": "Using SMART Recovery Tools",
+   "link": "https://www.921wvtk.com/event/using-smart-recovery-tools/2026-12-24/",
+   "start": "2026-12-24T18:00:00.000Z",
+   "venue": "Turning Point Center of Addison County",
+   "city": "",
+   "summary": "Support group based on using tools from SMART Recovery and focusing on the four pillars; building motivation, coping with urges, problem solving, and lifestyle balance. Currently meeting in person at TPCAC every…"
+  },
+  {
+   "title": "Christmas Eve Services at the Congregational Church",
+   "link": "https://www.921wvtk.com/event/christmas-eve-services-at-the-congregational-church/",
+   "start": "2026-12-24T21:00:00.000Z",
+   "venue": "Congregational Church – Middlebury",
+   "city": "",
+   "summary": "Celebrate the beauty of the season with us at our Christmas Eve Services on Dec. 24 at 4:00 p.m. and 7:30 p.m. at The Congregational Church of Middlebury, United Church of Christ. The nursery will be staffed"
+  },
+  {
+   "title": "Ripton Community Church Christmas Eve Service",
+   "link": "https://www.921wvtk.com/event/ripton-community-church-christmas-eve-service/",
+   "start": "2026-12-24T22:30:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "Ripton Community Church will hold its annual candlelight Christmas Eve service on Thursday, December 24th, at 5:30p.m. Bill McKibben will preside over an hour of “Lessons and Carols” and seasonal music. Light…"
+  },
+  {
+   "title": "Wilderness Programming",
+   "link": "https://www.921wvtk.com/event/wilderness-programming/2026-12-24/",
+   "start": "2026-12-25T00:00:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "Wilderness Programming for Addison Country (WPAC), also called “The Wolf Pack”! These events are open to persons in the community that are in recovery as well as their close friends and family. The group is organizing…"
+  },
+  {
+   "title": "🎉 Public Bingo at Vergennes American Legion Post #14 🎉",
+   "link": "https://www.921wvtk.com/event/%f0%9f%8e%89-public-bingo-at-vergennes-american-legion-post-14-%f0%9f%8e%89/",
+   "start": "2026-12-27T18:00:00.000Z",
+   "venue": "American Legion Post 14",
+   "city": "",
+   "summary": "🎉 Public Bingo at Vergennes American Legion Post #14 🎉 Looking for a fun way to spend a Sunday afternoon? Join the American Legion Auxiliary Unit 14 for Public Bingo! Gather your friends, bring your lucky dauber,"
+  },
+  {
+   "title": "Monday Night Bingo",
+   "link": "https://www.921wvtk.com/event/monday-night-bingo-10/2026-12-28/",
+   "start": "2026-12-28T22:30:00.000Z",
+   "venue": "Addison County VFW Post 7823",
+   "city": "",
+   "summary": "Addison County VFW 7823 530 Exchange St. Middlebury, Vt. Monday Night Bingo Doors Open at 4:30 pm Quickies Start at 6:00 pm Regular Bingo Starts at 7 pm $ 1,000.00 Jackpot Our Kitchen is Open from 5"
+  },
+  {
+   "title": "Countdown to Noon Year!",
+   "link": "https://www.921wvtk.com/event/countdown-to-noon-year/",
+   "start": "2026-12-31T15:30:00.000Z",
+   "venue": "Ilsley Library",
+   "city": "",
+   "summary": "A new year celebration for families that aren’t staying up until midnight! Join us for crafts, snacks, face paint, photo booth, and a balloon drop at 12PM (Noon)!"
+  },
+  {
+   "title": "Using SMART Recovery Tools",
+   "link": "https://www.921wvtk.com/event/using-smart-recovery-tools/2026-12-31/",
+   "start": "2026-12-31T18:00:00.000Z",
+   "venue": "Turning Point Center of Addison County",
+   "city": "",
+   "summary": "Support group based on using tools from SMART Recovery and focusing on the four pillars; building motivation, coping with urges, problem solving, and lifestyle balance. Currently meeting in person at TPCAC every…"
+  },
+  {
+   "title": "Wilderness Programming",
+   "link": "https://www.921wvtk.com/event/wilderness-programming/2026-12-31/",
+   "start": "2027-01-01T00:00:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "Wilderness Programming for Addison Country (WPAC), also called “The Wolf Pack”! These events are open to persons in the community that are in recovery as well as their close friends and family. The group is organizing…"
+  },
+  {
+   "title": "New Year’s Eve Contra Dance",
+   "link": "https://www.921wvtk.com/event/new-years-eve-contra-dance-2/",
+   "start": "2027-01-01T00:30:00.000Z",
+   "venue": "Holley Hall",
+   "city": "",
+   "summary": "Ring in the new year with a community contra dance featuring live music by Red Dog Riley and calling by Don Stratton. Easy dances for all experience levels. Co-sponsored by the Bristol Recreation Department."
+  },
+  {
+   "title": "First Day Birding Walk",
+   "link": "https://www.921wvtk.com/event/first-day-birding-walk/",
+   "start": "2027-01-01T14:00:00.000Z",
+   "venue": "Button Bay State Park",
+   "city": "",
+   "summary": "New Year’s Day birding is a tradition held by many in the birdwatching community as we begin to fill our annual bird lists. We have combined this with the more recent tradition of First Day Hikes held"
+  },
+  {
+   "title": "Parents in Recovery",
+   "link": "https://www.921wvtk.com/event/parents-in-recovery/2027-01-01/",
+   "start": "2027-01-01T17:30:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "“Parents in Recovery” is a peer support group for parents and expecting parents with substance use disorder or addictive behaviors. This group is a safe, judgement-free zone that provides support, reassurance, and…"
+  },
+  {
+   "title": "Monday Night Bingo",
+   "link": "https://www.921wvtk.com/event/monday-night-bingo-10/2027-01-04/",
+   "start": "2027-01-04T22:30:00.000Z",
+   "venue": "Addison County VFW Post 7823",
+   "city": "",
+   "summary": "Addison County VFW 7823 530 Exchange St. Middlebury, Vt. Monday Night Bingo Doors Open at 4:30 pm Quickies Start at 6:00 pm Regular Bingo Starts at 7 pm $ 1,000.00 Jackpot Our Kitchen is Open from 5"
+  },
+  {
+   "title": "Using SMART Recovery Tools",
+   "link": "https://www.921wvtk.com/event/using-smart-recovery-tools/2027-01-07/",
+   "start": "2027-01-07T18:00:00.000Z",
+   "venue": "Turning Point Center of Addison County",
+   "city": "",
+   "summary": "Support group based on using tools from SMART Recovery and focusing on the four pillars; building motivation, coping with urges, problem solving, and lifestyle balance. Currently meeting in person at TPCAC every…"
+  },
+  {
+   "title": "Wilderness Programming",
+   "link": "https://www.921wvtk.com/event/wilderness-programming/2027-01-07/",
+   "start": "2027-01-08T00:00:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "Wilderness Programming for Addison Country (WPAC), also called “The Wolf Pack”! These events are open to persons in the community that are in recovery as well as their close friends and family. The group is organizing…"
+  },
+  {
+   "title": "Parents in Recovery",
+   "link": "https://www.921wvtk.com/event/parents-in-recovery/2027-01-08/",
+   "start": "2027-01-08T17:30:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "“Parents in Recovery” is a peer support group for parents and expecting parents with substance use disorder or addictive behaviors. This group is a safe, judgement-free zone that provides support, reassurance, and…"
+  },
+  {
+   "title": "Saturday Night Bingo",
+   "link": "https://www.921wvtk.com/event/saturday-night-bingo-5/",
+   "start": "2027-01-09T13:00:00.000Z",
+   "venue": "St. Peter’s Parish Hall",
+   "city": "",
+   "summary": "Please join us for Bingo on Saturday evening January 9, 2027, at St. Peter’s Parish Hall, 85 South Maple Street in Vergennes. Doors open at 5:00 PM, Bingo starts at 6:00 PM. This is a family friendly"
+  },
+  {
+   "title": "Monday Night Bingo",
+   "link": "https://www.921wvtk.com/event/monday-night-bingo-10/2027-01-11/",
+   "start": "2027-01-11T22:30:00.000Z",
+   "venue": "Addison County VFW Post 7823",
+   "city": "",
+   "summary": "Addison County VFW 7823 530 Exchange St. Middlebury, Vt. Monday Night Bingo Doors Open at 4:30 pm Quickies Start at 6:00 pm Regular Bingo Starts at 7 pm $ 1,000.00 Jackpot Our Kitchen is Open from 5"
+  },
+  {
+   "title": "Using SMART Recovery Tools",
+   "link": "https://www.921wvtk.com/event/using-smart-recovery-tools/2027-01-14/",
+   "start": "2027-01-14T18:00:00.000Z",
+   "venue": "Turning Point Center of Addison County",
+   "city": "",
+   "summary": "Support group based on using tools from SMART Recovery and focusing on the four pillars; building motivation, coping with urges, problem solving, and lifestyle balance. Currently meeting in person at TPCAC every…"
+  },
+  {
+   "title": "Wilderness Programming",
+   "link": "https://www.921wvtk.com/event/wilderness-programming/2027-01-14/",
+   "start": "2027-01-15T00:00:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "Wilderness Programming for Addison Country (WPAC), also called “The Wolf Pack”! These events are open to persons in the community that are in recovery as well as their close friends and family. The group is organizing…"
+  }
+ ]
+}
