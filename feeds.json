@@ -1,0 +1,1658 @@
+{
+ "generated": "2027-01-02T09:38:21.376Z",
+ "errors": {},
+ "lottery": [
+  {
+   "slug": "powerball",
+   "name": "Powerball",
+   "bonusName": "Powerball",
+   "bonusColor": "#D7263D",
+   "schedule": "Mon · Wed · Sat, 10:59 PM",
+   "big": true,
+   "pick": null,
+   "url": "https://vtlottery.com/games/powerball",
+   "drawDate": "2026-12-30",
+   "numbers": [
+    "8",
+    "11",
+    "22",
+    "30",
+    "58"
+   ],
+   "bonus": "10",
+   "multiplier": 3,
+   "nextDraw": "2027-01-02",
+   "jackpot": "$165,000,000",
+   "jackpotValue": 165000000,
+   "topPrize": null,
+   "secondPrize": null
+  },
+  {
+   "slug": "mega-millions",
+   "name": "Mega Millions",
+   "bonusName": "Mega Ball",
+   "bonusColor": "#E0A100",
+   "schedule": "Tue · Fri, 11:00 PM",
+   "big": true,
+   "pick": null,
+   "url": "https://vtlottery.com/games/mega-millions",
+   "drawDate": "2027-01-01",
+   "numbers": [
+    "15",
+    "17",
+    "21",
+    "41",
+    "69"
+   ],
+   "bonus": "4",
+   "multiplier": null,
+   "nextDraw": "2027-01-05",
+   "jackpot": "$125,000,000",
+   "jackpotValue": 125000000,
+   "topPrize": null,
+   "secondPrize": null
+  },
+  {
+   "slug": "megabucks",
+   "name": "Tri-State Megabucks",
+   "bonusName": "Megaball",
+   "bonusColor": "#2E7D32",
+   "schedule": "Mon · Wed · Sat, 7:59 PM",
+   "big": true,
+   "pick": null,
+   "url": "https://vtlottery.com/games/megabucks",
+   "drawDate": "2026-12-30",
+   "numbers": [
+    "5",
+    "6",
+    "8",
+    "13",
+    "15"
+   ],
+   "bonus": "5",
+   "multiplier": null,
+   "nextDraw": "2027-01-02",
+   "jackpot": "$5,375,000",
+   "jackpotValue": 5375000,
+   "topPrize": null,
+   "secondPrize": null
+  },
+  {
+   "slug": "millionaire-life",
+   "name": "Millionaire for Life",
+   "bonusName": "Millionaire Ball",
+   "bonusColor": "#6A1B9A",
+   "schedule": "Nightly, 11:15 PM",
+   "big": false,
+   "pick": null,
+   "url": "https://vtlottery.com/games/millionaire-life",
+   "drawDate": "2027-01-01",
+   "numbers": [
+    "22",
+    "23",
+    "41",
+    "45",
+    "53"
+   ],
+   "bonus": "4",
+   "multiplier": null,
+   "nextDraw": "2027-01-02",
+   "jackpot": null,
+   "jackpotValue": null,
+   "topPrize": "$1,000,000/Year for Life",
+   "secondPrize": "$100,000/Year for Life"
+  },
+  {
+   "slug": "gimme-5",
+   "name": "Gimme 5",
+   "bonusName": null,
+   "schedule": "Mon – Fri, 7:30 PM",
+   "big": false,
+   "pick": null,
+   "url": "https://vtlottery.com/games/gimme-5",
+   "drawDate": "2027-01-01",
+   "numbers": [
+    "21",
+    "22",
+    "28",
+    "30",
+    "32"
+   ],
+   "bonus": null,
+   "multiplier": null,
+   "nextDraw": "2027-01-04",
+   "jackpot": null,
+   "jackpotValue": null,
+   "topPrize": "$100,000",
+   "secondPrize": null
+  },
+  {
+   "slug": "pick-3",
+   "name": "Pick 3",
+   "schedule": "Daily · Day & Evening",
+   "big": false,
+   "pick": 3,
+   "url": "https://vtlottery.com/games/pick-3",
+   "draws": [
+    {
+     "date": "2027-01-01",
+     "label": "Evening",
+     "numbers": [
+      "3",
+      "9",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "label": "Day",
+     "numbers": [
+      "6",
+      "3",
+      "8"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "label": "Evening",
+     "numbers": [
+      "2",
+      "6",
+      "2"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "label": "Day",
+     "numbers": [
+      "9",
+      "5",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "pick-4",
+   "name": "Pick 4",
+   "schedule": "Daily · Day & Evening",
+   "big": false,
+   "pick": 4,
+   "url": "https://vtlottery.com/games/pick-4",
+   "draws": [
+    {
+     "date": "2027-01-01",
+     "label": "Evening",
+     "numbers": [
+      "3",
+      "6",
+      "2",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "label": "Day",
+     "numbers": [
+      "9",
+      "8",
+      "9",
+      "8"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "label": "Evening",
+     "numbers": [
+      "0",
+      "7",
+      "5",
+      "4"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "label": "Day",
+     "numbers": [
+      "6",
+      "0",
+      "1",
+      "9"
+     ]
+    }
+   ]
+  }
+ ],
+ "word": {
+  "word": "polymath",
+  "pronunciation": "PAH-lee-math",
+  "partOfSpeech": "noun",
+  "definition": "A polymath is a person of encyclopedic learning, or in other words someone who knows a lot about many different things.",
+  "usage": [
+   "Having a polymath on our trivia team helps us keep our winning streak."
+  ],
+  "example": "“The spirited polymath remains as sly and quick-witted as ever, nearly four decades after bursting onto the hip-hop scene in the late 1980s. More than three decades after delivering her seminal rallying cry, ‘U.N.I.T.Y.,’ [Queen] Latifah is channeling that same spirit of empowerment into giving back to the city that…",
+  "didYouKnow": "The know-it-alls in the crowd probably already know that polymath comes from the Greek polymathēs , which means “very learned.” The root poly- , meaning “many,” can be found in a great number of English words including polygon and polysyllabic . And if you’re among such brainiacs, then you’ve likely also put two and two together and inferred that the second half of polymathēs shares its source with the English word mathematics : the Greek verb manthanein , meaning “to learn.”",
+  "link": "https://www.merriam-webster.com/word-of-the-day/polymath-2027-01-02",
+  "audio": "https://rss.art19.com/episodes/a4a395e1-0c71-4ebc-838a-c1bd3b28d2ec.mp3",
+  "date": "2027-01-02T05:00:01.000Z"
+ },
+ "nationalDays": {
+  "today": [
+   {
+    "name": "National Science Fiction Day",
+    "link": "https://nationaltoday.com/national-science-fiction-day/",
+    "category": "Arts & Entertainment",
+    "image": "https://nationaltoday.com/wp-content/uploads/2020/01/national-science-fiction-day-1.jpg"
+   },
+   {
+    "name": "55 mph Speed Limit Day",
+    "link": "https://nationaltoday.com/55-mph-speed-limit-day/",
+    "category": "Special Interest",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/10/55-mph-Speed-Limit.jpg"
+   },
+   {
+    "name": "Ancestry Day",
+    "link": "https://nationaltoday.com/ancestry-day/",
+    "category": "Appreciation",
+    "image": "https://nationaltoday.com/wp-content/uploads/2022/08/2-Ancestry-Day.jpg"
+   },
+   {
+    "name": "Earth at Perihelion",
+    "link": "https://nationaltoday.com/earth-at-perihelion/",
+    "category": "Special Interest",
+    "image": "https://nationaltoday.com/wp-content/uploads/2022/02/Earth-at-Perihelion.jpg"
+   },
+   {
+    "name": "Happy Mew Year for Cats Day",
+    "link": "https://nationaltoday.com/happy-mew-year-for-cats-day/",
+    "category": "Animal",
+    "image": "https://nationaltoday.com/wp-content/uploads/2019/01/happy-mew-year-for-cats-day.jpg"
+   },
+   {
+    "name": "Motivation and Inspiration Day",
+    "link": "https://nationaltoday.com/motivation-and-inspiration-day/",
+    "category": "Special Interest",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/10/Motivation-and-Inspiration-Day.jpg"
+   },
+   {
+    "name": "National Buffet Day",
+    "link": "https://nationaltoday.com/national-buffet-day/",
+    "category": "Food & Beverage",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/01/National-Buffet-Day-‚Ai-January-2-1.jpg"
+   },
+   {
+    "name": "National Cream Puff Day",
+    "link": "https://nationaltoday.com/national-cream-puff-day/",
+    "category": "Food & Beverage",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/12/National-Cream-Puff-Day.jpg"
+   },
+   {
+    "name": "National Erica Day",
+    "link": "https://nationaltoday.com/national-erica-day/",
+    "category": "Special Interest",
+    "image": "https://nationaltoday.com/wp-content/uploads/2022/07/5-national-erika-day.jpg"
+   },
+   {
+    "name": "National Personal Trainer Day",
+    "link": "https://nationaltoday.com/national-personal-trainer-day/",
+    "category": "Health",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/10/National-Personal-Trainer-Awareness-Day-.jpg"
+   },
+   {
+    "name": "National Pet Travel Safety Day",
+    "link": "https://nationaltoday.com/national-pet-travel-safety-day/",
+    "category": "Animal",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/12/National-Pet-Travel-Safety-Day.jpg"
+   },
+   {
+    "name": "New Year's Day Substitute",
+    "link": "https://nationaltoday.com/new-years-day-substitute/",
+    "category": "Federal",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/12/Day-after-New-Years-Day-New-Zealand.jpg"
+   },
+   {
+    "name": "Reconquest Day",
+    "link": "https://nationaltoday.com/reconquest-day/",
+    "category": "Federal",
+    "image": "https://nationaltoday.com/wp-content/uploads/2022/08/1-Reconquest-Day.jpg"
+   },
+   {
+    "name": "Run it Up the Flagpole and See If Anyone Salutes it Day",
+    "link": "https://nationaltoday.com/run-it-up-the-flagpole-and-see-if-anyone-salutes-it-day/",
+    "category": "Special Interest",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/10/Run-Up-the-Flagpole-and-See-If-Anyone-Salutes-Day-1.jpg"
+   },
+   {
+    "name": "Saint Basil's Day",
+    "link": "https://nationaltoday.com/saint-basils-day/",
+    "category": "Religious",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/10/Saint-Basils-Day.jpg"
+   },
+   {
+    "name": "Swiss Cheese Day",
+    "link": "https://nationaltoday.com/swiss-cheese-day/",
+    "category": "Food & Beverage",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/10/Swiss-Cheese-Day.jpg"
+   },
+   {
+    "name": "World Introvert Day",
+    "link": "https://nationaltoday.com/world-introvert-day/",
+    "category": "Special Interest",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/10/World-Introvert-Day.jpg"
+   }
+  ],
+  "tomorrow": [
+   {
+    "name": "Drinking Straw Day",
+    "link": "https://nationaltoday.com/drinking-straw-day/",
+    "category": "Special Interest",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/10/Drinking-Straw-Day-.jpg"
+   },
+   {
+    "name": "Festival of Sleep Day",
+    "link": "https://nationaltoday.com/festival-of-sleep-day/",
+    "category": "Health",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/01/Festival-of-Sleep-Day-1.jpg"
+   },
+   {
+    "name": "Fruitcake Toss Day",
+    "link": "https://nationaltoday.com/fruitcake-toss-day/",
+    "category": "Food & Beverage",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/10/Fruitcake-Toss-Day.jpg"
+   },
+   {
+    "name": "Humiliation Day",
+    "link": "https://nationaltoday.com/humiliation-day/",
+    "category": "Special Interest",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/10/Humiliation-Day-.jpg"
+   },
+   {
+    "name": "International Mind-Body Wellness Day",
+    "link": "https://nationaltoday.com/international-mind-body-wellness-day/",
+    "category": "Health",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/01/International-Mind-Body-Wellness-Day-1-1.jpg"
+   },
+   {
+    "name": "JRR Tolkien Day",
+    "link": "https://nationaltoday.com/jrr-tolkien-day/",
+    "category": "Arts & Entertainment",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/01/LTOR-1.jpg"
+   },
+   {
+    "name": "Memento Mori \"Remember You Die\" Day",
+    "link": "https://nationaltoday.com/memento-mori-remember-you-die-day/",
+    "category": "Special Interest",
+    "image": "https://nationaltoday.com/wp-content/uploads/2022/08/4-Memento-Mori-Remember-You-Die-Day.jpg"
+   },
+   {
+    "name": "National Chocolate Covered Cherry Day",
+    "link": "https://nationaltoday.com/national-chocolate-covered-cherry-day/",
+    "category": "Food & Beverage",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/01/National-Chocolate-Covered-Cherry-Day-1.jpg"
+   },
+   {
+    "name": "National Write to Congress Day",
+    "link": "https://nationaltoday.com/national-write-to-congress-day/",
+    "category": "Cause",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/10/National-Write-to-Congress-Day.jpg"
+   },
+   {
+    "name": "Women Rock! Day",
+    "link": "https://nationaltoday.com/women-rock-day/",
+    "category": "Arts & Entertainment",
+    "image": "https://nationaltoday.com/wp-content/uploads/2021/10/Women-Rock.jpg"
+   }
+  ],
+  "date": "2027-01-02"
+ },
+ "music": [
+  {
+   "title": "UK rock band The Who to release new album in 2027 — guitarist Pete Townshend",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVG5aekpacF9zZkI2dmVmcUxQaVR4VWpCXy02VkhYRFQwS2VfY2hxaTNYSlM4aDBVenR0MGhXNlhrYV85OWNQbG8wR0g0Y1gwU1RCUk11R3preUVWaUVsV2M1Z2hEcEdQR1pIMHVhX3JQaGllcFpIbzJSWk5KUEI0djV3MC1NXzRiYU5KUlB0SlJrT0YxYTY0eWxLVnpGQ1V5V1BuenFSUUdrNm9FR0ZWWFJaWDBLeVXSAbwBQVVfeXFMTlh5X3hBN3FqNUdPNFVJQmtIV1VXVXNBSTV0bnVsVnJ2TjIxWVlBZ1R4Z0tucEdjV1k1cEZ5Vk5xZS1QakV3cXluRWlZQkVrZnNOanlrUDZKcmVjSHNHYjBiMFdGOGJTTnRrckdxWUpaSEhjOGk5UHlrRWZPbW1XbnRXOFpxZU1KQmFTekMxb2ppdFJZRmxaR0NnMDc1MDFfZnQ4TDVjUkNLTl8wYUdSem90LWdKVFZqR0hkWW8?oc=5",
+   "published": "2027-01-02T08:11:00.000Z",
+   "source": "Inquirer.net"
+  },
+  {
+   "title": "Lancaster's favorite Classic Rock Band Oscar's Box Live at the Red Pin Bar and Grill",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORVo1cWlDWm1GSmNBSng2MVR1M3dQZ00yZUl4c3dWUXpja2hHemk4a1lvaXB2dFpZS0xzb3h5eEp0U0g0Wl80Mko5TndUcWlZYzkyR3hSemlUMU5CR2F0Z1dVWlhfQm5QMEpCVXNBUU5JQ3BZRVg2MTAwME5BWFh2a08wZ3Rrcm45NFlXNkp3R3dEbEJyaGhSUV90bEFtTEN2NGlLTURmQzE3Z0RfZDlWNGxPTGJ2Yy1NRGJLa19WSUdpVnpyQjNqZk4yNTQ4RTNWTGxYdlZCOFl4MkNjcDFGTHJpVlJpdGJMYnFR?oc=5",
+   "published": "2027-01-02T05:59:04.000Z",
+   "source": "LancasterOnline"
+  },
+  {
+   "title": "Tommy Henriksen & Anna Cara of Crossbone Skully on New Album Condemned To Rock n’ Roll",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOWdxQUhHZUtlOThmTU83SmUwNEQ2SzBDTnBDeldMUEswRnpXbFFhNE41WkctQTk5Z3NQaWFHZzUzY2RKVmVtOG0tZzMtZWswWDlkc2hfQ2w5aTJRSlpfY0NrWWs4MTc0OFFPOE1WQmxRaVc1MTFuZDd4VmJXNE9maUJEWV94RUlMWXNPT1ZNdUFjSXM?oc=5",
+   "published": "2027-01-02T04:30:48.000Z",
+   "source": "Myglobalmind"
+  },
+  {
+   "title": "1980 Rock Classic Earns AC/DC First New Hit on the Charts in Nearly Five Years, 47 Years After Its Release",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSld1WGRNMVEzcktrUEN0a3dTa0pMSlpBR09sRU1waHpKem1kTTloenZTUGdzTXo0ZnItS2JfVGVVVDluMGJQZjZDLXNLVmZEZXJneURqSTExRnZ0MDJzOHJKd0RHcF9TSVJXVzd1U3FKenlMVjNwTWFjS2x4WWF6MzlONzRROEJHSTgxVGgwNUZtT253NkJRdVYyLS1nX2U1MlRyeGpQSlp2ZG5SSUtqeDk4SjJSR0NRTHVkaGNHd1h2YWVXVE5qZU51RVY3bGNlNUxfYQ?oc=5",
+   "published": "2027-01-01T23:36:34.000Z",
+   "source": "Parade Magazine"
+  },
+  {
+   "title": "3 Jimi Hendrix Songs That Will Play on Classic Rock Radio Forever",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcU9UelZPSVVPampNYS01d0pncDczaXJmSjBUVmw1TWxnS0FRVEhrcUxvQ3liV0FYQWthZmRIM1V3SlB5R2JpUURqc2xLenZZTFFub2YyV19TZWZhYzRzcjUtelpyTXFzQ0FGdG9CZ0FkSjF0OHc1TjFrMFBnZjh0QmFhc0dOeFRhODI2N0t0Uk12ZFpQM3JibWxCakhKQQ?oc=5",
+   "published": "2027-01-01T22:00:00.000Z",
+   "source": "American Songwriter"
+  },
+  {
+   "title": "'Stage Tour' Brings Guitar Hero Spirit Back With 95 Songs From Metallica, Paramore And More",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjExRUF5eVNMY095TEYycGRDbGtZRmxMSzF4X3VxaFNJZkR3OFpYUkpzdEg0N1c1a0hjZWxiekJCbmRILVVMTTVlSjRtN1ZsS1lVVDRNWWZySTFkWEt0VERXTFlacHptM3Nsa1VzdWlVSzNiQkI3R3Nrdzc5bG9pREozMmdZREZ4ajMtM3F0ZDZNbzRHd1JqQlk4Y1VkSm8wa3F6MUtGbVNHV0xMYUFxSzR5SHdEcFFISmF2ckREcW5td2lXWm9ZenpR?oc=5",
+   "published": "2027-01-01T21:28:34.000Z",
+   "source": "That Eric Alper"
+  },
+  {
+   "title": "Pete Townshend Says The Who Will Release New Album in 2027 with Zak Starkey Confirmed in Band",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWEZwWERQVHkxVVhQX18tcThjdmdFVlE0SEd3eVp5azF2Q01BYzlNcURjQ1ZZYUtndUc5ekRGV0NfU2JfbURKN1lfbGhfS0RXWFZxYVAtQkZYUHFRSGJMbHlONnVDWDUtZWhJS3A0RWJ5UEI4aGZLSlRtNkZVaXVWOA?oc=5",
+   "published": "2027-01-01T21:00:39.000Z",
+   "source": "People.com"
+  },
+  {
+   "title": "Complete List Of Dio Songs From A to Z",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQREktRjFURXVqeU9GX041SlNJWWEwcGVqVzc4d0tGaGlUQnAxRTJ6YzIzanl2N0MwUV9ocUxBZEZORkhZRFVhcDV4QkJhU3pUTUJ1ZFYybHpLd2dIWlhla3NzemFwaDdTcGwwRFF5TGMtUVdtRW5Kck1oUWVUeEE?oc=5",
+   "published": "2027-01-01T17:01:05.000Z",
+   "source": "Classic Rock History"
+  },
+  {
+   "title": "Vote Now for Your Favorite 250 Songs from the First Generation of Classic Rock",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3UDZtcVFGWFBHQ2h2MDBkVlFEeDdqS3pRb3AwWE80anpscTlNZ2pZY2ZZWi1UY0c2eEd4VzZIb05EWFJrSVptd09ldExtYVBkdFpLTF9tYnNPdFE?oc=5",
+   "published": "2027-01-01T16:45:56.000Z",
+   "source": "SiriusXM"
+  },
+  {
+   "title": "50 Years Ago Today: Genesis Launch ‘Wind & Wuthering’ Tour and Unveil New Drummer",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlVYLWFxaHoxNzVRdjdmTmNsNHZiUHVtS0tLOUJHYnI4MVh6RUExOGk0SFNBVW93aDFCYzNSYUlfUGhGNUE5T1lOUG5RcnNYTXVLLTQ2SnJuWlNyYkNuV2dDb1RIaFBKdHZOYnFkMG5uN0hUdUxDYnNaTEJYbnlkb1BtaEpoV0RmNThYSWQ1RHdsUHRoNUF0dWtRT0NWbFFVTndsVw?oc=5",
+   "published": "2027-01-01T14:00:00.000Z",
+   "source": "Rolling Stone"
+  },
+  {
+   "title": "Watch Journey's First Performance With Drummer Brian Tichy",
+   "link": "https://ultimateclassicrock.com/journey-first-brian-tichy-show/",
+   "published": "2027-01-01T13:57:50.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "The band's new lineup rang in the new year with two different performances. Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "Dalton launch video for title track from new album ‘Rock Will Never Die’",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUlpqaFg5YTFSeUhkQkxabEJFYXB1MFE4bGw2TExCWDFUU1FkWGJKdGVqWk9IdHRPSEd4SVpBQmV4UGd0QVItTHdvcnBVM1psa1BxYTVYWVJfVHFWbFpkejBWXzJGQ21LVGtUOFVUcTZyY2d3b2tjQkpOUWFVVHhPU1BKbV81ZkdfMURJZmtIb2NtVFNSVWI0M0ZB?oc=5",
+   "published": "2026-12-31T19:49:03.000Z",
+   "source": "Sleaze Roxx"
+  },
+  {
+   "title": "Why Wayne Coyne Told Flaming Lips to 'Shut the F— Up and Grow Up'",
+   "link": "https://ultimateclassicrock.com/wayne-coyne-flaming-lips-shut-up-grow-up/",
+   "published": "2026-12-31T18:37:41.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "Frontman's new perspective meant some tough love for his bandmates. Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "The 'Big 4' of Classic Rock New Year's Songs",
+   "link": "https://ultimateclassicrock.com/new-years-rock-songs/",
+   "published": "2026-12-31T15:39:37.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "Looking for something more than the same \"Auld Lang Syne?\" Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "Rock Music Menu’s New Year’s resolutions for rockers",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTF91OGc1TXJLcjhfaEtFWldLZ2M1MFYxT3hFeVF2Yk45TTc2QldaU2pXTzJ3RFZLQldkV1RuTHBsRGY4TEd0VzN5M29BZmZHN0VBb1IyQVhYSUc2Z0JhejFlMVRHcklUb0NqYnBKYUlOb2JTTnZHRUs3RTJJQVlvMWwyVVktVXhPa2N0SjdsUmw5bW8?oc=5",
+   "published": "2026-12-31T15:14:43.000Z",
+   "source": "Delco Times"
+  },
+  {
+   "title": "The Who Are Working on a New Studio Album",
+   "link": "https://ultimateclassicrock.com/the-who-new-album-2027/",
+   "published": "2026-12-31T14:38:23.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "Pete Townshend he teases who and what might feature on first LP in 8 years. Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "Blues Brothers Inspiration Donnie Walsh Dead at 79",
+   "link": "https://ultimateclassicrock.com/donnie-walsh-dead/",
+   "published": "2026-12-31T14:18:20.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "Dan Aykroyd pays tribute to “father of Canadian blues” who’d led the Downchild band since 1969. Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "Evolution '73-'26: Revisiting Journey's 12 New Year's Eve Shows",
+   "link": "https://ultimateclassicrock.com/journey-new-years-eve-show-history/",
+   "published": "2026-12-31T14:07:04.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "Will the band's 13th New Year's Eve show - set for tonight - bring about yet another lineup change? Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "See The Official Upstate New York 2027 Classic Rock Concert Calendar",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tYXktQ3VqWDMxc2JEN3FrY2tfeEd5blNzazFtSWxHckdZcXpIZHlxZ0pRVmZwOGhINXcxLWxHSzlzMEFhVU81VXk5UFEtU1VDSlZ2UVVvNnBOeHNVR1JZ?oc=5",
+   "published": "2026-12-31T13:01:55.000Z",
+   "source": "Q105.7"
+  },
+  {
+   "title": "Legendary rock band returning with first new album in 8 years: ‘Inspired’",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYUJoVGxXWmRKV2theXE3ZS05WlhlT3dGaWZBWWtBYjAwOXo4QUFkVW5qV04xZDhTTkdJaFlRUmQ3M0FPenA3QUs1eXF5Q2VRN1NfdlpNM3gwUE4zYUtrV0xyazNIUU55RWh3UmJXLWsxSXJpVGx6WTZ1TTVBUk5YbVUtNTdadnpXXzRPUnJQSkhxZ2VQX2hZZzNacFpkUnQxdzc1LU1kenhJcl9GSDdHSWYwQzRTOTRVRU0yV1RSZ9IB0wFBVV95cUxOb3VZYWdCSnBiWnBhTVlzTjlYZVdWczBYVUhrTjh3NUtGNkJOTDRrd0NJSld5MVh5cmJxMDkya1pGd2U0LUVvVkVxamFPdEZJXzcySXBtU3VwRlhBbWxHVGQ2WVY3Z0ZuMDhETHhIZXhXN0hLLU5QUVFDZC1FaEVHTEZGbGlHRjFQX1pBcmJnSWxLT19hYnlkUnRqbUhXWFpQWWNDU0sta0lHTFJRLURQTU1UeTV6TWw2dzMtbE1JLWZzdjhXeVZkUkp3QlZ5S3FyM2Vr?oc=5",
+   "published": "2026-12-31T11:20:00.000Z",
+   "source": "Syracuse.com"
+  },
+  {
+   "title": "Tony Iommi Tried Out Tony Martin for One Solo Album Song",
+   "link": "https://ultimateclassicrock.com/tony-iommi-tony-martin-solo-album-song/",
+   "published": "2026-12-30T15:04:20.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "Former Black Sabbath singer – who jokes he holds a world record for being fired – explains why 'From the Dark' track didn’t work out, and says he's okay about it. Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "In Memoriam: 2026 Deaths",
+   "link": "https://ultimateclassicrock.com/in-memoriam-2026-deaths/",
+   "published": "2026-12-30T13:00:06.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "A look at those we've lost. Continue reading…",
+   "image": ""
+  },
+  {
+   "title": "Classic Rock's ultimate playlist of 2026",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOXFMRFJjYzRIXzhRdFdpWElsaTNLM015TGhpT3lVd0JzanYzSnRhTEhrQnNlTXRoak5rTUFDQUF5OTBTRmNhc085V0FaQ0dfa0hxXzdWTDhXNG1aOTdiWUl5ZHVWRnBXY3Q4ODZ0a3p5SHdaRURkbHB1enBlcVpRZngwNDRQZGFHV2N2b2s2NTk?oc=5",
+   "published": "2026-12-30T10:05:00.000Z",
+   "source": "Louder"
+  },
+  {
+   "title": "Jonathan Cain Credits Fans for Changing His Mind About Retirement",
+   "link": "https://ultimateclassicrock.com/jonathan-cain-retirement-mind-change-journey-fans/",
+   "published": "2026-12-29T13:36:38.000Z",
+   "source": "Ultimate Classic Rock",
+   "summary": "\"I went on that tour wanting to retire, and the fans just won my heart,\" he said. Continue reading…",
+   "image": ""
+  }
+ ],
+ "news": [
+  {
+   "source": "WCAX",
+   "title": "Vermonters head outdoors to start 2027",
+   "link": "https://www.wcax.com/2027/01/01/vermonters-head-outdoors-start-2027/",
+   "published": "2027-01-02T00:22:02.000Z",
+   "summary": "Skiers, hikers and sledders made the most of the fresh snow and clear skies on New Year's Day."
+  },
+  {
+   "source": "WCAX",
+   "title": "Oops! The Best of Our Worst: WCAX 2026 Bloopers",
+   "link": "https://www.wcax.com/2027/01/02/oops-best-our-worst-wcax-2026-bloopers/",
+   "published": "2027-01-02T00:03:55.000Z",
+   "summary": "Here's a look back at some of the things that didn't quite go according to plan on the Channel 3 News in 2026."
+  },
+  {
+   "source": "WCAX",
+   "title": "Career aspirations take flight at Habitat for Aviation",
+   "link": "https://www.wcax.com/2027/01/02/career-aspirations-take-flight-habitat-aviation/",
+   "published": "2027-01-02T00:00:21.000Z",
+   "summary": "A group of young women is building a plane and their futures at Habitat for Aviation."
+  },
+  {
+   "source": "WCAX",
+   "title": "Retiring NH Sen. Jeanne Shaheen offers advice for those who follow in her historic path",
+   "link": "https://www.wcax.com/2027/01/01/retiring-nh-sen-jeanne-shaheen-offers-advice-those-who-follow-her-historic-path/",
+   "published": "2027-01-01T23:48:52.000Z",
+   "summary": "After three terms as a U.S. senator, Jeanne Shaheen is stepping away from politics, in part to hand over the reins to the next generation of leaders."
+  },
+  {
+   "source": "WCAX",
+   "title": "New laws take effect across the region",
+   "link": "https://www.wcax.com/2027/01/01/new-laws-take-effect-across-region/",
+   "published": "2027-01-01T23:24:09.000Z",
+   "summary": "Changes include a per-mile fee for electric vehicles and online protections for children."
+  },
+  {
+   "source": "WCAX",
+   "title": "‘My whole world changed’: New parents welcome New Year’s babies",
+   "link": "https://www.wcax.com/2027/01/01/my-whole-world-changed-new-parents-welcome-new-years-babies/",
+   "published": "2027-01-01T22:52:23.000Z",
+   "summary": "For some families in Vermont and New Hampshire, 2027 began with a new addition."
+  },
+  {
+   "source": "WCAX",
+   "title": "Sanders to make healthcare, pay raises his top priorities in new Congress",
+   "link": "https://www.wcax.com/2027/01/01/sanders-make-healthcare-pay-raises-his-top-priorities-new-congress/",
+   "published": "2027-01-01T22:48:19.000Z",
+   "summary": "Sen. Bernie Sanders, who will chair the all-important HELP Committee, said he will make healthcare and pay raises for Americans top priorities."
+  },
+  {
+   "source": "WCAX",
+   "title": "Burlington scuba divers kick off 2027 under Lake Champlain",
+   "link": "https://www.wcax.com/2027/01/01/burlington-scuba-divers-kick-off-2027-under-lake-champlain/",
+   "published": "2027-01-01T22:32:37.000Z",
+   "summary": "Added protection lets these divers stay under the icy water longer than polar plungers, and for some, it's almost like meditation."
+  },
+  {
+   "source": "WCAX",
+   "title": "New York’s RAISE Act takes effect, imposing strict rules on frontier AI developers",
+   "link": "https://www.wcax.com/2027/01/01/new-yorks-raise-act-takes-effect-imposing-strict-rules-frontier-ai-developers/",
+   "published": "2027-01-01T22:28:03.000Z",
+   "summary": "New law requires incident mandates within a certain timeframe"
+  },
+  {
+   "source": "WCAX",
+   "title": "Behind the scenes with the Vermont State Police Bomb Squad",
+   "link": "https://www.wcax.com/2027/01/01/behind-scenes-with-vermont-state-police-bomb-squad/",
+   "published": "2027-01-01T22:17:36.000Z",
+   "summary": "Robots, digital X-rays and a dog's nose all play a part in the squad's work to help keep you safe."
+  },
+  {
+   "source": "VermontBiz",
+   "title": "William Stille named publisher of weekly newspaper group",
+   "link": "https://vermontbiz.com/people/january/william-stille-named-publisher-weekly-newspaper-group",
+   "published": "2027-01-01T19:04:27.000Z",
+   "summary": "William Stille named publisher of weekly newspaper group tim Fri, 01/01/2027 - 14:04 The National Trust for Local News has announced that William Stille, a longtime media executive with extensive experience in audience…"
+  },
+  {
+   "source": "VTDigger",
+   "title": "We can save energy and build more solar",
+   "link": "https://vtdigger.org/2027/01/01/we-can-save-energy-and-build-more-solar/",
+   "published": "2027-01-01T18:34:00.000Z",
+   "summary": "Using less energy should go hand in hand with putting solar on Vermont’s homes and parking lots. Read the story on VTDigger here: We can save energy and build more solar ."
+  },
+  {
+   "source": "VTDigger",
+   "title": "Philp Cook",
+   "link": "https://vtdigger.org/2027/01/01/philp-cook/",
+   "published": "2027-01-01T16:53:07.000Z",
+   "summary": "Phil’s love and down-to-earth personality allowed people to be themselves and to take root and grow. Read the story on VTDigger here: Philp Cook ."
+  },
+  {
+   "source": "VTDigger",
+   "title": "All Mountain Mamas helps bring young families to the slopes",
+   "link": "https://vtdigger.org/2027/01/01/all-mountain-mamas-helps-bring-young-families-to-the-slopes/",
+   "published": "2027-01-01T16:49:00.000Z",
+   "summary": "Chi Wong skiing with her son. Photo courtesy of Wong \" data-image-caption=\" Chi Wong skiing with her son. Photo courtesy of Wong \"…"
+  },
+  {
+   "source": "VTDigger",
+   "title": "Mary Margaret Groberg",
+   "link": "https://vtdigger.org/2027/01/01/mary-margaret-groberg/",
+   "published": "2027-01-01T16:36:47.000Z",
+   "summary": "Mary Margaret was known to her Montpelier community as a devoted mom and a loyal, gregarious friend, as well as the founder of the store Notion Fabric & Craft. Read the story on VTDigger here: Mary Margaret Groberg ."
+  },
+  {
+   "source": "VTDigger",
+   "title": "David A. Reed",
+   "link": "https://vtdigger.org/2027/01/01/david-a-reed/",
+   "published": "2027-01-01T15:57:15.000Z",
+   "summary": "He was a man who lived life on his own terms, who took pride in doing things well, and who never seemed to run out of stories worth telling. Read the story on VTDigger here: David A. Reed ."
+  },
+  {
+   "source": "VTDigger",
+   "title": "The stories our reporters couldn’t stop thinking about in 2026",
+   "link": "https://vtdigger.org/2027/01/01/the-stories-our-reporters-couldnt-stop-thinking-about-in-2026/",
+   "published": "2027-01-01T15:29:51.000Z",
+   "summary": "Clockwise from top left: New Americans take their citizenship oaths during a naturalization ceremony at the Statehouse in Montpelier; A turnip dressed as a baby seen as it vies for “best dressed” in the Turnip Contest…"
+  },
+  {
+   "source": "VTDigger",
+   "title": "A year in photos from VTDigger’s staff photographer",
+   "link": "https://vtdigger.org/2027/01/01/a-year-in-photos-from-vtdiggers-staff-photographer/",
+   "published": "2027-01-01T13:40:29.000Z",
+   "summary": "Glenn’s favorite photos of 2026 \" data-image-caption=\" Protesters berate a Vermont state trooper after three people were arrested by federal agents during a demonstration against an earlier attempted stop by ICE in…"
+  },
+  {
+   "source": "VTDigger",
+   "title": "‘The making of a better future’: How 1927 sparked the start of modern-day Vermont",
+   "link": "https://vtdigger.org/2027/01/01/the-making-of-a-better-future-how-1927-sparked-the-start-of-modern-day-vermont/",
+   "published": "2027-01-01T12:17:00.000Z",
+   "summary": "Rhona Patterson on her wedding day and husband David Hannum with the Model T Ford they drove on their honeymoon, as pictured atop a diary page from Jan. 1, 1927. Photo by Kevin O’Connor/VTDigger \" data-image-caption=\"…"
+  },
+  {
+   "source": "VTDigger",
+   "title": "Vermont’s wildlife is for trappers too",
+   "link": "https://vtdigger.org/2026/12/31/vermonts-wildlife-is-for-trappers-too/",
+   "published": "2026-12-31T19:48:36.000Z",
+   "summary": "Today's traps are tightly regulated, and the state's own wildlife plan supports trapping, hunting and fishing. Read the story on VTDigger here: Vermont’s wildlife is for trappers too ."
+  },
+  {
+   "source": "VTDigger",
+   "title": "Juvenile eagle returns to wild after rehabilitation",
+   "link": "https://vtdigger.org/2026/12/31/juvenile-eagle-returns-to-wild-after-rehabilitation/",
+   "published": "2026-12-31T19:16:00.000Z",
+   "summary": "The juvenile eagle soars after being released from the care of the Center for Wild Bird Rehabilitation. Photo by Skylar Tourville/Brattleboro Reformer \"…"
+  },
+  {
+   "source": "Addison Independent",
+   "title": "Addison Planning Commission",
+   "link": "https://www.addisonindependent.com/2026/12/31/addison-planning-commission-56/",
+   "published": "2026-12-31T16:35:52.000Z",
+   "summary": ""
+  },
+  {
+   "source": "Addison Independent",
+   "title": "ANWSD Board Meetings",
+   "link": "https://www.addisonindependent.com/2026/12/31/anwsd-board-meetings-32/",
+   "published": "2026-12-31T16:35:40.000Z",
+   "summary": ""
+  },
+  {
+   "source": "Addison Independent",
+   "title": "Bridport Development Review Board",
+   "link": "https://www.addisonindependent.com/2026/12/31/bridport-development-review-board-10/",
+   "published": "2026-12-31T16:35:09.000Z",
+   "summary": ""
+  },
+  {
+   "source": "Addison Independent",
+   "title": "Cornwall Informational Meeting",
+   "link": "https://www.addisonindependent.com/2026/12/31/cornwall-informational-meeting-4/",
+   "published": "2026-12-31T16:34:07.000Z",
+   "summary": ""
+  },
+  {
+   "source": "Addison Independent",
+   "title": "Monkton Development Review Board",
+   "link": "https://www.addisonindependent.com/2026/12/31/monkton-development-review-board-42/",
+   "published": "2026-12-31T16:32:49.000Z",
+   "summary": ""
+  },
+  {
+   "source": "Addison Independent",
+   "title": "Vergennes Development Review Board",
+   "link": "https://www.addisonindependent.com/2026/12/31/vergennes-development-review-board-81/",
+   "published": "2026-12-31T16:31:08.000Z",
+   "summary": ""
+  },
+  {
+   "source": "Addison Independent",
+   "title": "Orwell Development Review Board",
+   "link": "https://www.addisonindependent.com/2026/12/31/orwell-development-review-board-29/",
+   "published": "2026-12-31T16:30:33.000Z",
+   "summary": ""
+  },
+  {
+   "source": "Addison Independent",
+   "title": "Vergennes Development Review Board",
+   "link": "https://www.addisonindependent.com/2026/12/31/vergennes-development-review-board-80/",
+   "published": "2026-12-31T16:27:39.000Z",
+   "summary": ""
+  },
+  {
+   "source": "Addison Independent",
+   "title": "Tiger boys’ hockey off to a good start",
+   "link": "https://www.addisonindependent.com/2026/12/31/tiger-boys-hockey-off-to-a-good-start/",
+   "published": "2026-12-31T14:30:00.000Z",
+   "summary": "The Middlebury Union High School squad is 2-2 after a Tuesday loss to Missisquoi."
+  },
+  {
+   "source": "VermontBiz",
+   "title": "Business Growth Starts Here.",
+   "link": "https://vermontbiz.com/profiles-in-business/business-growth-starts-here",
+   "published": "2025-06-16T13:00:00.000Z",
+   "summary": "Business Growth Starts Here. katie Mon, 06/16/2025 - 09:00 Accelerate Your Business Growth with a Fixed 6.50% Rate. We’re offering fixed-rate business loans to help you take your next big step. Whether you're purchasing…"
+  },
+  {
+   "source": "VermontBiz",
+   "title": "Do you support the development of more renewable energy generation in Vermont?",
+   "link": "https://vermontbiz.com/node/212556",
+   "published": "2014-07-02T22:47:52.000Z",
+   "summary": "Do you support the development of more renewable energy generation in Vermont? john@vermontbiz.com Wed, 07/02/2014 - 18:47"
+  }
+ ],
+ "birthdayViews": {
+  "date": "2027-01-02",
+  "views": {
+   "Shiraz Minwalla": 1020,
+   "Brian Boucher": 2696,
+   "Reuben Thorne": 289,
+   "Eric Whitacre": 4284,
+   "Kirk Hinrich": 4094,
+   "Renée Elise Goldsberry": 32509,
+   "Jeff Suppan": 883,
+   "Taye Diggs": 87974,
+   "Paz Vega": 17197,
+   "Mattias Norström": 227,
+   "Jonathan Greening": 3119,
+   "Tomáš Řepka": 1166,
+   "Chris Cheney": 947,
+   "Dax Shepard": 99418,
+   "Stefan Koubek": 225,
+   "Rodney MacDonald": 273,
+   "Ludmila Formanová": 80,
+   "Shelley Hennig": 27366,
+   "Maxi Rodríguez": 4353,
+   "Robert Milsom": 160,
+   "Loïc Rémy": 7649,
+   "Juha Lind": 67,
+   "Germán Cano": 1273,
+   "Luke Harangody": 1012,
+   "Teemu Pulkkinen": 269,
+   "Kate Bosworth": 89685,
+   "Damien Tussac": 22,
+   "Korbin Sims": 293,
+   "Alexey Marchenko": 238,
+   "Ronald Darby": 1631,
+   "Paulo Gazzaniga": 3773,
+   "David Gyasi": 29947,
+   "Ben Hardy (actor)": 29532,
+   "Jonah Bolden": 1408,
+   "Bryson Tiller": 14512,
+   "Kemi Badenoch": 101702,
+   "Georgios Kalaitzakis": 1724,
+   "Timothy Fosu-Mensah": 4148,
+   "Carlos Soler": 4684,
+   "Anthony Carrigan (actor)": 42552,
+   "Fernando Tatís Jr.": 6181,
+   "Arshad Nadeem": 1810,
+   "Cole Caufield": 13862,
+   "Tfue": 5785,
+   "Aaron Wiggins": 11695,
+   "Luiz Henrique (footballer, born 2001)": 3375,
+   "Elye Wahi": 4402,
+   "CJ Egan-Riley": 3683,
+   "Spencer Arrighetti": 494,
+   "Claudio Echeverri": 10046,
+   "Jim Bakker": 118152,
+   "Toshiki Kaifu": 1577,
+   "Charles Beaumont": 3389,
+   "Robert Smithson": 1527,
+   "Cuba Gooding Jr.": 73296,
+   "Christopher Durang": 2249,
+   "David Bailey": 11578,
+   "Dennis Hastert": 19134,
+   "Tommy Morrison": 60641,
+   "Gabrielle Carteris": 17810,
+   "Todd Haynes": 21077,
+   "David Cone": 3692,
+   "Roger Miller": 15591,
+   "Robert Wexler": 735,
+   "Tia Carrere": 46634,
+   "Indulis Emsis": 222,
+   "Judith Miller": 3068,
+   "Edgar Martínez": 3020,
+   "Jack Hanna": 14015,
+   "Saud bin Faisal Al Saud": 1380,
+   "Dan Rostenkowski": 2052,
+   "Janet Akyüz Mattei": 93,
+   "Lynn Conway": 3395,
+   "Christy Turlington": 29437,
+   "Pernell Whitaker": 10896,
+   "Henry Bonilla": 497,
+   "Norodom Ranariddh": 2905,
+   "Francois Pienaar": 6862,
+   "Jón Gnarr": 1954,
+   "Richard Riley": 1176,
+   "Deborah Watling": 3033,
+   "William Fox-Pitt": 891,
+   "Anky van Grunsven": 294,
+   "Calvin Hill": 3555,
+   "Róbert Švehla": 188,
+   "Thomas Hammarberg": 91,
+   "Craig James (running back)": 4784,
+   "Péter Eötvös": 397,
+   "Charlie Davis (cricketer)": 113,
+   "Wendy Phillips": 3117,
+   "Iris Marion Young": 1405,
+   "Paula Hamilton": 1183,
+   "István Bagyula": 20,
+   "David Shapiro (poet)": 570,
+   "Chris Welp": 666,
+   "John Hollowbread": 154,
+   "Évelyne Trouillot": 76,
+   "Tellervo Koivisto": 378,
+   "Elena Gorolová": 107,
+   "Mohamed Ali Yusuf": 215,
+   "Barry Goldwater": 44209,
+   "Dziga Vertov": 2912,
+   "Folke Bernadotte": 7313,
+   "Mily Balakirev": 2523,
+   "Michael Tippett": 1630,
+   "Rudolf Clausius": 2156,
+   "James Wolfe": 6641,
+   "Anton Pannekoek": 2299,
+   "Mendele Mocher Sforim": 610,
+   "Thérèse of Lisieux": 23814,
+   "Christian Daniel Rauch": 187,
+   "Gordon Flowerdew": 147,
+   "Anna Lee": 9209,
+   "Ernst Barlach": 836,
+   "Apsley Cherry-Garrard": 2266,
+   "Gilbert Murray": 1014,
+   "Tex Rickard": 1694,
+   "M. Carey Thomas": 359,
+   "Gino Marchetti": 2135,
+   "Mannathu Padmanabha Pillai": 1347,
+   "Vera Zorina": 2288,
+   "Walter Heitler": 450,
+   "Seiichiro Kashio": 45,
+   "Guglielmo Libri Carucci dalla Sommaja": 238,
+   "Marie Dumesnil": 35,
+   "Queen Emma of Hawaii": 3121,
+   "Bertram Stevens (politician)": 153,
+   "Beatrice Hicks": 112,
+   "Willi Graf": 1034,
+   "Bob Feerick": 249,
+   "František Brixi": 137,
+   "Glen Harmon": 35,
+   "Pyotr Semyonov-Tyan-Shansky": 367,
+   "Lawrence Wackett": 138,
+   "Dan Keating": 471,
+   "Bob Marshall (wilderness activist)": 672,
+   "Jack Beaton": 30,
+   "William Corless Mills": 17,
+   "Frederick A. Johnson": 33,
+   "Luigi Zampa": 303,
+   "Ernest Bender": 25,
+   "Juanita Jackson Mitchell": 242,
+   "Ben-Zion Dinur": 173,
+   "Riccardo Cassin": 238,
+   "Giovanni Michelucci": 159,
+   "Theodore Plucknett": 48,
+   "Dugald Campbell Patterson": 29,
+   "Una Ledingham": 27,
+   "Kane Tanaka": 19901,
+   "Jaakko Mäki": 25,
+   "Emperor Yōzei": 1104,
+   "Bessarion": 1662,
+   "Nathaniel Bacon (Virginia colonist)": 1793,
+   "Mehmed IV": 12728,
+   "Osman III": 4241,
+   "Piero di Cosimo": 1173,
+   "Henry of Stolberg": 60
+  }
+ },
+ "watercooler": {
+  "errors": [],
+  "kickers": [
+   {
+    "title": "Watch: Family finds large python hiding behind toilet paper",
+    "link": "https://www.upi.com/Odd_News/2026/12/31/australia-sunshine-coast-snake-catchers-python-toilet-paper/2721798736885/",
+    "published": "2026-12-31T17:11:07.000Z",
+    "summary": "An Australian reptile wrangler captured video of an unusual early morning call involving a python that found its way into a family's bathroom.",
+    "image": "https://cdnph.upi.com/ph/st/th/2721798736885/2026/i/17987370021139/v1.5/Family-finds-large-python-hiding-behind-toilet-paper.jpg",
+    "source": "UPI Odd News"
+   },
+   {
+    "title": "This electric Mercedes mimics the growl of a six-cylinder engine and the kick of a gear change",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ051Z3l3a0V1UDVzX3NuX25pUE5tWVlvUFBqUWxYcTM3UG1RUkM1cU5JVjRtZ2NaR3M5eHVBU21kWHNGaVVBWV93WG5GM2xYaGUxUmRENmpWWHRqVkJySGJjMHBkYXdkd0pVcnlzZ1I2WDNJNXMyTGJNVDAwSVpiWjlfYXEwMWtPLWh5aFJYNW5ySURZMkRBcU1ZVWgtbllpenFrRi1YNm16bURaeXpFZFRMd3NaYnVyUTBfMzhIZlRFT0pDc3g5UFZxUm5xWnowSTUwdW5n?oc=5",
+    "published": "2027-01-01T13:00:00.000Z",
+    "source": "Oddity Central"
+   },
+   {
+    "title": "Fem van Empel shocked by the enormous response to her film: 'Bizarre that things are still like this in 2027'",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTFhyeU9sSHZTTER5LV8xTlIwZFg2N0plTHFzMEFsTmxLS1c4dFpSckdRdVQyZ3lLS1ZQd3IyQmZYV29uLVduVVZkNDNla0JFUGFINjZJMUtZVl8wbnR4c1piSGZwTVNOV28zQXJZbGd3bWFfVkczNm15MDl6MkUtLVlLcGJDMFkyNEJHbzdMeFhLbjBobk9ZZG8tQ0dwSU83Z19YdFFzdlRnRzJwMjJ4VlNYTEF5VnR1Zi04cnlDTVQ1M0J1TmdsdUp2Y1R2cGRtQ0JuR1JnZFk3YVkwanJBQ3Zsb2w4WTA1d0RHd2hFLU9JdDFwYVVDZ1N2MXdIQzd0SU1ISw?oc=5",
+    "published": "2027-01-02T08:23:00.000Z",
+    "source": "IDLprocycling.com"
+   },
+   {
+    "title": "Woman wins $100,000 lottery prize from holiday gift exchange",
+    "link": "https://www.upi.com/Odd_News/2026/12/31/lotto-massachusetts-state-lottery-christmas-gift/1181798734588/",
+    "published": "2026-12-31T16:31:29.000Z",
+    "summary": "A Vermont woman visiting Massachusetts for the holidays wound up winning $100,000 from a scratch-off lottery ticket she received as a gift.",
+    "image": "https://cdnph.upi.com/ph/st/th/1181798734588/2026/upi/6c1790ea3fd8de7d2e59ee98604c164e/v1.5/Woman-wins-100000-lottery-prize-from-holiday-gift-exchange.jpg",
+    "source": "UPI Odd News"
+   },
+   {
+    "title": "Inside the Great Plains towns where cattle auctions are still a way of life",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTEhYVXgxR1pFOXBGbWRraUhuLURmblB2OEtlOHVDLWdwSy1IRmJCUWV6QmprN3gtMzNfYzg1LU9iYXl4QVhBM0VsblZyQm82a2FKbjk2RWx1WGw2aUx6cmhqaWRuZmczck52RnNzOVJnNjRETTFrVmRZZDNxakxlWkl0SFlTNXVGRGcxZFVhWUhSejVIcEUxWFVOY0NWX3NuUzN0VDNBM0o1MTRTaTJkLXhBT1RwYVVmRjBnVUVR?oc=5",
+    "published": "2027-01-01T11:31:00.000Z",
+    "source": "Oddity Central"
+   },
+   {
+    "title": "Tennis Season Begins With Bizarre Twist as Players Forced to Continue Despite Mid-Match Retirement",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVkVabXdxcEhMaUkwVmg3al9HWms3TW9RLTh3c0lBMENIbi1fSVFSV3dlOUpjT1ZDS3VzeXdUY0J6V2NPaFJQVDBGUWxDbXhiU0JNQVJCbTBCdzZRV0NXZ3FXSWlXVk5JcjZEbEU0LWlzRTdCa2JMM1dQdEFDWlFMdmhwUktyM2tibEc5NzltWEdKVnh2OW9rcmpaWXZGWll2X0YweE5KZXhYaHNySHZPTUh2SVVUX2hWUTFVV2RqNUM2eXRBM3N4ckxhRkd4OHFZQjJ6Z1FGMzNtcUk2YVE?oc=5",
+    "published": "2027-01-02T07:16:00.000Z",
+    "source": "EssentiallySports"
+   },
+   {
+    "title": "Watch: 'Magic: The Gathering' player collects over 150,000 of the same card",
+    "link": "https://www.upi.com/Odd_News/2026/12/31/guinness-world-records-magic-the-gathering-single-card/8781798732633/",
+    "published": "2026-12-31T16:01:05.000Z",
+    "summary": "A dedicated fan of the card game \"Magic: The Gathering\" earned a Guinness World Record for amassing a collection of 159,156 copies of the same card.",
+    "image": "https://cdnph.upi.com/ph/st/th/8781798732633/2026/i/17987327763099/v1.5/Magic-The-Gathering-player-collects-over-150000-of-the-same-card.jpg",
+    "source": "UPI Odd News"
+   },
+   {
+    "title": "What’s it like to live on a Great Lakes freighter, and why do crews spend weeks away from home?",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbzhpTzdTaHhENjZjbGgtVEk0Vi1DZnFmaTkzSjRuenQtQzdVSFhPVnFDU0xnUV8yZVNtWFVaRldOZDhyS0VlZnhrOEdsdHR2YkhUOVVIMGFaVG9udy11VHRZVjBEVHd0MEhWc09sZ2FvYTdTNFRxZlN3V2pnbFVhd2VRd0R0SHE3UVJPWnRDQTBxZEN6Qy1pbVdRUVBYMUo2dE1kZ2FqaVVVZkYwSGxkYnhyY1JUd3RBcTdJblV2MTJxcHllSllueXBxUGJpeG1QeWtMaA?oc=5",
+    "published": "2026-12-31T14:12:00.000Z",
+    "source": "Oddity Central"
+   },
+   {
+    "title": "Kevin Durant explodes after Mavs loss, loses patience with teammates",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY0JHeFEybW5ORWlXZ1pVUEl2V0dKb09Bam5jdUZ4bHNUMDlDbDBZOWJLNFBjUEVlQlhnVk5zZ0lEQk5hYmZCQ3htZHRqSUdnNzRRWHFKNzVqclR6T2dITldPWTlHVm1scGE1aGFFZ0dRdHkyc2IzZkN1TVZ2UnBZcjlJaWk3bV9ra214U0g0ZUxMZi15a2xzRWtPM1ltOHNaNW53?oc=5",
+    "published": "2027-01-02T06:27:25.000Z",
+    "source": "BasketNews.com"
+   },
+   {
+    "title": "Watch: Wild horses rescued after falling through ice in Wyoming",
+    "link": "https://www.upi.com/Odd_News/2026/12/31/wyoming-wild-horses-lake-ice-rescue/1531798731895/",
+    "published": "2026-12-31T15:47:27.000Z",
+    "summary": "Volunteers dedicated to preservation of wild horses in Wyoming teamed up to rescue two equines that wandered onto a frozen lake and fell through.",
+    "image": "https://cdnph.upi.com/ph/st/th/1531798731895/2026/i/17987320302009/v1.5/Wild-horses-rescued-after-falling-through-ice-in-Wyoming.jpg",
+    "source": "UPI Odd News"
+   },
+   {
+    "title": "Engineers copied the shape of a spiderweb to give robots a more accurate sense of touch. Here’s how",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVjR5bHJtWVpZNFl1eklTRjFyWVpDNjRQdmxrOFVSbUNMakE5QUktSzJPTXR1NzNoU2YtclpLWlVFR194b3dnZHdQN0l5TU9sakJfTHBMTXdlcHpRSlZ3aEJRLUpPbnh2cUIyTWsyRlVzNkdXUXRVWVZWZDQ0VDVUQjQ4NWtvQ0kyWnphN3I5N29YM19mcXNyN1JmZlNOM0ZZOWZ4Q1ZtN2V2cThNZS1NcUhlWVR0UVk3VXdRck1lZ09lWXdjYThJZi1IWmdQZ0p2YUtnNVViWGlRRWdncTE4MVhn?oc=5",
+    "published": "2026-12-31T12:51:00.000Z",
+    "source": "Oddity Central"
+   },
+   {
+    "title": "Why Shubman Gill Has to Wait Almost 6 Months Before He Can Break THIS Major ODI World Record",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZ2F4czlfR0ZQTnlpdnd0WXlnRlFtd1BLZjhJYU1JYl91VEJYRHJCcFJNVnlTRERsODEzVk5xdDRsODRuOHUzUGh2akRBTGtZWG40bndvTTdsdlVtTS1IV013RWhyTU5IVEN4Z2otbEY5aFNCMkxOTGJ0VngyVHBMZmNxa2oyREFsU2otTW9IR083NDI0WEc0MkVqLWFRYkFnbDQ3YWhTdFZneVpmZkJreVBYeFJUeDFaYzBYM3VDTk5QMmd1dUtBaGw2VlBnNjZXbUhhSG1vczBIUdIB3wFBVV95cUxQS2RyR0VXcFM2b25tNi1ZQ2dzZG44X3BXNXMyaWRpdjVkUXkxd2hSZE9lNnNNZlA5eUJZa3liYVVCNHQ4TGRKXzR3eXN4QkJadDdscWFKUldjMGFUVzFNaXlIZ0JUMGRhRHQzdUlzUTExZktiMklVNVZvWVNzLURJaThHTFpZNk1QTUl2bnRMNkpKTHNUWnJTbTdGem5GU3F0UUJsQUtId2xETlh0dmJBdHZJRHVlTWJWaUhzMkJZbHdqaWpBMDlzbVZpbTBsaWV6Q3VrVmxpRXpGRFFVZS1v?oc=5",
+    "published": "2027-01-02T05:43:00.000Z",
+    "source": "MensXP"
+   },
+   {
+    "title": "Look: Two-story houseboat washes up next to Boston airport runway",
+    "link": "https://www.upi.com/Odd_News/2026/12/31/boston-logan-international-airport-houseboat/8291798729409/",
+    "published": "2026-12-31T15:07:03.000Z",
+    "summary": "Boston's Logan International Airport shared a photo of an unusual visitor brought in by this week's nor'easter -- a two-story houseboat.",
+    "image": "https://cdnph.upi.com/ph/st/th/8291798729409/2026/i/17987296068950/v1.5/Two-story-houseboat-washes-up-next-to-Boston-airport-runway.jpg",
+    "source": "UPI Odd News"
+   },
+   {
+    "title": "Great Bear Lake has about 21% more surface area than Erie, but holds over four times as much water",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY1lOd3RNT3dVeFJVX0VYSng2RlU5Q09TSlY0WkE3VTNJZ3pOVkJOa1pwN0kxVmNWMGRSUkM2d3FKUGhKb3NRcjAyMnRUOU1xenNMOUNIcmlwbEtwOG1zYkVVbEowbWE4b2w4RzV2RDY4eVlqak9wdU9XX0lfbFhYLVEyUDBwZER3RmlETDZXcTNBYjlMSUhlRVFXZmNRM2JpTGlqRTRNcmZvQnVDZ3F0NmsxQzdQdU95b0szM1RUNTcyOFZidEd3M2xKZnphTFV3Q0V5R2lHTEh6MW5TMGxEbEJtMl8?oc=5",
+    "published": "2026-12-31T11:24:00.000Z",
+    "source": "Oddity Central"
+   },
+   {
+    "title": "Stand Out Codes (January 2027)",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xM0hkUDRGZFh6dklCYkxCV2tQRklITnBQWUwtanBPallrU2pvYzFtVXoybVFRaXpUbURfSmxtbTd5QTBjYTdrTzQtRQ?oc=5",
+    "published": "2027-01-02T05:06:17.000Z",
+    "source": "Beebom"
+   },
+   {
+    "title": "Watch: Bird gets into seafood case at Texas store, steals a shrimp",
+    "link": "https://www.upi.com/Odd_News/2026/12/31/bird-H-E-B-store-frisco-texas/1591798727052/",
+    "published": "2026-12-31T14:31:37.000Z",
+    "summary": "A visitor to an H-E-B grocery store in Frisco, Texas, recorded video showing a bird helping itself to some fresh fish inside the seafood case.",
+    "image": "https://cdnph.upi.com/ph/st/th/1591798727052/2026/i/17987272726260/v1.5/Bird-gets-into-seafood-case-at-Texas-store-steals-a-shrimp.jpg",
+    "source": "UPI Odd News"
+   },
+   {
+    "title": "Think of the Pacific Northwest and you picture evergreens. These 6 places show a different side",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcFp0aWNLUmNfbXBlYlNWUHZlV3U2Z0hjMGdzTUVpNWZNdUdVY2Q3Y0xOb0xkWGZIZEQySEJlRmpEel92dHc3c0tOMldaOXVCcmlwNUp6SlZBalBqeE5sZl9qT242S192ZTh6MWloQ2ZyWG5HOXBpUmIwLUlPRDVOS25MLTJhTjhNOUhNZzBETkNaaVpzUUhEQ1pqU29mTWI1cTFFWm1NTTJRQldKNFNCN3kwUDVpdjlEUUdGZ2kxejNkVVFUVXRNdHlPM2ZhLWRqdFExb2hUa2Y?oc=5",
+    "published": "2026-12-30T14:03:00.000Z",
+    "source": "Oddity Central"
+   },
+   {
+    "title": "Top Selling Electric Vehicles in the World — Record Month, 26% BEV Share in November!",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkg2VXN5S28tRUh0cFFrNEhjZ0Y1aGpYTlF4LWRjY0F2RWdfTmdZMHNOZGQ0RG5yZkZIZ05pWDhrQlZuQmF5Y0hNZU1JeWhaSDlhczhEYk8xYUJ3T2NOaDZub2pUY25hRlV5OEo3a2VLUHc1Rm80SjFFSFZoaUVnLXA3d2o5aWxPUW5rYjZFRjRvbElBMFRhSEVCZ3BGQXVtOXlxTC1ucl9UV2lBTmp3WkhKTVRNSFkyalE?oc=5",
+    "published": "2027-01-02T04:58:50.000Z",
+    "source": "CleanTechnica"
+   }
+  ],
+  "feelgood": [
+   {
+    "title": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUs4b2gtR2JwQ1hVOWdPXzRJQUthbHpXdDBjcmhXcjF2S2xwYnFBcm15b3BmanJ3V3pmMDc3cFpGaF9zMkpmb1NjOFZQUFRaZ3JzZjMydjhnRDU2aHFEQ01EaWlVdTNBelAteGlUSnVTNEFacGFUQ2N6YkpSQlJVTDd3cGhBWEVoUEkzZHd6SE1ZTUV3MVpkRnVTSEd1MjlzcWxBMmtRdDRlSEkwdS1MZUxLV19sbkJoMl9maWhNSFY?oc=5",
+    "published": "2027-01-01T19:30:23.000Z",
+    "source": "Good News Network"
+   },
+   {
+    "title": "My mom taught me to fold paper stars. Now I leave jars of them around NYC for strangers to find",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWHZpWENoS3dRZm5BV0hKaldUN3c0V3lUZVhPUDlUeFhMa0I2TVE0dUU1TWt3YTZmTW1UbXY5ckpSRF81cEJvOFhHendBT29nN1drdHRjMWlBRERCM29HSDB0RF9HOVdWSWM3UVdWa0lRMllTcWc2UF96ZGFadl9mM2k5UkVCMFY2LUdqaldZWmtrbVJfUS1OVWFabE1qTU9ZLXh4U1p4VE1pRTBRelVIY3NFZzZGVm1peWhnMzJ4VEtTV2hpRldDY1ZyY2l5cGVybGczSVlJWUc?oc=5",
+    "published": "2027-01-01T17:58:17.000Z",
+    "source": "Sunny Skyz"
+   },
+   {
+    "title": "Americans share 15 of the funniest things that non-Americans have said about the U.S.",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcW5WMnhIcVJZRU9lbXlTejlwY1JxYV80cXRiTFYxb2VxSHU0dkhrMi1yNjFZcHBHV2JwTGR1U01xTl9qVjRIYzQ4Z3NYY0R1Z2d0ZWF1b0V6eGVHZVBKTGY3ZDB3RVJOeGNvXzZQT3FRbGdlV09YT08waU8yeFN6SjFudGI?oc=5",
+    "published": "2027-01-01T23:30:43.000Z",
+    "source": "Upworthy"
+   },
+   {
+    "title": "Anil Kapoor welcomes 2027 with heartwarming family photograph, shares New Year wishes",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVDJvT211bnJzQUl0WmlGT19lOGdtUjhUWDBwOW1xOW1RYTgweEU0eTVsUzhLd1ZxaDZPZTFobzBoeC1CajUya0lNcUN1RmQ4aUZtUHJPMUc2cElYYm9ZTnRNN1RZTEVwZE9RRHNUVUZGSFBzN3RzUExfQUZLblR0VDRTcEZKTjhObXR1QjBubi1JZ2dtUkhSeURjQUlUaFlPQTg2MHgyUnZFWEhGX3M5ag?oc=5",
+    "published": "2027-01-02T07:05:27.000Z",
+    "source": "Telangana Today"
+   },
+   {
+    "title": "Evanescence Raises More Than $500,000 for Charity with its 2026 Tour",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdTlWdVpCY2hDRHRJSXhBcGtWN09adWhSdUtUVUZoLWZPUXdTakJZU0xTV0s1UlgtWWl3ZFVXYnYySFZHblhzNTI1djF2TWQ0M1lqcmJoOWI0QnU0OTBLVmgzZXROeFZGd2dvOU5EMS1rZDVrQU53V05PeEtheVdlaWdn?oc=5",
+    "published": "2027-01-01T17:30:40.000Z",
+    "source": "Good News Network"
+   },
+   {
+    "title": "Community Buys All the Donuts Every Day So Owner Can Be With His Sick Wife",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXZUQV9kUkNURDRVNFgzdFlRYW1sazA4NGdYYjJKX09acE9SMVVUVDl4OTVLOVh4TDV3YTV1NzYtY2FjWmItX0RzSTN6Wnh4Yjc2NTRRV3Uwa0hKRVFDSWk0RXFmZWFSSVliSlJ1RWs5LTVTOTNpNEMxTk9SSGVFdkphX21WamFhcGJiN1E0aElVOUF3S0M1WE0wUFgxRTN6YkEydk1JUzctXzRRZnI2N2ZQd2FHYWt5YUJj?oc=5",
+    "published": "2027-01-01T17:22:40.000Z",
+    "source": "Sunny Skyz"
+   },
+   {
+    "title": "Gen X and Boomer women who refuse to retire alone are turning to the 'Golden Girls' retirement plan",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUFl2Zm4xc1ZPU2JoMWMydVZGSkhQUUNJcm5EWmVRMGlyUi11c2FJcnc0TlJpTHlidVlpMHExUGU1dHZjbWZJUWY2aE9sUE95UEVWeEN1ejRyUFMwem5vZ01SZFNzNXZQc184YnhibnlTbkZ0R1FlOEpmRWRJbk1vRnhhQzJJeWdDWGdSc2hTRTNMZC1YZUEweVVPZDBCNU04eHJvREVMcXNHRUFLMFZMekg4eHZjMVNOLW5YaC05cWhIWFpJb0E?oc=5",
+    "published": "2027-01-01T23:29:56.000Z",
+    "source": "Upworthy"
+   },
+   {
+    "title": "This heartwarming story really was a Christmas miracle – good things DO happen",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaTc0RlVxSFBWaFFyZHBqT3Vpemh2a1BjYVRGS3FMTTBiTjFybzk3ZC05c0JodWlDY2NlMUE4SGloc2J6N19XZGZUM25DamI2MnBid0NNYjZQS3NveEtzbVBUQkJYeUQ0bi13ZWNseE50NGs0SFhOWHhDdEExVGhlZUVWcTU2TzIy0gGOAUFVX3lxTE5EeXlTV29hOXFqMkxVRVFUN0JvaS0zS3JCaVp2bDZVMWhuQlhZZjZtQlJmQlQxSi12VTJ5R2o3ZF9UOHJZb1lvQl9nXzVQWktKMnpyeVo0RXMxQ3hUTVl2SGFPTjd2Ukd2ZHNhdWlRSng0b05Mc3V2ZFhPQTdnd0JDdEpVSUM2dFFfemVKQlE?oc=5",
+    "published": "2027-01-02T07:00:00.000Z",
+    "source": "Daily Express"
+   },
+   {
+    "title": "Teaching Himself, Passionate Teen Leads Effort to Repair Town's 136-year-old Church Organ",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaWpYUmlBSmVpbXJZb3hGT2d6LVN0OThVMGZfc0Q1cjd5U0JPWEtxamhNTWhMbk9UcnoweUVWRmQzUzlDTDN5X0tRMkE2a2dNZHQ3aVZOc1EzRXdNR2tjSFJ5aGkzT3lCZWhreGVCeXgxYjZnZjZnZHR2cnlhVENONmpRaWt5NnVod1JuSFp3OE9oVWVzMm4xN2VoNi1tY2dlaFlCbzliNjdVdWk1Z1hCdHhtOWw0Um5ZdWhuZA?oc=5",
+    "published": "2027-01-01T14:00:39.000Z",
+    "source": "Good News Network"
+   },
+   {
+    "title": "Houston Attorney Says His Rescue Dog Saved His Life, Even Accompanying Him To Court",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbFQ3VFhiWDBpcmpTdzJpZzNoZ2xieG1EUDJKREJIX3laYlNjUUNWZnNOSmcxbWlfejZqdlJ1bzBGSGtEU2lhbFdwanJaRkYxNHFrbl95SDd3aHVsd0Q1dk41Y0MzSDFkLWlTWk9HZ3NYRWh2ZFJpcTB3ZjhkM3JCT2pyS0FPaFB4MkNuV1dVVU1TdlM1blRPaUNRVkxhUW4yVXNRMXBVU0QzMk04b1BMd24wQ19SWnd5QjZKTldDVDc?oc=5",
+    "published": "2027-01-01T17:21:53.000Z",
+    "source": "Sunny Skyz"
+   },
+   {
+    "title": "Precocious toddler drums and sings ‘Pocketful of Sunshine’ with stunning precision",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNnpnOV9zbVE4Z2NRbXNuNDRJYkJhcDFaVEItNlhtZWI4Umd6cHZCU0cwNjhnQzBYWkRnbnJxMlJpUXdJX04weHVwU0RuUlYzOUpJY0Y2Ml9Sb3ByVDlhN1FISVIwa3ZNdkR1YV94UWIyMko1aWphSkp4QmlMbHpuYVFYWGhPdDBLUDdRbWdGUWZGSmNvWHJLRw?oc=5",
+    "published": "2027-01-01T23:29:38.000Z",
+    "source": "Upworthy"
+   },
+   {
+    "title": "[Photo] Close Your Eyes’ Jeon Min-wook brings heartwarming charm to volleyball arena",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN0tHRVRmTXhidmhxS2Rub0VUME9JcndkcWJ3aHNIV2RCek5tSU5ESXNXRnVONG93NGVKR3ktSGswaWM3RTB2ZjdMMnhvODhtTVNHMzc1YnFjWFRZMm4zYU1xdGdiWjdFU1A5UDc0S3R4amJndEoyNVBrcHFSSEIxcFJOUdIBlwFBVV95cUxPWXZnLUhsV3MxMm13VndVU25ZZ0VyRE9Ibzc4Qy0zV3YzR1F3VW0xRG9vWExLaktINkZEVUkzdU9DYnhOazVyYV91UkQySXI5S3B1MGFTaVhCOGYxb2lzeFkySXVWMENxb05FS3lfdlFaV2lTVk1jT1lJNXJLV0gzQ19HaDhWbDFTbVpBc0hfWURyU09WdUpF?oc=5",
+    "published": "2027-01-02T06:09:00.000Z",
+    "source": "Chosunbiz"
+   },
+   {
+    "title": "Middle School's Mini-Sailboat Project 'Mr. Boat-Jangles' Completes 197-day Trip, Lands in England",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWXBtRnB4TWNuUmpQd1pLcWJoeUdVV2tSTFk4Q2JMdlBwRGZIYWFjV3BGTDF5UWFDTHpULXFDMkFVSV9mX1AxdWhwUkhZT0xzdEhVakRVNkEzTW9hUmJDTGM5T1M5MThpNjQ5V005dlhCRVg0WjFNNDUtanFOUU5KNkJEekNnak5RaGlFRHhSYUVxbzkxWUlheGpta3NPVWVzeFpRUXdsN2lubzlnX3JjRzdyUDBkd0tPdWFrUmVQZlBhVFE?oc=5",
+    "published": "2027-01-01T12:00:17.000Z",
+    "source": "Good News Network"
+   },
+   {
+    "title": "One of our newborns this year!",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRHRJYkZHaUlZOWhHTGw3QmNwc1JhOWkycjFvVkpLQ09CMDByclhRa1llS01YZE1fQnc4eEY3WFE3Q0dWZTlxb1BtTXc3eVVPaDZGWVdHZEhxMUxoRXp0LWtPTnQyTDhOVWZ0VTY3bDM4YUtuLWFkY0F2VUQ5MnBWMU93?oc=5",
+    "published": "2027-01-01T17:21:39.000Z",
+    "source": "Sunny Skyz"
+   },
+   {
+    "title": "Scientists left cinderblocks in a barren part of the sea. 3 months later they were ecstatic.",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GN2s5MUxZWXA4bk5IaGRCNnkybzNYVWh3SmVaNjc1elQzQU14YmhFVXFvS2RXTzNhR1pVdGl3YnFGQTBoRjJ2U1hFSURGQXk4YXlhb1Z1NXdfNDV4VWdGNTg0VjQtUm5LYkVJaWg0ZVRjVk9RbW5LX2dfNWM3UQ?oc=5",
+    "published": "2027-01-01T19:44:13.000Z",
+    "source": "Upworthy"
+   },
+   {
+    "title": "Hero of the South's Tear-Jerking Episode: The \"Heartwarming Ending\" of \"Frieren: Beyond Journey's End\" That Foresight Couldn't See | ANIME NEWS | ANIME FREAKS",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xM0xhS1E2cWxYYl9kRlRaXzJGQlNTVzNfQl9ia1hyTUhxZWxBOXRUV0NCRTJMbTNzZTZaUFl4LUVoVzVfVHRjUkpMdXg2Rm12bkowck1FaWE?oc=5",
+    "published": "2027-01-02T05:05:00.000Z",
+    "source": "ABEMA TIMES"
+   },
+   {
+    "title": "The New Year is a fresh start. A new chapter in life waiting to be written. Carve out some quiet time to dream, pen in hand. Only dreams give birth to change. – Sarah Ban Breathnach",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tNUMyRUkxOG5oalkwZHRrOHE4S2RLRlhXRTVvWE8xNkRiUERYUWk1aFZoenpjcXpCaTdEVVJGalpwLVkweEtjV1NOMXZCbmg2Sl9QdlYxMXlraWdPbm9sdGlLeDhIZWFzdjN4Y0xwWi1ROGs?oc=5",
+    "published": "2027-01-01T08:00:31.000Z",
+    "source": "Good News Network"
+   },
+   {
+    "title": "Act Of Kindness At The Chiefs Game",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQUNuU045VFF3R3UxSHZETlVoVWJLTmpmM29MVDZXdjl3QzdnckVHNC1VNUZjbFRfR3RTdHByX1k5MEkxLVpIMnJ5QXJ1ODd0VkJFUXl6LVViNEYzNV92R1o0QzRhUU5mWjUxWWR0NDhkVlc0dHRrYml1cXBhM2U1bDFBazFXaWVw?oc=5",
+    "published": "2026-12-30T15:30:55.000Z",
+    "source": "Sunny Skyz"
+   }
+  ],
+  "buzz": [
+   {
+    "title": "Man Who Works 2 Jobs Wins $1 Million Lottery Prize After Buying Scratch-Off While Waiting for Laundry",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSG1aR0Y5R0dVQ3VxbVVKMW9JcnhlZ0dKdGZWcDJNU2VIYWpBQ2hKUVZqLU1XTklGczNNWUx2WHhGMjJTN1pTTTJJeGtLREhaSV8xMzljS2lfWi1TNEJTR3BLaHFwNFdReDRNVXNaRmJUaHM5YnR4T0V0ZGJpY1ZYOGVRT3F5Rl9nV3F1Qzl6SGhrNF81aWNCWGNlMkMwb2pr?oc=5",
+    "published": "2027-01-02T03:31:00.000Z",
+    "source": "People"
+   },
+   {
+    "title": "Celebrities News, Pictures, and Videos",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Na0h4UHpZM0F1aHNIVVI5bWh1ZFY0NUhGQXRoUTN1S0ltbEZlN1lpWVhiYmx6U29HT016bVI0RjktSURkdEstOTQ5VExuQ3VnNXFkUUdB?oc=5",
+    "published": "2027-01-02T08:45:01.000Z",
+    "source": "E! News"
+   },
+   {
+    "title": "Jessica Alba to pay ex-husband Cash Warren half of her acting pension for life following divorce",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMjYyNTNlYm9LTnEyWmh0MjZCOUFieTZhQkJsNERRaXM0bjZCZzl2WjZoWE44ZEtxUjIzZnhUcUhfcmJWeTNuMTRsb25tV004RUtSSDlaUzBXOFRvdkh0WGs4MHpZal9ndnA2WlhCU0JlV1phVXZDZnBjOFpNN3lZUDlfTWlibV9zUHNFQUduLXFhRXJSdXM5TmVmUU5rSHprZ0s2MXAtaUlGbklWQ0JOSG1NY1k2RHdCSEJ5SQ?oc=5",
+    "published": "2027-01-02T01:28:49.000Z",
+    "source": "Entertainment Weekly"
+   },
+   {
+    "title": "Michael Jackson Estate's Co-Executor John McClain's Cousin Demands Promised $20M Inheritance",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS1RzS0s2c2RtZ09xYWdQNXJGaEFrMFNYZHVmUlNGZW93bUJUay1jb3A4eXQ0cHZEY3hlcHgzenF6QjRtYVduSkhmSGlzaEp5cEVJLXRoemFMSzZuX3ZZYlNlajFhTzFYaUlnWnJTZ0U3Y2JmYVVWaldFeEhaU3lVSjdiSXUzN0NJOVp2eTJCTVFWR1It?oc=5",
+    "published": "2027-01-02T09:00:14.000Z",
+    "source": "TMZ"
+   },
+   {
+    "title": "How NASCAR’s Ross Chastain and Jordyn Mallory Make Long Distance Work (Exclusive)",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMU4yZXBybzB6Wi1FaDkyS0lWVE1GUzNpRmcwMFM3aDFZel9XXzZPN3FWUmJJeGYwY1lWRkQwNTg5LTdMX1hwaGFndDN0b2hmUFRQTEpZY0d3RzdhYm1KYXpTZmVMMHdHanp3eXdwb2lwV01YT0l0MDNCUFc0RHNpQ09oM2ljOGdZZExZSU9LMmMwbDdiSjZFMk92MlI0WTBmYk5MNXBhU3A?oc=5",
+    "published": "2027-01-02T01:30:00.000Z",
+    "source": "People"
+   },
+   {
+    "title": "Anne Hathaway ‘would be so down’ to collaborate with Taylor Swift",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUTJyOF9WMy12aUhoVnFpTFk4aE9sWWRTZnNMVzV4cTNid3hhbEU1WVNZZkZDZVZkeVZpQXRHUWc4NEh2T2M0UHVYbGg5WnZXekVubkVRc1ZscjNMY29tdEl1dDZiQWpTZGZkSzlUVFRiZHFlT3RvX09lUEFCZXRRRWlHb1pDZm9ucE9YXzRTUnA?oc=5",
+    "published": "2027-01-02T00:04:07.000Z",
+    "source": "Entertainment Weekly"
+   },
+   {
+    "title": "Holiday Hangover: Bikini Babes Shine In Gold & Silver",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU2U1eXF4bUdtMGV2MklXbndiQ201NUdFS0dDbmJtb2dzWnFzRWQ1TlQydktsMm9rT3NTamFNQUNqV19USWo4eXJ2RGp6ZGxRaS15bEprX0FDeWRZSGxqa3l3WW5vczMyRHNSZWpndVhWdVVWemFORHNHUEpiSkNrWU9CQnRUVXM5?oc=5",
+    "published": "2027-01-02T08:45:16.000Z",
+    "source": "TMZ"
+   },
+   {
+    "title": "Three-Legged Senior Dog Is Reunited with Family After Being Rescued from Drainage Channel",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMTVNZGE5Nkx5bnRtZjQtNTUzOEd1S3NaWkNOX0N0cTRmTjZxZGNsNmVpc29OZndGVFZHNS14VHQ1WDV4MTNhMURndlBuNUcxSjY1SmpHMHZoNHFYaDN4VnFUOG9DTHEtOE5qUHowVWhlTUdBOXRLcEFEYVloMTlNLWJScnNxU2ozamVycw?oc=5",
+    "published": "2027-01-02T00:49:28.000Z",
+    "source": "People"
+   },
+   {
+    "title": "Hilary Duff is joined by none other than McLovin from ‘Superbad’ for New Year’s Eve performance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR19RX1ZZZDVjYjJyZEFrWGlRdGxMOHhJVGozb3B0WlRLVWR4VVBpTEZGSk5lc1VXZ1R1RktwdHVHRnRHNFZWcmhfVTFGMjNnWEJWWnE5OE5HZ09uMGJuWTBCd0hiOVdZbGxKWjJFbW16YWZpa3YzY1FmQVBKRnNwcmo1bFcxc25rZkR4elkyS0l2OEFKeUo2Wg?oc=5",
+    "published": "2027-01-01T22:47:28.000Z",
+    "source": "Entertainment Weekly"
+   },
+   {
+    "title": "Stars and Scars -- You Be the Judge",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NbG9LTC1ZX3NaWFFOcUlTblZWTFozNXlTeF9sMEJ5bjlNejdqOWMzV2pfekRLZHJlcU5HbHZkY1M2ZE01eWZnOXY4eGc3Ql9FSzJnRGdGbnpzX2t4Q1gya2tWdjE?oc=5",
+    "published": "2027-01-02T08:25:56.000Z",
+    "source": "TMZ"
+   },
+   {
+    "title": "Teddy Swims Shows Off 70-Pound Weight Loss Transformation",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTTJjSTBtTUdPcTdGdDlXMS15cmFzd3dIbHFzOFJReXdpaVZ2T1lzV1dBclQ1YjRfQVFJSHhCeHBnUEw1dVJFM09oQ0tLRDhLdlFjOTNzUTVUWTZPeGpsN1A5c0ktaVh0VHltLURoOEdhVl9PSGdiLVlIZkl4WDVoM1pUSG1YRl9DN293V0NfenhvbGFiaF9IV2dLU3dnZjVva2pV?oc=5",
+    "published": "2027-01-01T22:53:49.000Z",
+    "source": "E! News"
+   },
+   {
+    "title": "‘Dexter: Resurrection’ star Kadia Saraf ‘almost fell to the floor’ after learning season 2 finale twist",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzM0g5dzNqM09kNHJIMllRbElpQlNHUUxjNVNuWTZqb2VJREFyRU9BLWgtaWhQUWJjS2hCTmZ3dmpIME9aQm0zZzdtRGdUM2lIUmY2QXphdjUzLThVODFpMWkzV1hHZDlXVDJSZmktNlNIVU1XTzZmRGdXRQ?oc=5",
+    "published": "2027-01-01T22:00:00.000Z",
+    "source": "Entertainment Weekly"
+   },
+   {
+    "title": "Ryan Seacrest and Rita Ora Ring In 2027",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVnJ4b3VqSmV3eVpkVVBfWW1lM0NKdjd5dmlNNmtLVm1wX3JrTlZlMlUtdWJQTDlrMzhibldCUnNDc1pHSjNybk83eHktaUtPQ0RWalBKdU5XWnJCTENIcHZDemZ5LXl4MGlYb0hSa1ZlTVRhN25jZDJvaHF6b0hvX2dXZw?oc=5",
+    "published": "2027-01-02T08:01:59.000Z",
+    "source": "TMZ"
+   },
+   {
+    "title": "In 2020, Connie Chung Said There Was ‘a Thing’ Between Her and David Letterman and That His ‘Dark’ Nature Off-Air Was Unsettling",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjEwTDZBLVl1MEV1NFBHdlh2R0FLajhTajhsb3dXYnlOYWt0RlBFQlpEUzN5QVRYVnVTT2MydUFrV1NCTE1mZjVuQkFaRWk3S0ZkeUdoLUFVRk04UHVKZVR3Z05hbnVaXzgwZV9jWEt4MjJ0VzlPLTlXVlh5TzF6Q0stTmRPRFJPazJGdmFSZnRxYkdyYnc2TjdWUHlaaDVaSlhpTFAwYlBMZThBckRGOFRPcw?oc=5",
+    "published": "2027-01-02T00:00:00.000Z",
+    "source": "People"
+   },
+   {
+    "title": "Matt Damon's Cutest Family Photos",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHU0pZQ0xudzdLOGJRZHBIcEYxMDNkWFBnRkgzajNLd24wYkxUWGlDV0tydHFtOGNZZktSQU0yVzFNVEQ1b1VHV050a0cxQ0lrOXZIZW52MERtMXl2dEx5dnlpWEhWVk5LcXZZT3h0WDZhZjFiaVhwYg?oc=5",
+    "published": "2027-01-01T22:28:00.000Z",
+    "source": "E! News"
+   },
+   {
+    "title": "Sam Rockwell recalls Tom Hanks’ reaction to him spitting in his face in ‘The Green Mile’",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRFhDZWVFekxmZFJ5NlYxV055MXBxeHRNYjF2dkJLN0htdVo4MGxmbFpqVDVHcFI0VWhnOE4zXy1aTS12TUpqb2pmWFdhV29KczRqYl85U2VfUjd6cG9YTzdiNGhOdWNXc0diaTR6bTAxb25uX0JUa1ktQUx6ZHJVSzhyR0xHVHllcF9sQUJjY1FxR25h?oc=5",
+    "published": "2027-01-01T21:00:00.000Z",
+    "source": "Entertainment Weekly"
+   },
+   {
+    "title": "JetBlue Flight's Landing Gear Collapses Leading to Ground Stop at Florida Airport",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQVVvU1NsOVJGcS0zem92Q3F3RFM0ZjFLRHhJbnZ1LS1YcWtmdDhMNjNCMFBJd015YlByMEtkWWx3Q2JGaDQ5NlZlQ2JCWjZXSTJHbTFTVVB5dDNxcFcxMHVGcG4xVkIyakt4N1VEa2N5ZXg1a2xvS1Z6SjNOQldpcVpEeWxKUERr?oc=5",
+    "published": "2027-01-01T23:04:13.000Z",
+    "source": "TMZ"
+   },
+   {
+    "title": "Matt Damon’s Daughter Isabella Damon Calls Out His “Goofy” Habit in Rare Comments",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPakFHSFF2UFFPN2FOTWVTWkxNMzB1V2dVc3NrcVFrclFyZTVrOFdpa1JUNDVhRlMtSngyQ1dnN1RBUHJpOXkzaTktMFB6TmJyVDZIY1pxQWRNRVQ5NHFiV1FRTTJ5TThMekxmNGNWV0N5TmlPa3ZjRnNPOWlEMUZfRVdVbUlxcjNIcnVVQmJmVVJqaUxtUWV6M0Y3ektaMVRaNHFtVkhHYkFnVG1GdERz?oc=5",
+    "published": "2027-01-01T22:27:00.000Z",
+    "source": "E! News"
+   }
+  ],
+  "talk": [
+   {
+    "title": "Misophonia Has Genetic Ties to Anxiety And Depression, Study Finds",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd3RYUWZmRGVITlRkNnRadkRNOHFaUlZ4eWt6cXNaM2t0clN5anJpX0NPNERHQ0hnLXFqV2ZFclU0cVVkc2Zxb0FHV0l1R0xVaTdkcGVacmpEY3AyQVozRzBKMDJ4RDhjRjgyMHR4VEZDTWN2c0lFOWNMZW9kQmdoMTA5bWowdUMwRlIzSWRQZkdVVjJOOWRGZmp3?oc=5",
+    "published": "2027-01-02T09:03:53.000Z",
+    "source": "ScienceAlert"
+   },
+   {
+    "title": "The States With the Oldest—and Newest—Homes in America, Mapped",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUjB4b0xsYlRHa2FLcG5DdkE3ZjNnZmxKcGtIUkd6cjZsamhEQ1dUREI2bmVDeTJVOHI1ZUJ5dFBRaWxVMk0yeTF6OThzdmZldldRak84VGloR3BhWDdXNUNwYlVSQ3pVZmctdGxDZlZseGNiUU02ODAxUno3dHdhTTdR?oc=5",
+    "published": "2027-01-01T23:00:00.000Z",
+    "source": "Mental Floss"
+   },
+   {
+    "title": "PUBLIC NEWS SERVICE: Study finds majority of Americans favor government-run health care",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ0lCaWswa1hXTGxQNlZ1cHgzNldNNVdaQ05LSVljeTBZWlp0OVhOWm9xQndGNUtsRnV4REZzOThpYXoyV0ZraGxCRTdtc2NOOU5IQmhNTFlWc1lIUkpvX3FzdHJOc2ZkVlBjWW9sSmlKTU1KX1JyeUlEMEZKUjVucVg1VVlfNENXU2V1Nl83ZnlESW9zOE5PekIwREpWaGpRWG1pVlhtOUxfd2J1cHJJdVBCRmw?oc=5",
+    "published": "2027-01-02T03:39:44.000Z",
+    "source": "the indiana citizen"
+   },
+   {
+    "title": "Canadians reflect positively on 2026, but remain cautious about 2027",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd0MwSERRVlBpWG5VSlB2LWxnVzNwclhNSmpCeXp6eVdyRERYa09qZnBpWU5yWThGV3dTcXE2V2FsMVRnX05GbGc3WlZrZTVadlVRM2FfdWVLNkZPemhDTmlhZDVJZUotMUQ2WXJuY3RFM3I1RmhXVkI1MHVxbjdCbkMyVVA3bVQtbHZlZy1IcFlILUtPWUdYdTZqbGJTSDNqcGtfLURxUkgwSk1OUWVaUWcwckxqdGdP?oc=5",
+    "published": "2027-01-01T19:00:00.000Z",
+    "source": "Castanet"
+   },
+   {
+    "title": "31 Famous People Born in January",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QRUdtOFBtc0N4THh0UktOVkwzYWRwSFdIMEJiZnNFd1gtLUstcmhQYlU1NkRUZHZMTUZsTmtSX1lRanJvem5yaDFLZ3NnR05iVjFlZl9ZNnVoNGxFNnQ1UnMxRVRVN2g2QkdfdWJlcw?oc=5",
+    "published": "2027-01-01T21:00:00.000Z",
+    "source": "Mental Floss"
+   },
+   {
+    "title": "Oregon among top states people moved to in 2026, study finds",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOGNENWJObzRCcVlLMVgxbUlvRWE5WC0yZTNwdVJYRHIyUHJONjJCR2poLUpGUldnU2NHeERqd05Sa2tuRzR1a2RjeVN2bk9ZOFo4bjB1X01INGJZX0hVU1RkUUIySmlyMExMTUZURHMzcktINF9kYnptVHVNemw2N2EyMGZ1ajJCNUJyeWV3TGVhX0ExN2VkZ9IBngFBVV95cUxOX0tlVXFlelBSZ2lrVHAtX2xYczM5T3JHNS13OEZyeVFmMGVrTC1RWTlibXdsQzlwV3dlbkxVR1FDN2pjSDctcU43QWVZYy1RM3VGV1Q0VDdVQXJ2TTc3cjFmWTFjd3lIcncxZk13ekFsUlFaeFYtY1RrS3VMSFJUeEdyUGxOaENfc0dIZWpISlVnOEhZY1M4aUVSdU5EUQ?oc=5",
+    "published": "2027-01-02T03:07:05.000Z",
+    "source": "KOIN.com"
+   },
+   {
+    "title": "New year, new goals: How to set resolutions that actually stick",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeUNvcGxtclduQ3drcWZBYWNGeUl3ZXNEeklkRXQyVU94SmFPemJoZFlOR1NwSTdSVEhKRjg4enZtT0dBdnlSTzVoMUNRX2o0UmpmbFFRUHFWMjl6NGtQdEstUWNrdlpSY1dNTzdpZWVXSURsdUNrc2xDTVo2V0dnU0NiZ1hBRFVCUEd6ZjByRVVxdHp6WERCNUt6Qm1SVE9aOXdqb19yNG8wRDM1VU9iaUNxQ0VEZnVaZ194Ykd6OUpmaHlRTmEwMXlfZW4?oc=5",
+    "published": "2027-01-01T14:19:00.000Z",
+    "source": "TMJ4 News"
+   },
+   {
+    "title": "Quiz: Can You Match the Famous Dilemma to the Movie?",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01c3d2NHI5M0RneWREeFR1dmRxVC0zWkhFek1rOUprMXpQdTFxU2NVVnVhU0xIQTJiaXRGUHVYVVo0RlFiMGFaNHhJcXpXXzUwMUxnS0pUckdhYzNaV3VGRHJaNlJPQkx4Tm1TdGMxZlhoY3hUX3JoeWdzdkQ?oc=5",
+    "published": "2027-01-01T19:00:01.000Z",
+    "source": "Mental Floss"
+   },
+   {
+    "title": "Horses generate billions for Kentucky's economy, according to new study",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQnA0SVgyYXN5VFExbkdyV3pra3ZERzhSQkxiNUVkUnlCaklzTG1feU9TWDVwbnV2eEV0S2s0NXU2Y0c4MnFRM0xQY3JFQWtHRnB1R3pGMWxEVm5RZXRYUk0zbFdyVl9LLUV0VENGc2NsTm1HQVgyQ29BY1l0TW5UdWowWW1hRlR5NkZndTJkTnNJQ0Z3bVd5UElCVFJFZFJkVEdQTWZCUkFlWEtzTVVkcjZEa3VDbEN0MHM1ZkZHUHhTVlB2VEZ6Wg?oc=5",
+    "published": "2027-01-01T20:53:00.000Z",
+    "source": "The Courier-Journal"
+   },
+   {
+    "title": "Mahama records 58% job approval in Ashanti Region - Global InfoAnalytics poll",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObC01a0dENkJxejNQc29uVExXYlBOYzhTeWgwNmoySC1IQnJXRkNxcTNFcUIxLVRyYk5yU1puREdHSUFuSHZJTTVoX011RHNEd0h6ZG5tUEtCUHJIanRuV3FhSVRYSDNzUjV1ZXpoWF9Ibm1zdm5PS2NfQzRUSkVlM2kybTYtbGJITUlVZEpUTVBmclJpWElna3Rvdk9lUGV0bC1qMGJ3WjVOV3VzMm9ubGxWUDF2cmhEY3JYTXJpdEphMGhwNl9xMGN3?oc=5",
+    "published": "2027-01-01T13:18:45.000Z",
+    "source": "GhanaWeb"
+   },
+   {
+    "title": "The World's Best—And Worst—Cities to Visit Without a Car",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFhPaExXSGZraGpGMV9Td0dqWF9TLWsxckV3aDM2U2daTURsbl82LVBfelgtRE95emM2RUJndU9GMGstc1dpSEs5OW5hOWNqNjVyd1hqZ1VtRGFWTVJGVXVMLThtTUlEa3JWR1duMC13T1Bmd1NVd0NGaGt5RmI0em1aT093Wk0yUWYtRko3eFQzdnl6SGgzdkZGMGl6cjg?oc=5",
+    "published": "2027-01-01T17:00:00.000Z",
+    "source": "Mental Floss"
+   },
+   {
+    "title": "UW-Madison Study Finds Education May Reduce Dementia Risk",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaU0wbFowWGRwSTFaMktzX0dSazRQSk53cXFlbkRkWGZMTWUwel9RM3BIRVFQdnA0bU42UV9raFZka0hNU20xWnkzYlB0NTFKY2NFc1JCQ05LVnBGcnU5Q1Vta1l5NjM5UElpdlp2Y1pYcVJSSlIydFJQZExDcHNIRTNySmMza1BmYVprMlA2OGNKNkh6ZTZMWEwxQ0Q?oc=5",
+    "published": "2027-01-01T18:56:00.000Z",
+    "source": "Urban Milwaukee"
+   },
+   {
+    "title": "Americans are more likely to dislike New Year's resolutions than enjoy them",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3h0TGRucGpSdEJwczdkOVYtQ1ZGSXU2UHJrV2UtVmJxUnV4TFNiUkZMZ3h4OXZiS3N5ZnZ2ckc4Vm1OWllja0pFTlJvczZaV29KWTQtWFI3WVBHQVNVeWlUVTRkMGxSblEzV2ZvbGptR3Zfamh3VUlHZVhnOEJDclI3S0pPajI4NXo5a250eDFnN3Bkbnhuc0o3b1B2UWNWVlB1dTNuN0JxUXZyV1pfYVBZOXMxT1JteV9hMnhWSlhLYi0z?oc=5",
+    "published": "2026-12-31T14:46:00.000Z",
+    "source": "2 News Oklahoma KJRH Tulsa"
+   },
+   {
+    "title": "The Most Popular New Year's Resolutions For 2027, Ranked",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYXh4WEdDTDZhZlltTmNzZ05EN0lmc0RDYzh3ZjdHWDR6bGZBYWlaLUZWSU9XYjBvOXhLWGhhNzEyem5rS0tXYU1JQkpFSzZvcE01RGR3NnJfbnBrSDdsZVpkR3NUSTRnQWdLYzBPWWVwcFk3ZHhlTzZlemsyWU96ejBR?oc=5",
+    "published": "2026-12-31T23:00:00.000Z",
+    "source": "Mental Floss"
+   },
+   {
+    "title": "Poll finds Americans oppose Cuba strikes by nearly 2 to 1 margin",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2pNVm1mYUc3TU9takktbFZTQ3Z6Vl90dWZjMENqbW44UHdoenJ1c0c4UDVoODdjb21HbVBHVGIwX1hXNHhaRXRTMXlqMGg1OEdJV1JacFljam9LWEhTWFN4bTVsWXpYaklBNXR3NlZJMnY0ZnBxbWdXNDJacFh3Nk9JbHdGMkd0QTJVQUhoSWg2NXN0bWfSAZsBQVVfeXFMUGptaW9hckxXdWZldVExaG5JRF9yRzlnRmF3V1h2MmZYWFhNMGdRLXRHSmlHbnRMTl93cTNVOFUzbW5pQkl0aHJmNEx4Tm1Xc0VwSjRIcVA4VzR4Y2g4OHZLTnNsVm5leWhvS1NOTXZabGZFMDJxeVRfTnQ2cHExdjNHenB5RXZDdVBEV2ZxVXNVbFgteWV6RXZfaGc?oc=5",
+    "published": "2027-01-01T17:47:50.000Z",
+    "source": "KXAN Austin"
+   },
+   {
+    "title": "YouGov survey: Britons cutting back on clothing as food and energy bills climb",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRUJiM3BQU2RDNlphdTU2eEN4cEVHSFhEMS1wR1dSOVgwWlFCSGRTWThfMERKVkczUkp1alpfOWZGTERvdVR1blB4amltSWZkaVpGRHl0Z25VZ3l1S09oMnhNSnV1eXk5TTNwRFd2bzYzQVFid0h5dVgtRGo1dkUweE5zc092VUhsMHBIQV9GMUYxUUh6ajJ1UlR4Z0ZuTlZMbUkzUk5RX1EybU5CWF8xWWZqYWlqdjhCSlBSQ050MUlaaGlfS2ZhaE91VQ?oc=5",
+    "published": "2026-12-31T13:27:11.000Z",
+    "source": "Retail Bulletin"
+   },
+   {
+    "title": "How Much Did a Gallon of Gas Cost the Year You Were Born?",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEh6Um5iYkxHVlJ2ZUJaQ3V1X3hpa25BeE1QVGVSZ2FIU20zMWRjY1ZxMTdBc3VDb01qYkp5Y3RZMmNfajlnRTFRODB2bU9KbzdEU2UyUkxoaUxoYnJsdlZ3dWZXeWRmdUk3WGFFclhIVnI0SHM5Q3dfWERKMUNSNWt1SE9neEFT?oc=5",
+    "published": "2026-12-31T22:31:33.000Z",
+    "source": "Mental Floss"
+   },
+   {
+    "title": "The Weeknd’s 'Earned It' Is the Most Popular Song People Listen to in the Bedroom, New Study Reveals",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTnAtU0FaZGJyZWw0bzRMaUYxdHd4TDByUFdXT012ZWQ1LWM4M256S2piMW9VZGRHMzFneWxhTUdnVC1hdHhDd1FhVGw5TTk3S2JITnlCd2s3d1ZmM2l0MnJrTUwwenpQYjFkV2FtNlMxSU82alhnbVZ3MDdYcFFONmF1OFlwbU5EX1BieXJXVHQ3SUR1VmFUem5CeXRvMnRfeWhnTGdzdnVSVldOSVoyX2hwTTcyNGZ4cGlUMGhkTEM4MmV3YzNUdw?oc=5",
+    "published": "2027-01-01T17:47:14.000Z",
+    "source": "Parade Magazine"
+   }
+  ]
+ },
+ "events": [
+  {
+   "title": "Bottle Drive for Mount Abe Eagles Baseball",
+   "link": "https://www.921wvtk.com/event/bottle-drive-for-mount-abe-eagles-baseball/",
+   "start": "2027-01-02T13:00:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "Mark your calendars and save your returnable cans and bottles – our defending State Champion Mount Abraham Eagles varsity baseball team will be having their annual New Years bottle drive on Saturday, January 2nd.…"
+  },
+  {
+   "title": "Blood Drive at Victory Baptist Church",
+   "link": "https://www.921wvtk.com/event/blood-drive-at-victory-baptist-church-8/",
+   "start": "2027-01-02T14:00:00.000Z",
+   "venue": "Victory Baptist Church",
+   "city": "",
+   "summary": "Give the gift of life — donate blood at the upcoming American Red Cross Blood Drive. When: Saturday, January 2, from 9 am to 2 pm Where: Victory Baptist Church Every donation can help save up to"
+  },
+  {
+   "title": "Breakfast Buffet",
+   "link": "https://www.921wvtk.com/event/breakfast-buffet-10/",
+   "start": "2027-01-03T13:00:00.000Z",
+   "venue": "Addison County VFW Post 7823",
+   "city": "",
+   "summary": "Addison County VFW Post 7823 530 Exchange St. Middlebury, VT. Breakfast Buffet January 3, 2027 8 am – 10 am PANCAKES SAUSAGE GRAVY / BISCUITS BACON HASH SAUSAGE HASH BROWNS SCRAMBLED EGGS TOAST COFFEE ORANGE JUICE Adults"
+  },
+  {
+   "title": "Monday Night Bingo",
+   "link": "https://www.921wvtk.com/event/monday-night-bingo-10/2027-01-04/",
+   "start": "2027-01-04T22:30:00.000Z",
+   "venue": "Addison County VFW Post 7823",
+   "city": "",
+   "summary": "Addison County VFW 7823 530 Exchange St. Middlebury, Vt. Monday Night Bingo Doors Open at 4:30 pm Quickies Start at 6:00 pm Regular Bingo Starts at 7 pm $ 1,000.00 Jackpot Our Kitchen is Open from 5"
+  },
+  {
+   "title": "Blood Drive at the Middlebury American Legion",
+   "link": "https://www.921wvtk.com/event/blood-drive-at-the-middlebury-american-legion-14/",
+   "start": "2027-01-05T15:00:00.000Z",
+   "venue": "Middlebury American Legion",
+   "city": "",
+   "summary": "Give the gift of life — donate blood at the upcoming American Red Cross Blood Drive. When: Tuesday, January 5, from 10 am to 4 pm Where: Middlebury American Legion Every donation can help save up to"
+  },
+  {
+   "title": "VT Alzheimer’s Association Training",
+   "link": "https://www.921wvtk.com/event/vt-alzheimers-association-training/",
+   "start": "2027-01-05T18:30:00.000Z",
+   "venue": "Ilsley Library",
+   "city": "",
+   "summary": "The Alzheimer’s Association Vermont Chapter will be at the Ilsley Public Library on Tuesday, January 5 from 1:30-3:00pm to offer a training to the Middlebury community! Experts from the organization will be discussing…"
+  },
+  {
+   "title": "Using SMART Recovery Tools",
+   "link": "https://www.921wvtk.com/event/using-smart-recovery-tools/2027-01-07/",
+   "start": "2027-01-07T18:00:00.000Z",
+   "venue": "Turning Point Center of Addison County",
+   "city": "",
+   "summary": "Support group based on using tools from SMART Recovery and focusing on the four pillars; building motivation, coping with urges, problem solving, and lifestyle balance. Currently meeting in person at TPCAC every…"
+  },
+  {
+   "title": "Wilderness Programming",
+   "link": "https://www.921wvtk.com/event/wilderness-programming/2027-01-07/",
+   "start": "2027-01-08T00:00:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "Wilderness Programming for Addison Country (WPAC), also called “The Wolf Pack”! These events are open to persons in the community that are in recovery as well as their close friends and family. The group is organizing…"
+  },
+  {
+   "title": "Blood Drive at Counseling Services of Addison Co.",
+   "link": "https://www.921wvtk.com/event/blood-drive-at-counseling-services-of-addison-co/",
+   "start": "2027-01-08T14:00:00.000Z",
+   "venue": "Counseling Service of Addison County (CSAC)",
+   "city": "",
+   "summary": "Give the gift of life — donate blood at the upcoming American Red Cross Blood Drive. When: Friday, January 8, from 9 am to 1:30 pm Where: Counseling Services of Addison Co. Every donation can help save"
+  },
+  {
+   "title": "Parents in Recovery",
+   "link": "https://www.921wvtk.com/event/parents-in-recovery/2027-01-08/",
+   "start": "2027-01-08T17:30:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "“Parents in Recovery” is a peer support group for parents and expecting parents with substance use disorder or addictive behaviors. This group is a safe, judgement-free zone that provides support, reassurance, and…"
+  },
+  {
+   "title": "Saturday Night Bingo",
+   "link": "https://www.921wvtk.com/event/saturday-night-bingo-5/",
+   "start": "2027-01-09T13:00:00.000Z",
+   "venue": "St. Peter’s Parish Hall",
+   "city": "",
+   "summary": "Please join us for Bingo on Saturday evening January 9, 2027, at St. Peter’s Parish Hall, 85 South Maple Street in Vergennes. Doors open at 5:00 PM, Bingo starts at 6:00 PM. This is a family friendly"
+  },
+  {
+   "title": "Monday Night Bingo",
+   "link": "https://www.921wvtk.com/event/monday-night-bingo-10/2027-01-11/",
+   "start": "2027-01-11T22:30:00.000Z",
+   "venue": "Addison County VFW Post 7823",
+   "city": "",
+   "summary": "Addison County VFW 7823 530 Exchange St. Middlebury, Vt. Monday Night Bingo Doors Open at 4:30 pm Quickies Start at 6:00 pm Regular Bingo Starts at 7 pm $ 1,000.00 Jackpot Our Kitchen is Open from 5"
+  },
+  {
+   "title": "Blood Drive at the Bristol American Legion",
+   "link": "https://www.921wvtk.com/event/blood-drive-at-the-bristol-american-legion-10/",
+   "start": "2027-01-12T17:30:00.000Z",
+   "venue": "Bristol American Legion Post #19",
+   "city": "",
+   "summary": "Give the gift of life — donate blood at the upcoming American Red Cross Blood Drive. When: Tuesday, January 12, from 12:30 pm to 5 pm Where: Bristol American Legion Every donation can help save up to"
+  },
+  {
+   "title": "Using SMART Recovery Tools",
+   "link": "https://www.921wvtk.com/event/using-smart-recovery-tools/2027-01-14/",
+   "start": "2027-01-14T18:00:00.000Z",
+   "venue": "Turning Point Center of Addison County",
+   "city": "",
+   "summary": "Support group based on using tools from SMART Recovery and focusing on the four pillars; building motivation, coping with urges, problem solving, and lifestyle balance. Currently meeting in person at TPCAC every…"
+  },
+  {
+   "title": "Wilderness Programming",
+   "link": "https://www.921wvtk.com/event/wilderness-programming/2027-01-14/",
+   "start": "2027-01-15T00:00:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "Wilderness Programming for Addison Country (WPAC), also called “The Wolf Pack”! These events are open to persons in the community that are in recovery as well as their close friends and family. The group is organizing…"
+  },
+  {
+   "title": "Parents in Recovery",
+   "link": "https://www.921wvtk.com/event/parents-in-recovery/2027-01-15/",
+   "start": "2027-01-15T17:30:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "“Parents in Recovery” is a peer support group for parents and expecting parents with substance use disorder or addictive behaviors. This group is a safe, judgement-free zone that provides support, reassurance, and…"
+  },
+  {
+   "title": "Monday Night Bingo",
+   "link": "https://www.921wvtk.com/event/monday-night-bingo-10/2027-01-18/",
+   "start": "2027-01-18T22:30:00.000Z",
+   "venue": "Addison County VFW Post 7823",
+   "city": "",
+   "summary": "Addison County VFW 7823 530 Exchange St. Middlebury, Vt. Monday Night Bingo Doors Open at 4:30 pm Quickies Start at 6:00 pm Regular Bingo Starts at 7 pm $ 1,000.00 Jackpot Our Kitchen is Open from 5"
+  },
+  {
+   "title": "Using SMART Recovery Tools",
+   "link": "https://www.921wvtk.com/event/using-smart-recovery-tools/2027-01-21/",
+   "start": "2027-01-21T18:00:00.000Z",
+   "venue": "Turning Point Center of Addison County",
+   "city": "",
+   "summary": "Support group based on using tools from SMART Recovery and focusing on the four pillars; building motivation, coping with urges, problem solving, and lifestyle balance. Currently meeting in person at TPCAC every…"
+  },
+  {
+   "title": "Wilderness Programming",
+   "link": "https://www.921wvtk.com/event/wilderness-programming/2027-01-21/",
+   "start": "2027-01-22T00:00:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "Wilderness Programming for Addison Country (WPAC), also called “The Wolf Pack”! These events are open to persons in the community that are in recovery as well as their close friends and family. The group is organizing…"
+  },
+  {
+   "title": "Parents in Recovery",
+   "link": "https://www.921wvtk.com/event/parents-in-recovery/2027-01-22/",
+   "start": "2027-01-22T17:30:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "“Parents in Recovery” is a peer support group for parents and expecting parents with substance use disorder or addictive behaviors. This group is a safe, judgement-free zone that provides support, reassurance, and…"
+  },
+  {
+   "title": "Monday Night Bingo",
+   "link": "https://www.921wvtk.com/event/monday-night-bingo-10/2027-01-25/",
+   "start": "2027-01-25T22:30:00.000Z",
+   "venue": "Addison County VFW Post 7823",
+   "city": "",
+   "summary": "Addison County VFW 7823 530 Exchange St. Middlebury, Vt. Monday Night Bingo Doors Open at 4:30 pm Quickies Start at 6:00 pm Regular Bingo Starts at 7 pm $ 1,000.00 Jackpot Our Kitchen is Open from 5"
+  },
+  {
+   "title": "Using SMART Recovery Tools",
+   "link": "https://www.921wvtk.com/event/using-smart-recovery-tools/2027-01-28/",
+   "start": "2027-01-28T18:00:00.000Z",
+   "venue": "Turning Point Center of Addison County",
+   "city": "",
+   "summary": "Support group based on using tools from SMART Recovery and focusing on the four pillars; building motivation, coping with urges, problem solving, and lifestyle balance. Currently meeting in person at TPCAC every…"
+  },
+  {
+   "title": "Wilderness Programming",
+   "link": "https://www.921wvtk.com/event/wilderness-programming/2027-01-28/",
+   "start": "2027-01-29T00:00:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "Wilderness Programming for Addison Country (WPAC), also called “The Wolf Pack”! These events are open to persons in the community that are in recovery as well as their close friends and family. The group is organizing…"
+  },
+  {
+   "title": "Parents in Recovery",
+   "link": "https://www.921wvtk.com/event/parents-in-recovery/2027-01-29/",
+   "start": "2027-01-29T17:30:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "“Parents in Recovery” is a peer support group for parents and expecting parents with substance use disorder or addictive behaviors. This group is a safe, judgement-free zone that provides support, reassurance, and…"
+  },
+  {
+   "title": "Monday Night Bingo",
+   "link": "https://www.921wvtk.com/event/monday-night-bingo-10/2027-02-01/",
+   "start": "2027-02-01T22:30:00.000Z",
+   "venue": "Addison County VFW Post 7823",
+   "city": "",
+   "summary": "Addison County VFW 7823 530 Exchange St. Middlebury, Vt. Monday Night Bingo Doors Open at 4:30 pm Quickies Start at 6:00 pm Regular Bingo Starts at 7 pm $ 1,000.00 Jackpot Our Kitchen is Open from 5"
+  },
+  {
+   "title": "Using SMART Recovery Tools",
+   "link": "https://www.921wvtk.com/event/using-smart-recovery-tools/2027-02-04/",
+   "start": "2027-02-04T18:00:00.000Z",
+   "venue": "Turning Point Center of Addison County",
+   "city": "",
+   "summary": "Support group based on using tools from SMART Recovery and focusing on the four pillars; building motivation, coping with urges, problem solving, and lifestyle balance. Currently meeting in person at TPCAC every…"
+  },
+  {
+   "title": "Wilderness Programming",
+   "link": "https://www.921wvtk.com/event/wilderness-programming/2027-02-04/",
+   "start": "2027-02-05T00:00:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "Wilderness Programming for Addison Country (WPAC), also called “The Wolf Pack”! These events are open to persons in the community that are in recovery as well as their close friends and family. The group is organizing…"
+  },
+  {
+   "title": "Parents in Recovery",
+   "link": "https://www.921wvtk.com/event/parents-in-recovery/2027-02-05/",
+   "start": "2027-02-05T17:30:00.000Z",
+   "venue": "",
+   "city": "",
+   "summary": "“Parents in Recovery” is a peer support group for parents and expecting parents with substance use disorder or addictive behaviors. This group is a safe, judgement-free zone that provides support, reassurance, and…"
+  },
+  {
+   "title": "Monday Night Bingo",
+   "link": "https://www.921wvtk.com/event/monday-night-bingo-10/2027-02-08/",
+   "start": "2027-02-08T22:30:00.000Z",
+   "venue": "Addison County VFW Post 7823",
+   "city": "",
+   "summary": "Addison County VFW 7823 530 Exchange St. Middlebury, Vt. Monday Night Bingo Doors Open at 4:30 pm Quickies Start at 6:00 pm Regular Bingo Starts at 7 pm $ 1,000.00 Jackpot Our Kitchen is Open from 5"
+  },
+  {
+   "title": "Using SMART Recovery Tools",
+   "link": "https://www.921wvtk.com/event/using-smart-recovery-tools/2027-02-11/",
+   "start": "2027-02-11T18:00:00.000Z",
+   "venue": "Turning Point Center of Addison County",
+   "city": "",
+   "summary": "Support group based on using tools from SMART Recovery and focusing on the four pillars; building motivation, coping with urges, problem solving, and lifestyle balance. Currently meeting in person at TPCAC every…"
+  }
+ ]
+}
